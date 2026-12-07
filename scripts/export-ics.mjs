@@ -13,8 +13,8 @@ for (const r of plan.rows) {
   const [h, m] = r.publishTime.split(':').map(Number);
   const t = (hh, mm) => `${d}T${String(hh).padStart(2, '0')}${String(mm).padStart(2, '0')}00`;
   const end = m + 30 >= 60 ? t(h + 1, m - 30) : t(h, m + 30);
-  const desc = [`Funnel: ${r.funnel} | Pillar: ${r.pillar}`, `Series: ${r.series}`, `Channels: ${r.channels.join(', ')}`, `Hook: ${r.hook}`, `Key message: ${r.keyMessage}`, `CTA: ${r.cta}`, `KPI: ${r.kpi}`, `Owner: ${r.owner}`, `Status: ${r.status}`, r.notes ? `Notes: ${r.notes}` : ''].filter(Boolean).join('\n');
-  lines.push('BEGIN:VEVENT', `UID:${r.id}@valura-content-plan`, 'DTSTAMP:20261207T000000Z', `DTSTART;TZID=Asia/Kolkata:${t(h, m)}`, `DTEND;TZID=Asia/Kolkata:${end}`, fold(`SUMMARY:${esc(`[${r.funnel}] ${r.series}: ${r.topic}`)}`), fold(`DESCRIPTION:${esc(desc)}`), fold(`CATEGORIES:${esc(r.pillar)},${esc(r.format)}`), 'TRANSP:TRANSPARENT', 'END:VEVENT');
+  const desc = [`Bucket: ${r.stream} | Funnel: ${r.funnel}`, `Series: ${r.series}`, `Channels: ${r.channels.join(', ')}`, `Hook: ${r.hook}`, `Key message: ${r.keyMessage}`, `CTA: ${r.cta}`, `KPI: ${r.kpi}`, `Owner: ${r.owner}`, `Status: ${r.status}`, r.notes ? `Notes: ${r.notes}` : ''].filter(Boolean).join('\n');
+  lines.push('BEGIN:VEVENT', `UID:${r.id}@valura-content-plan`, 'DTSTAMP:20261207T000000Z', `DTSTART;TZID=Asia/Kolkata:${t(h, m)}`, `DTEND;TZID=Asia/Kolkata:${end}`, fold(`SUMMARY:${esc(`${r.reserved ? '🟣' : ({ TOFU: '🔵', MOFU: '🟠', BOFU: '🟢' })[r.funnel]} [${r.streamShort}] ${r.reserved ? r.topic : r.format + ': ' + r.topic}`)}`), fold(`DESCRIPTION:${esc(desc)}`), fold(`CATEGORIES:${esc(r.stream)},${esc(r.funnel)}`), 'TRANSP:TRANSPARENT', 'END:VEVENT');
 }
 lines.push('END:VCALENDAR');
 mkdirSync(join(root, 'calendar'), { recursive: true });

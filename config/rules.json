@@ -41,17 +41,11 @@
     "reservedStubWeekday": "Thu"
   },
   "targets": {
-    "pillarMix": {
-      "Evergreen Core": 70,
-      "Market Pulse": 30,
-      "tolerance": 5
-    },
     "expectedCounts": {
-      "Short video (Evergreen)": 30,
+      "Short video (Evergreen)": 17,
       "Long video": 8,
-      "Static posts": 60,
+      "Static posts": 17,
       "Blog": 17,
-      "Newsletter email": 8,
       "Reddit answers": 26,
       "Quora answers": 26,
       "Daily snapshot": 60,
@@ -214,5 +208,35 @@
       "story": "Get Week in Markets every Saturday."
     }
   },
-  "funnelOverrides": []
+  "funnelOverrides": [],
+  "streams": {
+    "longVideoWeekday": "Sat",
+    "longVideoSeries": "Valura Masterclass",
+    "shortTargets": [
+      3,
+      6
+    ],
+    "postTargets": [
+      2,
+      5
+    ],
+    "list": {
+      "marketMinute": {
+        "name": "Valura Market Minute",
+        "short": "Market Minute"
+      },
+      "academy": {
+        "name": "Valura Academy",
+        "short": "Academy"
+      },
+      "community": {
+        "name": "Valura Community",
+        "short": "Community"
+      },
+      "speakUps": {
+        "name": "Valura Speak Ups",
+        "short": "Speak Ups"
+      }
+    }
+  }
 }

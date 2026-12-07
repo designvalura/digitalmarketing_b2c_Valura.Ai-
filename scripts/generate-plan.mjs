@@ -232,6 +232,43 @@ const group = (r) => ({ 'Short video': 'video', 'Long video': 'video', Carousel:
     });
 });
 
+// ---------- Four buckets and weekly cadence (rules.streams) ----------
+const S = rules.streams;
+const drop = new Set();
+// weekly newsletter is not one of the four buckets
+rows.filter((r) => r.format === 'Email' && r.pillar === EG).forEach((r) => drop.add(r));
+// long video moves to Saturday
+const sats = days.filter((d) => d.day === S.longVideoWeekday);
+rows.filter((r) => r.format === 'Long video').sort((a, b) => a.dayNo - b.dayNo).forEach((r, i) => {
+  const d = sats[i];
+  Object.assign(r, { date: d.date, day: d.day, dayNo: d.n, week: d.week, month: d.month });
+});
+// 2 a week: pick the pieces nearest to target positions inside each 7-day window
+const pick = (pred, targets) => {
+  const pool = rows.filter(pred);
+  const keep = new Set();
+  const windows = Math.ceil(rules.totalDays / 7);
+  for (let w = 0; w < windows; w++) {
+    const start = w * 7;
+    const tg = start + 7 > rules.totalDays ? [targets[0]] : targets;
+    tg.forEach((t) => {
+      const target = start + t;
+      const best = pool.filter((r) => !keep.has(r) && r.dayNo > start && r.dayNo <= Math.min(start + 7, rules.totalDays)).sort((a, b) => Math.abs(a.dayNo - target) - Math.abs(b.dayNo - target) || a.dayNo - b.dayNo)[0];
+      if (best) keep.add(best);
+    });
+  }
+  pool.filter((r) => !keep.has(r)).forEach((r) => drop.add(r));
+};
+pick((r) => r.pillar === EG && r.format === 'Short video', S.shortTargets);
+pick((r) => r.pillar === EG && ['Carousel', 'Single post'].includes(r.format), S.postTargets);
+const streamOf = (r) => (r.pillar === MP ? 'marketMinute' : r.format === 'Answer' ? 'community' : r.format === 'Blog' ? 'speakUps' : 'academy');
+for (let i = rows.length - 1; i >= 0; i--) if (drop.has(rows[i])) rows.splice(i, 1);
+rows.forEach((r) => {
+  r.stream = S.list[streamOf(r)].name;
+  r.streamShort = S.list[streamOf(r)].short;
+  if (r.format === 'Long video') r.series = S.longVideoSeries;
+});
+
 // ---------- Funnel by 20-day phase (rules.targets.funnelPhases) ----------
 const NAT = { TOFU: 0, MOFU: 1, BOFU: 2 };
 for (const ph of rules.targets.funnelPhases.phases) {
@@ -258,7 +295,7 @@ rows.filter((r) => r.reserved).forEach((r) => (r.phase = rules.targets.funnelPha
 rows.sort((a, b) => a.date.localeCompare(b.date) || a.publishTime.localeCompare(b.publishTime) || a._order - b._order);
 rows.forEach((r, i) => (r.id = `VAL-${String(i + 1).padStart(3, '0')}`));
 rows.forEach((r) => {
-  r.repurposedFrom = r.repurposedFromKey ? keyToRow.get(r.repurposedFromKey).id : '';
+  r.repurposedFrom = r.repurposedFromKey ? keyToRow.get(r.repurposedFromKey)?.id || '' : '';
   delete r.repurposedFromKey;
   delete r._order;
 });

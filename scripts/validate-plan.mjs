@@ -50,12 +50,12 @@ export function validatePlan(plan, rules) {
   const badRes = Object.entries(resByWeek).filter(([w, n]) => Number(w) <= 8 && (n < 2 || n > 3));
   check('Reserved slots 2 to 3 per week', badRes.length === 0 && Object.keys(resByWeek).length >= 8, `per week: ${JSON.stringify(resByWeek)}`);
 
-  // 5. Pillar mix (excluding reserved)
-  const eg = filled.filter(isEvergreen).length;
-  const mp = filled.length - eg;
-  const pm = rules.targets.pillarMix;
-  const egPct = pct(eg, filled.length);
-  check('Pillar mix within tolerance', Math.abs(egPct - pm['Evergreen Core']) <= pm.tolerance, `Evergreen ${egPct}%, Pulse ${pct(mp, filled.length)}% (target ${pm['Evergreen Core']}/${pm['Market Pulse']} +/-${pm.tolerance}), reserved excluded`);
+  // 5. Four buckets
+  const bk = rows.reduce((o, r) => ((o[r.stream] = (o[r.stream] || 0) + 1), o), {});
+  const bad = rows.filter((r) => !r.stream);
+  check('Every row belongs to one of the four buckets', bad.length === 0 && Object.keys(bk).length === 4, JSON.stringify(bk));
+  const sat = rows.filter((r) => r.format === 'Long video' && r.day !== 'Sat');
+  check('Long video only on Saturdays', sat.length === 0, `${sat.length} not on Saturday`);
 
   // 6. Funnel mix per 20-day phase (excluding reserved)
   const funnel = {};
@@ -84,11 +84,6 @@ export function validatePlan(plan, rules) {
   for (const [k, set] of seen) for (const d of set) if (set.has(d + 1)) clashes.push(`${k} days ${d},${d + 1}`);
   check('No consecutive-day same format on same channel (Evergreen)', clashes.length === 0, clashes.length ? clashes.slice(0, 5).join('; ') : 'none (Market Pulse rituals exempt)');
 
-  // 8. Repurposing
-  const rep = plan.repurposing || [];
-  const badRep = rep.filter((x) => x.shorts.length < 3 || x.carousel.length < 1 || x.blog.length < 1 || x.email.length < 1);
-  check('Each long video feeds 3+ shorts, 1 carousel, 1 blog, 1 email', rep.length === rules.cadence.longVideoMaxWeeks && badRep.length === 0, `${rep.length} long videos, ${badRep.length} incomplete`);
-
   // 9. Blogs have keywords
   const blogsNoKw = rows.filter((r) => r.format === 'Blog' && !r.targetKeyword);
   check('Every blog has a target keyword', blogsNoKw.length === 0, `${blogsNoKw.length} missing`);
@@ -106,7 +101,7 @@ export function validatePlan(plan, rules) {
     checks,
     counts,
     funnel,
-    totals: { rows: rows.length, filled: filled.length, reserved: rows.length - filled.length, evergreen: eg, pulse: mp },
+    totals: { rows: rows.length, filled: filled.length, reserved: rows.length - filled.length },
     byFormat: tally('format'),
     byPillar: tally('pillar'),
   };
@@ -114,7 +109,7 @@ export function validatePlan(plan, rules) {
 
 export function printReport(rep) {
   console.log('\n=== VALIDATION SUMMARY ===');
-  console.log(`Rows: ${rep.totals.rows} (planned ${rep.totals.filled}, reserved ${rep.totals.reserved}); Evergreen ${rep.totals.evergreen}, Pulse ${rep.totals.pulse}`);
+  console.log(`Rows: ${rep.totals.rows} (planned ${rep.totals.filled}, reserved ${rep.totals.reserved})`);
   for (const ch of rep.checks) console.log(`${ch.ok ? 'PASS' : 'FAIL'}  ${ch.name}: ${ch.detail}`);
   console.log(`\nResult: ${rep.ok ? 'ALL CHECKS PASSED' : 'SOME CHECKS FAILED'}\n`);
 }
