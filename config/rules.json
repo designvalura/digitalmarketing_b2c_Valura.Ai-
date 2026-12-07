@@ -1,7 +1,7 @@
 {
   "brand": "Valura.Ai",
   "description": "AI wealth platform for India-first retail investors (NRI and GCC secondary). Global and domestic investing, goals, discipline.",
-  "startDate": "2027-01-04",
+  "startDate": "2026-12-08",
   "totalDays": 60,
   "timezone": "IST",
   "monthSplitDay": 30,
@@ -14,7 +14,7 @@
       "Mon",
       "Thu"
     ],
-    "blogStubExtraOnDay": 60,
+    "blogStubExtraOnDay": 59,
     "newsletterWeekday": "Thu",
     "newsletterMaxWeeks": 8,
     "redditDays": [
@@ -31,13 +31,14 @@
     "wrapMaxWeeks": 8,
     "reservedPerWeek": 2,
     "reservedOverrides": {
-      "5": 3
+      "8": 3
     },
     "reservedStubCount": 1,
     "reservedWeekdays": [
       "Tue",
       "Thu"
-    ]
+    ],
+    "reservedStubWeekday": "Thu"
   },
   "targets": {
     "pillarMix": {

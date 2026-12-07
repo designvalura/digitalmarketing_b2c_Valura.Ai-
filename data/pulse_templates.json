@@ -112,13 +112,32 @@
     ]
   },
   "eventNotes": {
-    "23": "US central bank (FOMC) meeting expected around 26 to 27 Jan 2027. Verify date.",
-    "26": "Economic Survey expected around this date. Verify.",
-    "29": "Union Budget expected on 1 Feb 2027. Verify date and prepare Budget-day template.",
-    "31": "RBI MPC decision expected in the first week of Feb 2027. Verify date.",
-    "33": "RBI MPC decision window. Verify date."
+    "2026-12-09": "US central bank (FOMC) meeting expected around 8 to 9 Dec 2026. Verify date.",
+    "2027-01-27": "US central bank (FOMC) meeting expected around 26 to 27 Jan 2027. Verify date.",
+    "2027-01-29": "Economic Survey expected around this date. Verify.",
+    "2027-02-01": "Union Budget expected on 1 Feb 2027. Verify date and prepare Budget-day template.",
+    "2027-02-03": "RBI MPC decision expected in the first week of Feb 2027. Verify date.",
+    "2027-02-04": "RBI MPC decision window. Verify date."
   },
   "wraps": [
+    {
+      "theme": "Global cues",
+      "carousel": "Week in Markets, [DATE RANGE]: what moved world markets",
+      "short": "Global markets this week: [REGION] [CHANGE], [REGION] [CHANGE]. The one takeaway: [ONE LINE].",
+      "email": "Week in Markets: what the world did this week"
+    },
+    {
+      "theme": "Year-end review",
+      "carousel": "Week in Markets, [DATE RANGE]: what 2026 taught investors in 5 slides",
+      "short": "2026 in 45 seconds: best [ASSET], worst [ASSET], and the one habit that mattered: [HABIT].",
+      "email": "Week in Markets: what 2026 taught investors"
+    },
+    {
+      "theme": "Holiday week",
+      "carousel": "Week in Markets, [DATE RANGE]: slow markets, loud headlines",
+      "short": "Holiday week in 45 seconds: Nifty [CHANGE], volumes [LOW/HIGH], and what to ignore: [NOISE].",
+      "email": "Week in Markets: the quiet week, explained"
+    },
     {
       "theme": "New year, new rules",
       "carousel": "Week in Markets, [DATE RANGE]: the 5 things that mattered",
@@ -132,40 +151,22 @@
       "email": "Week in Markets: earnings season opens"
     },
     {
-      "theme": "Global cues",
-      "carousel": "Week in Markets, [DATE RANGE]: what moved world markets",
-      "short": "Global markets this week: [REGION] [CHANGE], [REGION] [CHANGE]. The one takeaway: [ONE LINE].",
-      "email": "Week in Markets: what the world did this week"
-    },
-    {
-      "theme": "Pre-Budget positioning",
-      "carousel": "Budget is [N] days away: what to ignore and what to watch",
-      "short": "Budget is coming. Three things investors keep getting wrong: [MYTH 1], [MYTH 2], [MYTH 3].",
-      "email": "Week in Markets: the Budget primer"
-    },
-    {
-      "theme": "Budget week",
-      "carousel": "Budget [YEAR] in 7 slides: what changed for investors",
-      "short": "Budget in 60 seconds: [TAX CHANGE], [MARKET REACTION], what not to do: [ACTION].",
-      "email": "Week in Markets: Budget special"
-    },
-    {
-      "theme": "Policy and rates",
-      "carousel": "RBI, rates and your money: what the decision means",
-      "short": "RBI decision in 45 seconds: repo [DECISION]. What it means for EMIs and FDs: [ONE LINE].",
-      "email": "Week in Markets: the RBI decision explained"
-    },
-    {
       "theme": "Tax season",
       "carousel": "Week in Markets, [DATE RANGE]: and 3 tax moves before March",
       "short": "This week in markets, plus one tax move before March: [TAX MOVE].",
       "email": "Week in Markets: plus your pre-March tax checklist"
     },
     {
-      "theme": "Two months in",
-      "carousel": "Week in Markets, [DATE RANGE]: 8 weeks of markets in 8 slides",
-      "short": "Eight weeks of markets in 60 seconds: [THEME 1], [THEME 2], [THEME 3].",
-      "email": "Week in Markets: 8 weeks in, what stuck"
+      "theme": "Policy week ahead",
+      "carousel": "Week in Markets, [DATE RANGE]: the Fed, the Budget and what to ignore",
+      "short": "Policy week ahead in 45 seconds: [EVENT 1], [EVENT 2]. What a long-term investor should do: [ONE LINE].",
+      "email": "Week in Markets: the policy week ahead"
+    },
+    {
+      "theme": "Pre-Budget positioning",
+      "carousel": "Budget is [N] days away: what to ignore and what to watch",
+      "short": "Budget is coming. Three things investors keep getting wrong: [MYTH 1], [MYTH 2], [MYTH 3].",
+      "email": "Week in Markets: the Budget primer"
     }
   ],
   "reserved": {

@@ -173,7 +173,7 @@ days.forEach((d) => {
   const variants = pulse.snapshots[d.day];
   const v = variants[(d.week - 1) % variants.length];
   const f = pulse.snapshotFunnel[String(d.month)][d.day];
-  const event = pulse.eventNotes[String(d.n)];
+  const event = pulse.eventNotes[d.date];
   add({ key: `snap-${d.n}`, day: d.n, pillar: MP, bucket: 'PS', funnel: f, format: 'Story', channels: ['Instagram', 'WhatsApp', 'LinkedIn'], topic: v[0], hook: v[1], keyMessage: v[2], cta: pulse.cta[f], series: 'Morning Pulse', time: rules.times.snapshot, owner: rules.owners.pulse, template: true, flags: 'vf', notes: ['Fill-in template: replace [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn post. Informational only, not investment advice.', event].filter(Boolean).join(' | ') });
 });
 
@@ -194,7 +194,7 @@ byWeekday(C.wrapWeekday, C.wrapMaxWeeks).forEach((d, i) => {
 });
 
 // ---------- Market Pulse: reserved Breaking Brief slots ----------
-const fixedSlots = { 25: 'US Fed decision', 29: 'Union Budget reaction', 32: 'RBI MPC decision' };
+const fixedSlots = { '2027-01-28': 'US Fed decision', '2027-02-01': 'Union Budget reaction', '2027-02-04': 'RBI MPC decision' };
 const slotNames = pulse.reserved.slots.filter((x) => !Object.values(fixedSlots).includes(x));
 let slotIdx = 0;
 const nextSlot = () => slotNames[slotIdx++ % slotNames.length];
@@ -209,10 +209,11 @@ for (let w = 1; w <= 8; w++) {
   cand.sort((a, b) => a.n - b.n);
   reservedDays.push(...cand.slice(0, count).map((d) => d.n));
 }
-const stubDays = days.filter((d) => d.week === 9 && C.reservedWeekdays.includes(d.day)).slice(0, C.reservedStubCount);
+const stubWd = C.reservedStubWeekday ? [C.reservedStubWeekday] : C.reservedWeekdays;
+const stubDays = days.filter((d) => d.week === 9 && stubWd.includes(d.day)).slice(0, C.reservedStubCount);
 reservedDays.push(...stubDays.map((d) => d.n));
 reservedDays.forEach((n) => {
-  const slot = fixedSlots[n] || nextSlot();
+  const slot = fixedSlots[days[n - 1].date] || nextSlot();
   add({ key: `res-${n}`, day: n, pillar: MP, bucket: 'BB', funnel: 'TOFU', format: 'Single post', channels: ['LinkedIn', 'Instagram', 'WhatsApp'], topic: `RESERVED: ${slot}`, hook: pulse.reserved.hook, keyMessage: pulse.reserved.message, cta: pulse.reserved.cta, series: 'Breaking Brief', time: rules.times.reserved, template: true, reserved: true, flags: 'vf', notes: `Reserved slot tagged: ${slot}. Leave empty unless news breaks. Compliance to approve wording before posting.` });
 });
 
