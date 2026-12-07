@@ -46,14 +46,14 @@ UID:VAL-003@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261208T130000
 DTEND;TZID=Asia/Kolkata:20261208T133000
-SUMMARY:[BOFU] Valura in 30: Valura in 30: your whole wealth\, one screen
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Valura in 30\nC
+SUMMARY:[MOFU] Valura in 30: Valura in 30: your whole wealth\, one screen
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Valura in 30\nC
  hannels: Instagram\, YouTube\, LinkedIn\nHook: Valura in 30: your whole we
  alth\, one screen\nKey message: Command Centre shows stocks\, ETFs\, funds
-  and gold together.\nCTA: Try Command Centre\, link in bio.\nKPI: Link cli
- cks\, signups\nOwner: Satakshi\nStatus: Scripting\nNotes: Cross-post Reels
- \, Shorts\, LinkedIn video. Captions burned in. | Add: Investments are sub
- ject to market risk. Past performance is not indicative of future returns.
+  and gold together.\nCTA: Save this for later.\nKPI: Saves\, shares\nOwner
+ : Satakshi\nStatus: Scripting\nNotes: Cross-post Reels\, Shorts\, LinkedIn
+  video. Captions burned in. | Add: Investments are subject to market risk.
+  Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -62,15 +62,15 @@ UID:VAL-004@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261208T183000
 DTEND;TZID=Asia/Kolkata:20261208T190000
-SUMMARY:[BOFU] Tool Tuesday: SIP Calculator: see the monthly plan
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
+SUMMARY:[MOFU] Tool Tuesday: SIP Calculator: see the monthly plan
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
  hannels: LinkedIn\, Instagram\nHook: How much should you invest each month
   to reach a number?\nKey message: Enter goal\, years and an assumed return
   to see a rough monthly amount. Assumptions are not promises.\nCTA: Try th
- e SIP calculator.\nKPI: Link clicks\, signups\nOwner: Soham\nStatus: Scrip
- ting\nNotes: Confirm tool is live before posting | Illustrative example on
- ly. Not a projection or guarantee of returns. | Verify facts and figures a
- gainst a primary source before publishing.
+ e SIP calculator.\nKPI: Saves\, shares\nOwner: Soham\nStatus: Scripting\nN
+ otes: Confirm tool is live before posting | Illustrative example only. Not
+  a projection or guarantee of returns. | Verify facts and figures against 
+ a primary source before publishing.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -158,16 +158,15 @@ UID:VAL-009@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261209T183000
 DTEND;TZID=Asia/Kolkata:20261209T190000
-SUMMARY:[BOFU] Walkthrough Wednesday: Command Centre: all your investments
+SUMMARY:[MOFU] Walkthrough Wednesday: Command Centre: all your investments
   in one screen
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Walkthrough Wed
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Walkthrough Wed
  nesday\nChannels: LinkedIn\, Instagram\nHook: The average investor checks 
  four apps to see their wealth. Here is one screen.\nKey message: Command C
  entre brings stocks\, ETFs\, funds\, gold and more into a single view.\nCT
- A: Connect your accounts on Valura.\nKPI: Link clicks\, signups\nOwner: Bh
- oomi\nStatus: Scripting\nNotes: Record screen demo\, 60 seconds | Add: Inv
- estments are subject to market risk. Past performance is not indicative of
-  future returns.
+ A: Save this for later.\nKPI: Saves\, shares\nOwner: Bhoomi\nStatus: Scrip
+ ting\nNotes: Record screen demo\, 60 seconds | Add: Investments are subjec
+ t to market risk. Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -310,16 +309,16 @@ UID:VAL-017@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261211T084500
 DTEND;TZID=Asia/Kolkata:20261211T091500
-SUMMARY:[BOFU] Morning Pulse: Morning Pulse: Gold and Crude
-DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Gold and Crude
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Gold at [LEVEL]\, crude at 
  [LEVEL]. Why it matters to your portfolio: [ONE LINE].\nKey message: Commo
  dities show up in inflation\, currency and sector returns. Keep an eye\, d
- o not chase.\nCTA: See your own portfolio on Valura Command Centre.\nKPI: 
- Link taps\, signups\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: 
- replace [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + 
- LinkedIn post. Informational only\, not investment advice. | Verify facts 
- and figures against a primary source before publishing.
+ o not chase.\nCTA: Get Week in Markets every Saturday.\nKPI: Link taps\, r
+ eplies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRAC
+ KETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn post
+ . Informational only\, not investment advice. | Verify facts and figures a
+ gainst a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -448,13 +447,13 @@ UID:VAL-025@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261212T183000
 DTEND;TZID=Asia/Kolkata:20261212T190000
-SUMMARY:[BOFU] Starter Saturday: Start in 10 minutes: your first goal
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Starter Saturda
+SUMMARY:[MOFU] Starter Saturday: Start in 10 minutes: your first goal
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Starter Saturda
  y\nChannels: LinkedIn\, Instagram\nHook: No jargon. Ten minutes. One goal.
  \nKey message: Name a goal\, add a date\, see a monthly number\, start sma
- ll.\nCTA: Create your free account.\nKPI: Link clicks\, signups\nOwner: Bh
- oomi\nStatus: Scripting\nNotes: Add: Investments are subject to market ris
- k. Past performance is not indicative of future returns.
+ ll.\nCTA: Save this for later.\nKPI: Saves\, shares\nOwner: Bhoomi\nStatus
+ : Scripting\nNotes: Add: Investments are subject to market risk. Past perf
+ ormance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -535,19 +534,20 @@ UID:VAL-030@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261214T100000
 DTEND;TZID=Asia/Kolkata:20261214T103000
-SUMMARY:[BOFU] The Valura Playbook: NRI Investing From the UAE: FEMA\, LRS
+SUMMARY:[MOFU] The Valura Playbook: NRI Investing From the UAE: FEMA\, LRS
  \, GIFT City and Tax Explained
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: Living in the UAE and investing in Ind
  ia or globally? Here are the rules and routes in plain English.\nKey messa
  ge: Target keyword: NRI investing UAE India. Living in the UAE and investi
  ng in India or globally? Here are the rules and routes in plain English.\n
- CTA: Start your plan on Valura.\nKPI: CTA clicks\, signups\nOwner: Manas\n
- Status: Scripting\nNotes: H2s plus FAQ block with schema. Internal link to
-  the free tool. | Tax rules change. Confirm current rates and rules before
-  publishing. Not tax advice. | Global investing carries currency and count
- ry risk. | Regulatory and licence wording must be approved by compliance. 
- | Verify facts and figures against a primary source before publishing.
+ CTA: Talk to Valura about your NRI route.\nKPI: Time on page\, email signu
+ ps\nOwner: Manas\nStatus: Scripting\nNotes: H2s plus FAQ block with schema
+ . Internal link to the free tool. | Tax rules change. Confirm current rate
+ s and rules before publishing. Not tax advice. | Global investing carries 
+ currency and country risk. | Regulatory and licence wording must be approv
+ ed by compliance. | Verify facts and figures against a primary source befo
+ re publishing.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -650,15 +650,15 @@ UID:VAL-036@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261215T183000
 DTEND;TZID=Asia/Kolkata:20261215T190000
-SUMMARY:[BOFU] Tool Tuesday: Goal and EMI Calculator
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
+SUMMARY:[MOFU] Tool Tuesday: Goal and EMI Calculator
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
  hannels: LinkedIn\, Instagram\nHook: Buying something big? Check the EMI b
  efore the excitement.\nKey message: Compare EMI against your monthly surpl
  us before committing to a loan.\nCTA: Try the Goal and EMI calculator.\nKP
- I: Link clicks\, signups\nOwner: Soham\nStatus: Idea\nNotes: Confirm tool 
- is live before posting | Illustrative example only. Not a projection or gu
- arantee of returns. | Verify facts and figures against a primary source be
- fore publishing.
+ I: Saves\, shares\nOwner: Soham\nStatus: Idea\nNotes: Confirm tool is live
+  before posting | Illustrative example only. Not a projection or guarantee
+  of returns. | Verify facts and figures against a primary source before pu
+ blishing.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -789,16 +789,17 @@ UID:VAL-043@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261217T073000
 DTEND;TZID=Asia/Kolkata:20261217T080000
-SUMMARY:[BOFU] The Valura Letter: Valura Letter: Your yearly global invest
+SUMMARY:[MOFU] The Valura Letter: Valura Letter: Your yearly global invest
  ing allowance\, explained
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Lett
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Lett
  er\nChannels: Email\nHook: Most residents never use their LRS allowance. A
   quick guide to what it is and what to check first.\nKey message: Subject 
- line: Your yearly global investing allowance\, explained\nCTA: Start free 
- on Valura\, it takes 10 minutes.\nKPI: Signups\, demo bookings\nOwner: Man
- as\nStatus: Idea\nNotes: Subject under 50 characters. Footer disclaimer an
- d unsubscribe link. | Add: Investments are subject to market risk. Past pe
- rformance is not indicative of future returns.
+ line: Your yearly global investing allowance\, explained\nCTA: Hit reply w
+ ith your questions\, we will answer in next week's letter.\nKPI: Click rat
+ e\, WhatsApp signups\nOwner: Manas\nStatus: Idea\nNotes: Subject under 50 
+ characters. Footer disclaimer and unsubscribe link. | Add: Investments are
+  subject to market risk. Past performance is not indicative of future retu
+ rns.
 CATEGORIES:Evergreen Core,Email
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -825,21 +826,21 @@ UID:VAL-045@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261217T100000
 DTEND;TZID=Asia/Kolkata:20261217T103000
-SUMMARY:[BOFU] The Valura Playbook: LRS Explained: How Much Can You Invest
+SUMMARY:[MOFU] The Valura Playbook: LRS Explained: How Much Can You Invest
   Abroad Each Year?
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: LRS lets residents send money abroad e
  ach year. Here is what it covers\, how much\, and what to check first.\nKe
  y message: Target keyword: LRS limit for investing abroad. LRS lets reside
  nts send money abroad each year. Here is what it covers\, how much\, and w
- hat to check first.\nCTA: Start your plan on Valura.\nKPI: CTA clicks\, si
- gnups\nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block. Internal lin
- k to the free tool. | Add: Investments are subject to market risk. Past pe
- rformance is not indicative of future returns. | Global investing carries 
- currency and country risk. | Tax rules change. Confirm current rates and r
- ules before publishing. Not tax advice. | Verify facts and figures against
-  a primary source before publishing. | Regulatory and licence wording must
-  be approved by compliance.
+ hat to check first.\nCTA: Open the checklist and talk to Valura support be
+ fore you remit.\nKPI: Time on page\, email signups\nOwner: Manas\nStatus: 
+ Idea\nNotes: H2s plus FAQ block. Internal link to the free tool. | Add: In
+ vestments are subject to market risk. Past performance is not indicative o
+ f future returns. | Global investing carries currency and country risk. | 
+ Tax rules change. Confirm current rates and rules before publishing. Not t
+ ax advice. | Verify facts and figures against a primary source before publ
+ ishing. | Regulatory and licence wording must be approved by compliance.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -902,16 +903,16 @@ UID:VAL-049@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261218T084500
 DTEND;TZID=Asia/Kolkata:20261218T091500
-SUMMARY:[BOFU] Morning Pulse: Morning Pulse: Friday Check-in
-DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Friday Check-in
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Week so far: Nifty [WEEK CH
  ANGE]\, gold [WEEK CHANGE]\, rupee [WEEK CHANGE]. One thing to do this wee
  kend: [ACTION].\nKey message: Use Friday for a calm review\, not a reactio
- n.\nCTA: See your own portfolio on Valura Command Centre.\nKPI: Link taps\
- , signups\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [B
- RACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn p
- ost. Informational only\, not investment advice. | Verify facts and figure
- s against a primary source before publishing.
+ n.\nCTA: Get Week in Markets every Saturday.\nKPI: Link taps\, replies\nOw
+ ner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRACKETS] with
+  live data. Instagram Story + WhatsApp broadcast + LinkedIn post. Informat
+ ional only\, not investment advice. | Verify facts and figures against a p
+ rimary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1040,15 +1041,15 @@ UID:VAL-057@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261219T183000
 DTEND;TZID=Asia/Kolkata:20261219T190000
-SUMMARY:[BOFU] Starter Saturday: What you need to open an account: KYC che
+SUMMARY:[MOFU] Starter Saturday: What you need to open an account: KYC che
  cklist
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Starter Saturda
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Starter Saturda
  y\nChannels: LinkedIn\, Instagram\nHook: Ready to start? Keep these docume
  nts handy.\nKey message: KYC essentials: identity\, address proof\, bank a
- ccount and a photo. Exact list depends on route.\nCTA: Start your KYC on V
- alura.\nKPI: Link clicks\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Re
- gulatory and licence wording must be approved by compliance. | Verify fact
- s and figures against a primary source before publishing.
+ ccount and a photo. Exact list depends on route.\nCTA: Save this for later
+ .\nKPI: Saves\, shares\nOwner: Bhoomi\nStatus: Idea\nNotes: Regulatory and
+  licence wording must be approved by compliance. | Verify facts and figure
+ s against a primary source before publishing.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1258,16 +1259,16 @@ UID:VAL-069@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261222T183000
 DTEND;TZID=Asia/Kolkata:20261222T190000
-SUMMARY:[BOFU] Tool Tuesday: XIRR: your real return on irregular investmen
+SUMMARY:[MOFU] Tool Tuesday: XIRR: your real return on irregular investmen
  ts
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
  hannels: LinkedIn\, Instagram\nHook: Your returns are not what the app hea
  dline says. XIRR shows the real one.\nKey message: XIRR accounts for the t
  iming of each cash flow\, which makes SIP returns honest.\nCTA: Calculate 
- yours with the XIRR tool.\nKPI: Link clicks\, signups\nOwner: Soham\nStatu
- s: Idea\nNotes: Confirm tool is live before posting | Illustrative example
-  only. Not a projection or guarantee of returns. | Verify facts and figure
- s against a primary source before publishing.
+ yours with the XIRR tool.\nKPI: Saves\, shares\nOwner: Soham\nStatus: Idea
+ \nNotes: Confirm tool is live before posting | Illustrative example only. 
+ Not a projection or guarantee of returns. | Verify facts and figures again
+ st a primary source before publishing.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1351,15 +1352,15 @@ UID:VAL-074@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261223T183000
 DTEND;TZID=Asia/Kolkata:20261223T190000
-SUMMARY:[BOFU] Walkthrough Wednesday: Compass: turn life goals into a plan
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Walkthrough Wed
+SUMMARY:[MOFU] Walkthrough Wednesday: Compass: turn life goals into a plan
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Walkthrough Wed
  nesday\nChannels: LinkedIn\, Instagram\nHook: Tell Compass your goal and d
  ate. It builds the plan.\nKey message: Compass links goals to monthly amou
- nts and a suggested mix\, with reasons.\nCTA: Set your first goal in Compa
- ss.\nKPI: Link clicks\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Recor
- d screen demo\, 60 seconds | Add: Investments are subject to market risk. 
- Past performance is not indicative of future returns. | Illustrative examp
- le only. Not a projection or guarantee of returns.
+ nts and a suggested mix\, with reasons.\nCTA: Save this for later.\nKPI: S
+ aves\, shares\nOwner: Bhoomi\nStatus: Idea\nNotes: Record screen demo\, 60
+  seconds | Add: Investments are subject to market risk. Past performance i
+ s not indicative of future returns. | Illustrative example only. Not a pro
+ jection or guarantee of returns.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1368,16 +1369,16 @@ UID:VAL-075@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261224T073000
 DTEND;TZID=Asia/Kolkata:20261224T080000
-SUMMARY:[BOFU] The Valura Letter: Valura Letter: The tax questions everyon
+SUMMARY:[MOFU] The Valura Letter: Valura Letter: The tax questions everyon
  e asks about global investing
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Lett
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Lett
  er\nChannels: Email\nHook: Three tax questions\, three short answers\, and
   one tool that does the math for you.\nKey message: Subject line: The tax 
- questions everyone asks about global investing\nCTA: Start free on Valura\
- , it takes 10 minutes.\nKPI: Signups\, demo bookings\nOwner: Manas\nStatus
- : Idea\nNotes: Subject under 50 characters. Footer disclaimer and unsubscr
- ibe link. | Add: Investments are subject to market risk. Past performance 
- is not indicative of future returns.
+ questions everyone asks about global investing\nCTA: Reply with your tax q
+ uestion\, we will include it next week.\nKPI: Click rate\, WhatsApp signup
+ s\nOwner: Manas\nStatus: Idea\nNotes: Subject under 50 characters. Footer 
+ disclaimer and unsubscribe link. | Add: Investments are subject to market 
+ risk. Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Email
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1499,16 +1500,16 @@ UID:VAL-082@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261225T084500
 DTEND;TZID=Asia/Kolkata:20261225T091500
-SUMMARY:[BOFU] Morning Pulse: Morning Pulse: Gold and Crude
-DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Gold and Crude
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Gold at [LEVEL]\, crude at 
  [LEVEL]. Why it matters to your portfolio: [ONE LINE].\nKey message: Commo
  dities show up in inflation\, currency and sector returns. Keep an eye\, d
- o not chase.\nCTA: See your own portfolio on Valura Command Centre.\nKPI: 
- Link taps\, signups\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: 
- replace [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + 
- LinkedIn post. Informational only\, not investment advice. | Verify facts 
- and figures against a primary source before publishing.
+ o not chase.\nCTA: Get Week in Markets every Saturday.\nKPI: Link taps\, r
+ eplies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRAC
+ KETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn post
+ . Informational only\, not investment advice. | Verify facts and figures a
+ gainst a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1638,14 +1639,13 @@ UID:VAL-090@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261226T183000
 DTEND;TZID=Asia/Kolkata:20261226T190000
-SUMMARY:[BOFU] Starter Saturday: How much should a beginner invest?
-DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Starter Saturda
+SUMMARY:[MOFU] Starter Saturday: How much should a beginner invest?
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Starter Saturda
  y\nChannels: LinkedIn\, Instagram\nHook: Start with a number you will not 
  stop.\nKey message: A sustainable amount beats an ambitious one. Increase 
- each year.\nCTA: Start free on Valura\, it takes 10 minutes.\nKPI: Link cl
- icks\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Add: Investments are s
- ubject to market risk. Past performance is not indicative of future return
- s.
+ each year.\nCTA: Pick your SIP number.\nKPI: Saves\, shares\nOwner: Bhoomi
+ \nStatus: Idea\nNotes: Add: Investments are subject to market risk. Past p
+ erformance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1704,16 +1704,16 @@ UID:VAL-094@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261228T084500
 DTEND;TZID=Asia/Kolkata:20261228T091500
-SUMMARY:[TOFU] Morning Pulse: Morning Pulse: Week Ahead
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Week Ahead
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Nifty opened the week at [N
  IFTY LEVEL]. Three things to watch: [EVENT 1]\, [EVENT 2]\, [EVENT 3].\nKe
  y message: Plan for the week\, ignore the noise. Only act if one of these 
- changes your goal.\nCTA: Follow for the daily pulse.\nKPI: Story views\, r
- eplies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRAC
- KETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn post
- . Informational only\, not investment advice. | Verify facts and figures a
- gainst a primary source before publishing.
+ changes your goal.\nCTA: Get Week in Markets every Saturday.\nKPI: Link ta
+ ps\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace
+  [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedI
+ n post. Informational only\, not investment advice. | Verify facts and fig
+ ures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1741,16 +1741,17 @@ UID:VAL-096@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261228T110000
 DTEND;TZID=Asia/Kolkata:20261228T113000
-SUMMARY:[TOFU] Answer\, Don't Pitch: Why does the rupee keep falling and s
+SUMMARY:[MOFU] Answer\, Don't Pitch: Why does the rupee keep falling and s
  hould I care?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: As an investor\, yes a little. Here is why.
  \nKey message: Currency drift changes what rupees buy abroad. Global asset
- s can offset it\, with risks.\nCTA: No link.\nKPI: Upvotes\, views\nOwner:
-  Bhoomi\nStatus: Idea\nNotes: Check subreddit rules first (for example r/I
- ndiaInvestments\, r/personalfinanceindia). Disclose affiliation if Valura 
- is mentioned. | Global investing carries currency and country risk. | Illu
- strative example only. Not a projection or guarantee of returns.
+ s can offset it\, with risks.\nCTA: No link. Offer a resource if asked.\nK
+ PI: Upvotes\, profile visits\nOwner: Bhoomi\nStatus: Idea\nNotes: Check su
+ breddit rules first (for example r/IndiaInvestments\, r/personalfinanceind
+ ia). Disclose affiliation if Valura is mentioned. | Global investing carri
+ es currency and country risk. | Illustrative example only. Not a projectio
+ n or guarantee of returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1759,18 +1760,18 @@ UID:VAL-097@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261228T130000
 DTEND;TZID=Asia/Kolkata:20261228T133000
-SUMMARY:[MOFU] Real Investor\, Real Question: Real Investor\, Real Questio
+SUMMARY:[BOFU] Real Investor\, Real Question: Real Investor\, Real Questio
  n: Short term vs long term on foreign assets
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Real Investor\,
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Real Investor\,
   Real Question\nChannels: Instagram\, YouTube\, LinkedIn\nHook: Short term
   or long term? The holding period decides your tax. Here is the simple ver
  sion.\nKey message: Holding period and asset type decide the rate\, so che
- ck both.\nCTA: Try the Investment Tax Calculator.\nKPI: Saves\, shares\nOw
- ner: Satakshi\nStatus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn v
- ideo. Captions burned in. | Tax rules change. Confirm current rates and ru
- les before publishing. Not tax advice. | Global investing carries currency
-  and country risk. | Verify facts and figures against a primary source bef
- ore publishing.
+ ck both.\nCTA: Try it on Valura\, link in bio.\nKPI: Link clicks\, signups
+ \nOwner: Satakshi\nStatus: Idea\nNotes: Cross-post Reels\, Shorts\, Linked
+ In video. Captions burned in. | Tax rules change. Confirm current rates an
+ d rules before publishing. Not tax advice. | Global investing carries curr
+ ency and country risk. | Verify facts and figures against a primary source
+  before publishing.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1836,11 +1837,11 @@ SUMMARY:[BOFU] Tool Tuesday: FD and RD Calculator vs real return
 DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
  hannels: LinkedIn\, Instagram\nHook: FD maturity value looks great until y
  ou subtract inflation.\nKey message: Compare maturity value with inflation
- -adjusted value to see real growth.\nCTA: Try the FD/RD calculator.\nKPI: 
- Link clicks\, signups\nOwner: Soham\nStatus: Idea\nNotes: Confirm tool is 
- live before posting | Illustrative example only. Not a projection or guara
- ntee of returns. | Verify facts and figures against a primary source befor
- e publishing.
+ -adjusted value to see real growth.\nCTA: Start free on Valura\, it takes 
+ 10 minutes.\nKPI: Link clicks\, signups\nOwner: Soham\nStatus: Idea\nNotes
+ : Confirm tool is live before posting | Illustrative example only. Not a p
+ rojection or guarantee of returns. | Verify facts and figures against a pr
+ imary source before publishing.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1849,19 +1850,19 @@ UID:VAL-102@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261229T190000
 DTEND;TZID=Asia/Kolkata:20261229T193000
-SUMMARY:[MOFU] The Valura Deep Dive: Your first global portfolio in 3 step
+SUMMARY:[BOFU] The Valura Deep Dive: Your first global portfolio in 3 step
  s
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Deep
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Deep
   Dive\nChannels: YouTube\nHook: Step one\, pick the building block. Step t
  wo\, pick the mix. Step three\, automate. Fifteen minutes.\nKey message: S
  tart with broad\, low-cost building blocks\, pick a global share you can s
  tick with\, then automate the investing so behaviour does not get in the w
- ay.\nCTA: Build a sample mix in the Asset Class Explorer.\nKPI: Avg view d
- uration\, saves\nOwner: Riya\nStatus: Idea\nNotes: Chapters in description
- . Pinned comment with the tool link. | Add: Investments are subject to mar
- ket risk. Past performance is not indicative of future returns. | Global i
- nvesting carries currency and country risk. | Illustrative example only. N
- ot a projection or guarantee of returns.
+ ay.\nCTA: Try it on Valura\, link in bio.\nKPI: Clicks to signup\, demo bo
+ okings\nOwner: Riya\nStatus: Idea\nNotes: Chapters in description. Pinned 
+ comment with the tool link. | Add: Investments are subject to market risk.
+  Past performance is not indicative of future returns. | Global investing 
+ carries currency and country risk. | Illustrative example only. Not a proj
+ ection or guarantee of returns.
 CATEGORIES:Evergreen Core,Long video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1905,18 +1906,18 @@ UID:VAL-105@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261230T110000
 DTEND;TZID=Asia/Kolkata:20261230T113000
-SUMMARY:[MOFU] Answer\, Don't Pitch: How do dollar bonds work for an India
+SUMMARY:[BOFU] Answer\, Don't Pitch: How do dollar bonds work for an India
  n investor?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: They pay interest in dollars. Here is what 
  to weigh.\nKey message: Currency exposure\, rate risk\, credit risk and ta
- x all matter.\nCTA: No link.\nKPI: Upvotes\, profile visits\nOwner: Bhoomi
- \nStatus: Idea\nNotes: Check subreddit rules first (for example r/IndiaInv
- estments\, r/personalfinanceindia). Disclose affiliation if Valura is ment
- ioned. | Global investing carries currency and country risk. | Add: Invest
- ments are subject to market risk. Past performance is not indicative of fu
- ture returns. | Tax rules change. Confirm current rates and rules before p
- ublishing. Not tax advice.
+ x all matter.\nCTA: Mention Valura only if asked\, with disclosure.\nKPI: 
+ Profile visits\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Check subred
+ dit rules first (for example r/IndiaInvestments\, r/personalfinanceindia).
+  Disclose affiliation if Valura is mentioned. | Global investing carries c
+ urrency and country risk. | Add: Investments are subject to market risk. P
+ ast performance is not indicative of future returns. | Tax rules change. C
+ onfirm current rates and rules before publishing. Not tax advice.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1944,18 +1945,18 @@ UID:VAL-107@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261230T183000
 DTEND;TZID=Asia/Kolkata:20261230T190000
-SUMMARY:[MOFU] Deep Dive Recap: A starter allocation\, explained (illustra
+SUMMARY:[BOFU] Deep Dive Recap: A starter allocation\, explained (illustra
  tive)
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Deep Dive Recap
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Deep Dive Recap
  \nChannels: LinkedIn\, Instagram\nHook: A starter mix in four buckets. Thi
  s is an example\, not advice.\nKey message: Core global\, India core\, bon
- ds or gold\, and a small satellite. Why each one exists.\nCTA: Save this\,
-  then build yours on Valura.\nKPI: Saves\, shares\nOwner: Bhoomi\nStatus: 
- Idea\nNotes: Recap carousel of this week's Deep Dive. Last slide: save and
-  share. | Add: Investments are subject to market risk. Past performance is
-  not indicative of future returns. | Global investing carries currency and
-  country risk. | Illustrative example only. Not a projection or guarantee 
- of returns.
+ ds or gold\, and a small satellite. Why each one exists.\nCTA: Start free 
+ on Valura\, it takes 10 minutes.\nKPI: Link clicks\, signups\nOwner: Bhoom
+ i\nStatus: Idea\nNotes: Recap carousel of this week's Deep Dive. Last slid
+ e: save and share. | Add: Investments are subject to market risk. Past per
+ formance is not indicative of future returns. | Global investing carries c
+ urrency and country risk. | Illustrative example only. Not a projection or
+  guarantee of returns.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1981,16 +1982,16 @@ UID:VAL-109@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261231T084500
 DTEND;TZID=Asia/Kolkata:20261231T091500
-SUMMARY:[MOFU] Morning Pulse: Morning Pulse: What Savers Should Know
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[BOFU] Morning Pulse: Morning Pulse: What Savers Should Know
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Rates today: repo [LEVEL]\,
   10-year [LEVEL]\, FD benchmark [LEVEL]. The takeaway for your savings: [O
  NE LINE].\nKey message: Compare your savings rate with inflation\, not jus
- t with last year.\nCTA: Get Week in Markets every Saturday by email or Wha
- tsApp.\nKPI: Link taps\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-
- in template: replace [BRACKETS] with live data. Instagram Story + WhatsApp
-  broadcast + LinkedIn post. Informational only\, not investment advice. | 
- Verify facts and figures against a primary source before publishing.
+ t with last year.\nCTA: See your portfolio on Command Centre.\nKPI: Link t
+ aps\, signups\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replac
+ e [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + Linked
+ In post. Informational only\, not investment advice. | Verify facts and fi
+ gures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1999,19 +2000,18 @@ UID:VAL-110@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261231T100000
 DTEND;TZID=Asia/Kolkata:20261231T103000
-SUMMARY:[MOFU] The Valura Playbook: How to Build a Globally Diversified Po
+SUMMARY:[BOFU] The Valura Playbook: How to Build a Globally Diversified Po
  rtfolio as an Indian Investor
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: A step-by-step approach to building a 
  diversified portfolio using global and Indian assets.\nKey message: Target
   keyword: global diversified portfolio India. A step-by-step approach to b
  uilding a diversified portfolio using global and Indian assets.\nCTA: Star
- t your plan on Valura.\nKPI: Time on page\, email signups\nOwner: Manas\nS
- tatus: Idea\nNotes: H2s plus FAQ block. Internal link to the free tool. | 
- Add: Investments are subject to market risk. Past performance is not indic
- ative of future returns. | Global investing carries currency and country r
- isk. | Illustrative example only. Not a projection or guarantee of returns
- .
+ t your plan on Valura.\nKPI: CTA clicks\, signups\nOwner: Manas\nStatus: I
+ dea\nNotes: H2s plus FAQ block. Internal link to the free tool. | Add: Inv
+ estments are subject to market risk. Past performance is not indicative of
+  future returns. | Global investing carries currency and country risk. | I
+ llustrative example only. Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2039,15 +2039,16 @@ UID:VAL-112@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261231T183000
 DTEND;TZID=Asia/Kolkata:20261231T190000
-SUMMARY:[MOFU] Case File Thursday: Japan 1989: the one-market warning
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Case File Thurs
+SUMMARY:[BOFU] Case File Thursday: Japan 1989: the one-market warning
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Case File Thurs
  day\nChannels: LinkedIn\, Instagram\nHook: Japan was the world's number 2 
  market in 1989. Then roughly 30 flat years.\nKey message: One-market conce
  ntration can hurt for decades. History does not repeat\, but it rhymes.\nC
- TA: Check your home-bias score.\nKPI: Saves\, shares\nOwner: Soham\nStatus
- : Idea\nNotes: Verify Nikkei data before posting | Add: Investments are su
- bject to market risk. Past performance is not indicative of future returns
- . | Verify facts and figures against a primary source before publishing.
+ TA: Start free on Valura\, it takes 10 minutes.\nKPI: Link clicks\, signup
+ s\nOwner: Soham\nStatus: Idea\nNotes: Verify Nikkei data before posting | 
+ Add: Investments are subject to market risk. Past performance is not indic
+ ative of future returns. | Verify facts and figures against a primary sour
+ ce before publishing.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2056,15 +2057,16 @@ UID:VAL-113@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20261231T200000
 DTEND;TZID=Asia/Kolkata:20261231T203000
-SUMMARY:[TOFU] Answer\, Don't Pitch: Should Indians invest in US stocks?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+SUMMARY:[MOFU] Answer\, Don't Pitch: Should Indians invest in US stocks?
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Quora\nHook: Some should\, in moderation\, after understa
  nding currency and tax.\nKey message: Match to goals and horizon. Avoid co
- ncentration in one country\, including the US.\nCTA: Profile link only.\nK
- PI: Upvotes\, views\nOwner: Bhoomi\nStatus: Idea\nNotes: Answer the exact 
- question. One soft mention at most\, disclosed in profile. | Global invest
- ing carries currency and country risk. | Add: Investments are subject to m
- arket risk. Past performance is not indicative of future returns.
+ ncentration in one country\, including the US.\nCTA: No link. Offer a reso
+ urce if asked.\nKPI: Upvotes\, profile visits\nOwner: Bhoomi\nStatus: Idea
+ \nNotes: Answer the exact question. One soft mention at most\, disclosed i
+ n profile. | Global investing carries currency and country risk. | Add: In
+ vestments are subject to market risk. Past performance is not indicative o
+ f future returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2091,16 +2093,16 @@ UID:VAL-115@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270101T110000
 DTEND;TZID=Asia/Kolkata:20270101T113000
-SUMMARY:[TOFU] Answer\, Don't Pitch: I am 25 with 10k a month. Where do I 
+SUMMARY:[MOFU] Answer\, Don't Pitch: I am 25 with 10k a month. Where do I 
  start?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: Start with the basics: emergency fund\, the
  n a simple diversified SIP.\nKey message: Pick low-cost broad funds\, auto
- mate\, increase yearly.\nCTA: No link.\nKPI: Upvotes\, views\nOwner: Bhoom
- i\nStatus: Idea\nNotes: Check subreddit rules first (for example r/IndiaIn
- vestments\, r/personalfinanceindia). Disclose affiliation if Valura is men
- tioned. | Add: Investments are subject to market risk. Past performance is
-  not indicative of future returns.
+ mate\, increase yearly.\nCTA: No link. Offer a resource if asked.\nKPI: Up
+ votes\, profile visits\nOwner: Bhoomi\nStatus: Idea\nNotes: Check subreddi
+ t rules first (for example r/IndiaInvestments\, r/personalfinanceindia). D
+ isclose affiliation if Valura is mentioned. | Add: Investments are subject
+  to market risk. Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2109,18 +2111,18 @@ UID:VAL-116@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270101T130000
 DTEND;TZID=Asia/Kolkata:20270101T133000
-SUMMARY:[MOFU] Real Investor\, Real Question: Real Investor\, Real Questio
+SUMMARY:[BOFU] Real Investor\, Real Question: Real Investor\, Real Questio
  n: How much global is enough
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Real Investor\,
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Real Investor\,
   Real Question\nChannels: Instagram\, YouTube\, LinkedIn\nHook: How much g
  lobal is enough? Ten\, twenty or thirty percent?\nKey message: It depends 
  on goals\, horizon and comfort with currency swings. Start small and incre
- ase.\nCTA: Use the allocation framework\, link in bio.\nKPI: Saves\, share
- s\nOwner: Riya\nStatus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn 
- video. Captions burned in. | Add: Investments are subject to market risk. 
- Past performance is not indicative of future returns. | Global investing c
- arries currency and country risk. | Illustrative example only. Not a proje
- ction or guarantee of returns.
+ ase.\nCTA: Try it on Valura\, link in bio.\nKPI: Link clicks\, signups\nOw
+ ner: Riya\nStatus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video
+ . Captions burned in. | Add: Investments are subject to market risk. Past 
+ performance is not indicative of future returns. | Global investing carrie
+ s currency and country risk. | Illustrative example only. Not a projection
+  or guarantee of returns.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2162,15 +2164,15 @@ UID:VAL-119@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270102T090000
 DTEND;TZID=Asia/Kolkata:20270102T093000
-SUMMARY:[MOFU] Week in Markets: Week in Markets email: New year\, new rule
+SUMMARY:[BOFU] Week in Markets: Week in Markets email: New year\, new rule
  s
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
  Channels: Email\nHook: Week in Markets: [HEADLINE OF THE WEEK]\nKey messag
  e: Subject line above. Body: 5 bullets from the carousel plus one chart pl
- us one reader question.\nCTA: Forward this to one friend who invests.\nKPI
- : Click rate\, WhatsApp signups\nOwner: Soham\nStatus: Idea\nNotes: Fill-i
- n template. Footer disclaimer and unsubscribe link. | Verify facts and fig
- ures against a primary source before publishing.
+ us one reader question.\nCTA: Start free on Valura\, it takes 10 minutes.\
+ nKPI: Signups\, demo bookings\nOwner: Soham\nStatus: Idea\nNotes: Fill-in 
+ template. Footer disclaimer and unsubscribe link. | Verify facts and figur
+ es against a primary source before publishing.
 CATEGORIES:Market Pulse,Email
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2247,15 +2249,16 @@ UID:VAL-124@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270103T084500
 DTEND;TZID=Asia/Kolkata:20270103T091500
-SUMMARY:[TOFU] Morning Pulse: Week Ahead: Three Dates
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Week Ahead: Three Dates
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Mark three dates: [DATE 1: 
  EVENT]\, [DATE 2: EVENT]\, [DATE 3: EVENT]. Why each matters: [ONE LINE].\
- nKey message: Know the dates\, keep the plan.\nCTA: Follow for the daily p
- ulse.\nKPI: Story views\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill
- -in template: replace [BRACKETS] with live data. Instagram Story + WhatsAp
- p broadcast + LinkedIn post. Informational only\, not investment advice. |
-  Verify facts and figures against a primary source before publishing.
+ nKey message: Know the dates\, keep the plan.\nCTA: Get Week in Markets ev
+ ery Saturday.\nKPI: Link taps\, replies\nOwner: Soham\nStatus: Idea\nNotes
+ : Fill-in template: replace [BRACKETS] with live data. Instagram Story + W
+ hatsApp broadcast + LinkedIn post. Informational only\, not investment adv
+ ice. | Verify facts and figures against a primary source before publishing
+ .
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2264,18 +2267,18 @@ UID:VAL-125@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270103T130000
 DTEND;TZID=Asia/Kolkata:20270103T133000
-SUMMARY:[MOFU] Explain It Like I'm 25: Explain It Like I'm 25: SIP vs lump
+SUMMARY:[BOFU] Explain It Like I'm 25: Explain It Like I'm 25: SIP vs lump
   sum
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Explain It Like
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Explain It Like
   I'm 25\nChannels: Instagram\, YouTube\, LinkedIn\nHook: SIP or lump sum f
  or global funds? What the research says.\nKey message: Lump sum has histor
  ically done better more often\, but SIPs protect you from regret and bad t
- iming.\nCTA: Try the SIP calculator.\nKPI: Saves\, shares\nOwner: Riya\nSt
- atus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Captions bu
- rned in. | Add: Investments are subject to market risk. Past performance i
- s not indicative of future returns. | Global investing carries currency an
- d country risk. | Illustrative example only. Not a projection or guarantee
-  of returns.
+ iming.\nCTA: Try it on Valura\, link in bio.\nKPI: Link clicks\, signups\n
+ Owner: Riya\nStatus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn vid
+ eo. Captions burned in. | Add: Investments are subject to market risk. Pas
+ t performance is not indicative of future returns. | Global investing carr
+ ies currency and country risk. | Illustrative example only. Not a projecti
+ on or guarantee of returns.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2317,18 +2320,18 @@ UID:VAL-128@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270104T100000
 DTEND;TZID=Asia/Kolkata:20270104T103000
-SUMMARY:[TOFU] The Valura Playbook: FD vs Mutual Fund vs Dollar Assets: A 
+SUMMARY:[MOFU] The Valura Playbook: FD vs Mutual Fund vs Dollar Assets: A 
  Real-Return Comparison
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: Compare real returns after inflation a
  nd tax across three choices.\nKey message: Target keyword: FD vs mutual fu
  nd returns. Compare real returns after inflation and tax across three choi
- ces.\nCTA: Use the FD/RD calculator.\nKPI: Organic sessions\, keyword rank
- \nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block with schema. Inter
- nal link to the free tool. | Add: Investments are subject to market risk. 
- Past performance is not indicative of future returns. | Illustrative examp
- le only. Not a projection or guarantee of returns. | Tax rules change. Con
- firm current rates and rules before publishing. Not tax advice.
+ ces.\nCTA: Get the checklist by email.\nKPI: Time on page\, email signups\
+ nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block with schema. Intern
+ al link to the free tool. | Add: Investments are subject to market risk. P
+ ast performance is not indicative of future returns. | Illustrative exampl
+ e only. Not a projection or guarantee of returns. | Tax rules change. Conf
+ irm current rates and rules before publishing. Not tax advice.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2337,17 +2340,18 @@ UID:VAL-129@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270104T110000
 DTEND;TZID=Asia/Kolkata:20270104T113000
-SUMMARY:[MOFU] Answer\, Don't Pitch: What is pre-IPO investing and what ca
+SUMMARY:[BOFU] Answer\, Don't Pitch: What is pre-IPO investing and what ca
  n go wrong?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: The honest answer includes the risks.\nKey 
  message: Illiquidity\, lock-ins\, valuation uncertainty and information ga
- ps are real. Keep it small.\nCTA: No link.\nKPI: Upvotes\, profile visits\
- nOwner: Bhoomi\nStatus: Idea\nNotes: Check subreddit rules first (for exam
- ple r/IndiaInvestments\, r/personalfinanceindia). Disclose affiliation if 
- Valura is mentioned. | Private market and pre-IPO investments are illiquid
-  and high risk. | Add: Investments are subject to market risk. Past perfor
- mance is not indicative of future returns.
+ ps are real. Keep it small.\nCTA: Mention Valura only if asked\, with disc
+ losure.\nKPI: Profile visits\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes
+ : Check subreddit rules first (for example r/IndiaInvestments\, r/personal
+ financeindia). Disclose affiliation if Valura is mentioned. | Private mark
+ et and pre-IPO investments are illiquid and high risk. | Add: Investments 
+ are subject to market risk. Past performance is not indicative of future r
+ eturns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2372,16 +2376,16 @@ UID:VAL-131@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270105T084500
 DTEND;TZID=Asia/Kolkata:20270105T091500
-SUMMARY:[TOFU] Morning Pulse: Morning Pulse: Global Cues
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Global Cues
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: US closed [UP/DOWN X%] over
  night on [DRIVER]. What it could mean for India's open: [ONE LINE].\nKey m
  essage: Global moves can swing sentiment for a day. Long-term goals do not
-  change overnight.\nCTA: Follow for the daily pulse.\nKPI: Story views\, r
- eplies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRAC
- KETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn post
- . Informational only\, not investment advice. | Verify facts and figures a
- gainst a primary source before publishing.
+  change overnight.\nCTA: Get Week in Markets every Saturday.\nKPI: Link ta
+ ps\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace
+  [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedI
+ n post. Informational only\, not investment advice. | Verify facts and fig
+ ures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2409,15 +2413,15 @@ UID:VAL-133@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270105T130000
 DTEND;TZID=Asia/Kolkata:20270105T133000
-SUMMARY:[TOFU] Explain It Like I'm 25: Explain It Like I'm 25: What is an 
+SUMMARY:[MOFU] Explain It Like I'm 25: Explain It Like I'm 25: What is an 
  index fund\, in 30 seconds?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Explain It Like
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Explain It Like
   I'm 25\nChannels: Instagram\, YouTube\, LinkedIn\nHook: What is an index 
  fund\, in 30 seconds?\nKey message: An index fund copies a market index. L
- ow cost\, broad\, simple.\nCTA: Follow for part 2.\nKPI: Views\, follows\n
- Owner: Riya\nStatus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn vid
- eo. Captions burned in. | Add: Investments are subject to market risk. Pas
- t performance is not indicative of future returns.
+ ow cost\, broad\, simple.\nCTA: Save this for later.\nKPI: Saves\, shares\
+ nOwner: Riya\nStatus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn vi
+ deo. Captions burned in. | Add: Investments are subject to market risk. Pa
+ st performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2430,11 +2434,11 @@ SUMMARY:[BOFU] Tool Tuesday: Buy vs Rent Calculator
 DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
  hannels: LinkedIn\, Instagram\nHook: Rent or buy? Do the math\, not the fa
  mily debate.\nKey message: Compare total cost\, opportunity cost and flexi
- bility before you decide.\nCTA: Try the Buy vs Rent calculator.\nKPI: Link
-  clicks\, signups\nOwner: Soham\nStatus: Idea\nNotes: Confirm tool is live
-  before posting | Illustrative example only. Not a projection or guarantee
-  of returns. | Verify facts and figures against a primary source before pu
- blishing.
+ bility before you decide.\nCTA: Start free on Valura\, it takes 10 minutes
+ .\nKPI: Link clicks\, signups\nOwner: Soham\nStatus: Idea\nNotes: Confirm 
+ tool is live before posting | Illustrative example only. Not a projection 
+ or guarantee of returns. | Verify facts and figures against a primary sour
+ ce before publishing.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2463,15 +2467,15 @@ UID:VAL-136@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270105T200000
 DTEND;TZID=Asia/Kolkata:20270105T203000
-SUMMARY:[MOFU] Answer\, Don't Pitch: What is a pre-IPO investment?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+SUMMARY:[BOFU] Answer\, Don't Pitch: What is a pre-IPO investment?
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Quora\nHook: Buying shares in a company before it lists.\
  nKey message: High risk\, illiquid\, with lock-ins. Not for emergency mone
- y.\nCTA: Profile link only.\nKPI: Upvotes\, profile visits\nOwner: Bhoomi\
- nStatus: Idea\nNotes: Answer the exact question. One soft mention at most\
- , disclosed in profile. | Private market and pre-IPO investments are illiq
- uid and high risk. | Add: Investments are subject to market risk. Past per
- formance is not indicative of future returns.
+ y.\nCTA: Mention Valura only if asked\, with disclosure.\nKPI: Profile vis
+ its\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Answer the exact questi
+ on. One soft mention at most\, disclosed in profile. | Private market and 
+ pre-IPO investments are illiquid and high risk. | Add: Investments are sub
+ ject to market risk. Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2498,16 +2502,17 @@ UID:VAL-138@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270106T110000
 DTEND;TZID=Asia/Kolkata:20270106T113000
-SUMMARY:[TOFU] Answer\, Don't Pitch: Old or new tax regime if I invest reg
+SUMMARY:[MOFU] Answer\, Don't Pitch: Old or new tax regime if I invest reg
  ularly?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: Run both numbers. It depends on your deduct
  ions.\nKey message: Compare tax under each regime with your actual investm
- ents.\nCTA: No link.\nKPI: Upvotes\, views\nOwner: Bhoomi\nStatus: Idea\nN
- otes: Check subreddit rules first (for example r/IndiaInvestments\, r/pers
- onalfinanceindia). Disclose affiliation if Valura is mentioned. | Tax rule
- s change. Confirm current rates and rules before publishing. Not tax advic
- e. | Verify facts and figures against a primary source before publishing.
+ ents.\nCTA: No link. Offer a resource if asked.\nKPI: Upvotes\, profile vi
+ sits\nOwner: Bhoomi\nStatus: Idea\nNotes: Check subreddit rules first (for
+  example r/IndiaInvestments\, r/personalfinanceindia). Disclose affiliatio
+ n if Valura is mentioned. | Tax rules change. Confirm current rates and ru
+ les before publishing. Not tax advice. | Verify facts and figures against 
+ a primary source before publishing.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2533,15 +2538,15 @@ UID:VAL-140@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270107T073000
 DTEND;TZID=Asia/Kolkata:20270107T080000
-SUMMARY:[MOFU] The Valura Letter: Valura Letter: 5 tax checks before the f
+SUMMARY:[BOFU] The Valura Letter: Valura Letter: 5 tax checks before the f
  inancial year ends
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Lett
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Lett
  er\nChannels: Email\nHook: A short checklist you can finish in ten minutes
  .\nKey message: Subject line: 5 tax checks before the financial year ends\
- nCTA: Reply with your toughest tax question.\nKPI: Click rate\, WhatsApp s
- ignups\nOwner: Manas\nStatus: Idea\nNotes: Subject under 50 characters. Fo
- oter disclaimer and unsubscribe link. | Add: Investments are subject to ma
- rket risk. Past performance is not indicative of future returns.
+ nCTA: Start free on Valura\, it takes 10 minutes.\nKPI: Signups\, demo boo
+ kings\nOwner: Manas\nStatus: Idea\nNotes: Subject under 50 characters. Foo
+ ter disclaimer and unsubscribe link. | Add: Investments are subject to mar
+ ket risk. Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Email
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2550,16 +2555,16 @@ UID:VAL-141@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270107T084500
 DTEND;TZID=Asia/Kolkata:20270107T091500
-SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Rupee and Rates
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[BOFU] Morning Pulse: Morning Pulse: Rupee and Rates
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: USD/INR at [LEVEL]. 10-year
   yield at [LEVEL]. What it means for savers and borrowers: [ONE LINE].\nKe
  y message: Currency and rates shape real returns. Know your exposure.\nCTA
- : Get Week in Markets every Saturday by email or WhatsApp.\nKPI: Link taps
- \, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [
- BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn 
- post. Informational only\, not investment advice. | Verify facts and figur
- es against a primary source before publishing.
+ : See your portfolio on Command Centre.\nKPI: Link taps\, signups\nOwner: 
+ Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRACKETS] with live
+  data. Instagram Story + WhatsApp broadcast + LinkedIn post. Informational
+  only\, not investment advice. | Verify facts and figures against a primar
+ y source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2568,19 +2573,19 @@ UID:VAL-142@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270107T100000
 DTEND;TZID=Asia/Kolkata:20270107T103000
-SUMMARY:[MOFU] The Valura Playbook: Tax-Loss Harvesting in India: How It W
+SUMMARY:[BOFU] The Valura Playbook: Tax-Loss Harvesting in India: How It W
  orks and When It Helps
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: How tax-loss harvesting works\, with e
  xamples\, limits and costs\, and when it is not worth it.\nKey message: Ta
  rget keyword: tax loss harvesting India. How tax-loss harvesting works\, w
- ith examples\, limits and costs\, and when it is not worth it.\nCTA: Model
-  your own numbers on Valura.\nKPI: Time on page\, email signups\nOwner: Ma
- nas\nStatus: Idea\nNotes: H2s plus FAQ block. Internal link to the free to
- ol. | Tax rules change. Confirm current rates and rules before publishing.
-  Not tax advice. | Add: Investments are subject to market risk. Past perfo
- rmance is not indicative of future returns. | Verify facts and figures aga
- inst a primary source before publishing.
+ ith examples\, limits and costs\, and when it is not worth it.\nCTA: Start
+  your plan on Valura.\nKPI: CTA clicks\, signups\nOwner: Manas\nStatus: Id
+ ea\nNotes: H2s plus FAQ block. Internal link to the free tool. | Tax rules
+  change. Confirm current rates and rules before publishing. Not tax advice
+ . | Add: Investments are subject to market risk. Past performance is not i
+ ndicative of future returns. | Verify facts and figures against a primary 
+ source before publishing.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2647,16 +2652,16 @@ UID:VAL-146@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270107T200000
 DTEND;TZID=Asia/Kolkata:20270107T203000
-SUMMARY:[TOFU] Answer\, Don't Pitch: How is tax calculated on foreign stoc
+SUMMARY:[MOFU] Answer\, Don't Pitch: How is tax calculated on foreign stoc
  k gains in India?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Quora\nHook: Holding period and asset type decide the rat
  e.\nKey message: Report foreign income and claim relief where available.\n
- CTA: No link. Answer only.\nKPI: Upvotes\, views\nOwner: Bhoomi\nStatus: I
- dea\nNotes: Answer the exact question. One soft mention at most\, disclose
- d in profile. | Tax rules change. Confirm current rates and rules before p
- ublishing. Not tax advice. | Verify facts and figures against a primary so
- urce before publishing.
+ CTA: Profile link only.\nKPI: Upvotes\, profile visits\nOwner: Bhoomi\nSta
+ tus: Idea\nNotes: Answer the exact question. One soft mention at most\, di
+ sclosed in profile. | Tax rules change. Confirm current rates and rules be
+ fore publishing. Not tax advice. | Verify facts and figures against a prim
+ ary source before publishing.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2683,16 +2688,17 @@ UID:VAL-148@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270108T110000
 DTEND;TZID=Asia/Kolkata:20270108T113000
-SUMMARY:[TOFU] Answer\, Don't Pitch: How do I plan for my child's foreign 
+SUMMARY:[BOFU] Answer\, Don't Pitch: How do I plan for my child's foreign 
  education?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: Work backwards from the cost and the date.\
  nKey message: Estimate cost in foreign currency\, then plan in that curren
- cy where possible.\nCTA: No link. Answer only.\nKPI: Upvotes\, views\nOwne
- r: Bhoomi\nStatus: Idea\nNotes: Check subreddit rules first (for example r
- /IndiaInvestments\, r/personalfinanceindia). Disclose affiliation if Valur
- a is mentioned. | Global investing carries currency and country risk. | Il
- lustrative example only. Not a projection or guarantee of returns.
+ cy where possible.\nCTA: Mention Valura only if asked\, with disclosure.\n
+ KPI: Profile visits\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Check s
+ ubreddit rules first (for example r/IndiaInvestments\, r/personalfinancein
+ dia). Disclose affiliation if Valura is mentioned. | Global investing carr
+ ies currency and country risk. | Illustrative example only. Not a projecti
+ on or guarantee of returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2701,13 +2707,13 @@ UID:VAL-149@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270108T183000
 DTEND;TZID=Asia/Kolkata:20270108T190000
-SUMMARY:[MOFU] Framework Friday: The 50-30-20 budget for investors
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Framework Frida
+SUMMARY:[BOFU] Framework Friday: The 50-30-20 budget for investors
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Framework Frida
  y\nChannels: LinkedIn\, Instagram\nHook: Needs\, wants\, future. A simple 
  split to start.\nKey message: Adjust the ratios to your life. The point is
-  a plan that runs on autopilot.\nCTA: Set up an automatic SIP.\nKPI: Saves
- \, shares\nOwner: Bhoomi\nStatus: Idea\nNotes: Illustrative example only. 
- Not a projection or guarantee of returns.
+  a plan that runs on autopilot.\nCTA: Start free on Valura\, it takes 10 m
+ inutes.\nKPI: Link clicks\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: I
+ llustrative example only. Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2750,14 +2756,15 @@ UID:VAL-152@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270109T100000
 DTEND;TZID=Asia/Kolkata:20270109T103000
-SUMMARY:[MOFU] Week in Markets: Week in Markets: Earnings season begins
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
+SUMMARY:[BOFU] Week in Markets: Week in Markets: Earnings season begins
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
  Channels: LinkedIn\, Instagram\nHook: Earnings season\, week 1: what [SECT
  OR] results told us\nKey message: Fill-in template. Five points: what move
- d\, why\, what did not change\, one number\, one thing to ignore.\nCTA: Ge
- t the weekly wrap by email or WhatsApp.\nKPI: Saves\, shares\nOwner: Soham
- \nStatus: Idea\nNotes: Fill-in template for the weekly wrap carousel. | Ve
- rify facts and figures against a primary source before publishing.
+ d\, why\, what did not change\, one number\, one thing to ignore.\nCTA: St
+ art free on Valura\, it takes 10 minutes.\nKPI: Link clicks\, signups\nOwn
+ er: Soham\nStatus: Idea\nNotes: Fill-in template for the weekly wrap carou
+ sel. | Verify facts and figures against a primary source before publishing
+ .
 CATEGORIES:Market Pulse,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2766,16 +2773,16 @@ UID:VAL-153@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270109T110000
 DTEND;TZID=Asia/Kolkata:20270109T113000
-SUMMARY:[TOFU] Week in Markets: Week in Markets in 45 seconds: Earnings se
+SUMMARY:[MOFU] Week in Markets: Week in Markets in 45 seconds: Earnings se
  ason begins
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
  Channels: Instagram\, YouTube\, LinkedIn\nHook: Earnings season in 45 seco
  nds: [COMPANY/SECTOR] said [ONE LINE]. What it means for you: [ONE LINE].\
  nKey message: Voiceover from the carousel. Three beats: what moved\, why\,
-  what to ignore.\nCTA: Follow for the weekly wrap.\nKPI: Views\, follows\n
- Owner: Soham\nStatus: Idea\nNotes: Fill-in template. Cross-post Reels\, Sh
- orts\, LinkedIn video. | Verify facts and figures against a primary source
-  before publishing.
+  what to ignore.\nCTA: Save this for later.\nKPI: Saves\, shares\nOwner: S
+ oham\nStatus: Idea\nNotes: Fill-in template. Cross-post Reels\, Shorts\, L
+ inkedIn video. | Verify facts and figures against a primary source before 
+ publishing.
 CATEGORIES:Market Pulse,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2784,17 +2791,17 @@ UID:VAL-154@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270109T130000
 DTEND;TZID=Asia/Kolkata:20270109T133000
-SUMMARY:[TOFU] 60-Second Myth: 60-Second Myth: LTCG exemption resets
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: 60-Second Myth\
+SUMMARY:[MOFU] 60-Second Myth: 60-Second Myth: LTCG exemption resets
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: 60-Second Myth\
  nChannels: Instagram\, YouTube\, LinkedIn\nHook: Your yearly long-term gai
  ns exemption resets every year. Use it or lose it.\nKey message: Unused an
  nual exemption cannot be carried forward\, so plan before year end.\nCTA: 
- Check yours in the calculator.\nKPI: Views\, follows\nOwner: Soham\nStatus
- : Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Captions burned
-  in. | Tax rules change. Confirm current rates and rules before publishing
- . Not tax advice. | Add: Investments are subject to market risk. Past perf
- ormance is not indicative of future returns. | Verify facts and figures ag
- ainst a primary source before publishing.
+ Save this for later.\nKPI: Saves\, shares\nOwner: Soham\nStatus: Idea\nNot
+ es: Cross-post Reels\, Shorts\, LinkedIn video. Captions burned in. | Tax 
+ rules change. Confirm current rates and rules before publishing. Not tax a
+ dvice. | Add: Investments are subject to market risk. Past performance is 
+ not indicative of future returns. | Verify facts and figures against a pri
+ mary source before publishing.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2855,14 +2862,14 @@ UID:VAL-158@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270110T183000
 DTEND;TZID=Asia/Kolkata:20270110T190000
-SUMMARY:[TOFU] Smart Money Sunday: Couples and money: the 30-minute conver
+SUMMARY:[MOFU] Smart Money Sunday: Couples and money: the 30-minute conver
  sation
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Smart Money Sun
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Smart Money Sun
  day\nChannels: LinkedIn\, Instagram\nHook: The most useful money meeting y
  ou will ever have\, in 30 minutes.\nKey message: Align on goals\, share nu
- mbers\, split roles\, review quarterly.\nCTA: Plan together in Compass.\nK
- PI: Reach\, follows\nOwner: Bhoomi\nStatus: Idea\nNotes: Illustrative exam
- ple only. Not a projection or guarantee of returns.
+ mbers\, split roles\, review quarterly.\nCTA: Save this for later.\nKPI: S
+ aves\, shares\nOwner: Bhoomi\nStatus: Idea\nNotes: Illustrative example on
+ ly. Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2871,16 +2878,16 @@ UID:VAL-159@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270111T084500
 DTEND;TZID=Asia/Kolkata:20270111T091500
-SUMMARY:[TOFU] Morning Pulse: Morning Pulse: Week Ahead
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Week Ahead
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Nifty opened the week at [N
  IFTY LEVEL]. Three things to watch: [EVENT 1]\, [EVENT 2]\, [EVENT 3].\nKe
  y message: Plan for the week\, ignore the noise. Only act if one of these 
- changes your goal.\nCTA: Follow for the daily pulse.\nKPI: Story views\, r
- eplies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRAC
- KETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn post
- . Informational only\, not investment advice. | Verify facts and figures a
- gainst a primary source before publishing.
+ changes your goal.\nCTA: Get Week in Markets every Saturday.\nKPI: Link ta
+ ps\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace
+  [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedI
+ n post. Informational only\, not investment advice. | Verify facts and fig
+ ures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2889,19 +2896,18 @@ UID:VAL-160@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270111T100000
 DTEND;TZID=Asia/Kolkata:20270111T103000
-SUMMARY:[MOFU] The Valura Playbook: NPS vs SEBI Lifecycle Funds: Which Ret
+SUMMARY:[BOFU] The Valura Playbook: NPS vs SEBI Lifecycle Funds: Which Ret
  irement Option Fits You?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: Compare structure\, taxation and flexi
  bility of the two retirement options.\nKey message: Target keyword: NPS vs
   lifecycle fund. Compare structure\, taxation and flexibility of the two r
- etirement options.\nCTA: Plan retirement in Compass.\nKPI: Time on page\, 
- email signups\nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block with 
- schema. Internal link to the free tool. | Add: Investments are subject to 
- market risk. Past performance is not indicative of future returns. | Tax r
- ules change. Confirm current rates and rules before publishing. Not tax ad
- vice. | Verify facts and figures against a primary source before publishin
- g.
+ etirement options.\nCTA: Start your plan on Valura.\nKPI: CTA clicks\, sig
+ nups\nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block with schema. I
+ nternal link to the free tool. | Add: Investments are subject to market ri
+ sk. Past performance is not indicative of future returns. | Tax rules chan
+ ge. Confirm current rates and rules before publishing. Not tax advice. | V
+ erify facts and figures against a primary source before publishing.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2927,13 +2933,13 @@ UID:VAL-162@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270111T130000
 DTEND;TZID=Asia/Kolkata:20270111T133000
-SUMMARY:[MOFU] Real Investor\, Real Question: Real Investor\, Real Questio
+SUMMARY:[BOFU] Real Investor\, Real Question: Real Investor\, Real Questio
  n: Old or new regime
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Real Investor\,
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Real Investor\,
   Real Question\nChannels: Instagram\, YouTube\, LinkedIn\nHook: Old regime
   or new regime? The investor's checklist.\nKey message: The better regime 
- depends on your deductions and investments\, so run both numbers.\nCTA: Ru
- n both in the Income Tax Calculator.\nKPI: Saves\, shares\nOwner: Soham\nS
+ depends on your deductions and investments\, so run both numbers.\nCTA: Tr
+ y it on Valura\, link in bio.\nKPI: Link clicks\, signups\nOwner: Soham\nS
  tatus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Captions b
  urned in. | Tax rules change. Confirm current rates and rules before publi
  shing. Not tax advice. | Add: Investments are subject to market risk. Past
@@ -3001,15 +3007,15 @@ UID:VAL-166@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270112T183000
 DTEND;TZID=Asia/Kolkata:20270112T190000
-SUMMARY:[MOFU] Tool Tuesday: Income Tax Calculator: old vs new
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
+SUMMARY:[BOFU] Tool Tuesday: Income Tax Calculator: old vs new
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Tool Tuesday\nC
  hannels: LinkedIn\, Instagram\nHook: Two tax regimes\, one answer for you.
   Find it in two minutes.\nKey message: Enter income and deductions to comp
- are both regimes side by side.\nCTA: Try the Income Tax Calculator.\nKPI: 
- Saves\, shares\nOwner: Soham\nStatus: Idea\nNotes: Confirm tool is live be
- fore posting | Tax rules change. Confirm current rates and rules before pu
- blishing. Not tax advice. | Verify facts and figures against a primary sou
- rce before publishing.
+ are both regimes side by side.\nCTA: Start free on Valura\, it takes 10 mi
+ nutes.\nKPI: Link clicks\, signups\nOwner: Soham\nStatus: Idea\nNotes: Con
+ firm tool is live before posting | Tax rules change. Confirm current rates
+  and rules before publishing. Not tax advice. | Verify facts and figures a
+ gainst a primary source before publishing.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3018,20 +3024,20 @@ UID:VAL-167@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270112T190000
 DTEND;TZID=Asia/Kolkata:20270112T193000
-SUMMARY:[MOFU] The Valura Deep Dive: 8 asset classes\, ranked by risk and 
+SUMMARY:[BOFU] The Valura Deep Dive: 8 asset classes\, ranked by risk and 
  access
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Deep
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Deep
   Dive\nChannels: YouTube\nHook: Stocks\, ETFs\, mutual funds\, bonds\, gol
  d\, structured products\, pre-IPO. What each does and who it is for.\nKey 
  message: Each asset class plays a different job in a portfolio. Match the 
- job to your goal and horizon\, not to what is trending.\nCTA: Open the Ass
- et Class Explorer on Valura.\nKPI: Avg view duration\, saves\nOwner: Nirbh
- ai\nStatus: Idea\nNotes: Chapters in description. Pinned comment with the 
- tool link. | Add: Investments are subject to market risk. Past performance
-  is not indicative of future returns. | Private market and pre-IPO investm
- ents are illiquid and high risk. | Structured products carry issuer and ma
- rket risk. Never describe returns as guaranteed. | Illustrative example on
- ly. Not a projection or guarantee of returns.
+ job to your goal and horizon\, not to what is trending.\nCTA: Try it on Va
+ lura\, link in bio.\nKPI: Clicks to signup\, demo bookings\nOwner: Nirbhai
+ \nStatus: Idea\nNotes: Chapters in description. Pinned comment with the to
+ ol link. | Add: Investments are subject to market risk. Past performance i
+ s not indicative of future returns. | Private market and pre-IPO investmen
+ ts are illiquid and high risk. | Structured products carry issuer and mark
+ et risk. Never describe returns as guaranteed. | Illustrative example only
+ . Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Long video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3040,14 +3046,15 @@ UID:VAL-168@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270112T200000
 DTEND;TZID=Asia/Kolkata:20270112T203000
-SUMMARY:[TOFU] Answer\, Don't Pitch: Is gold a good investment?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+SUMMARY:[BOFU] Answer\, Don't Pitch: Is gold a good investment?
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Quora\nHook: As a diversifier\, it can help. As a sole st
  rategy\, it is risky.\nKey message: Gold can be volatile and earns no inco
- me.\nCTA: No link. Answer only.\nKPI: Upvotes\, views\nOwner: Bhoomi\nStat
- us: Idea\nNotes: Answer the exact question. One soft mention at most\, dis
- closed in profile. | Add: Investments are subject to market risk. Past per
- formance is not indicative of future returns.
+ me.\nCTA: Mention Valura only if asked\, with disclosure.\nKPI: Profile vi
+ sits\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Answer the exact quest
+ ion. One soft mention at most\, disclosed in profile. | Add: Investments a
+ re subject to market risk. Past performance is not indicative of future re
+ turns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3093,19 +3100,19 @@ UID:VAL-171@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270113T130000
 DTEND;TZID=Asia/Kolkata:20270113T133000
-SUMMARY:[MOFU] Explain It Like I'm 25: Explain It Like I'm 25: Dollar bond
+SUMMARY:[BOFU] Explain It Like I'm 25: Explain It Like I'm 25: Dollar bond
  s
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Explain It Like
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Explain It Like
   I'm 25\nChannels: Instagram\, YouTube\, LinkedIn\nHook: Earn interest in 
  dollars from India. How does that work?\nKey message: Dollar bonds pay int
  erest in USD and add currency exposure\, with credit and rate risks.\nCTA:
-  Compare options in the Explorer.\nKPI: Saves\, shares\nOwner: Nirbhai\nSt
- atus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Captions bu
- rned in. | Add: Investments are subject to market risk. Past performance i
- s not indicative of future returns. | Private market and pre-IPO investmen
- ts are illiquid and high risk. | Structured products carry issuer and mark
- et risk. Never describe returns as guaranteed. | Illustrative example only
- . Not a projection or guarantee of returns.
+  Try it on Valura\, link in bio.\nKPI: Link clicks\, signups\nOwner: Nirbh
+ ai\nStatus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Capti
+ ons burned in. | Add: Investments are subject to market risk. Past perform
+ ance is not indicative of future returns. | Private market and pre-IPO inv
+ estments are illiquid and high risk. | Structured products carry issuer an
+ d market risk. Never describe returns as guaranteed. | Illustrative exampl
+ e only. Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3114,18 +3121,18 @@ UID:VAL-172@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270113T183000
 DTEND;TZID=Asia/Kolkata:20270113T190000
-SUMMARY:[MOFU] Deep Dive Recap: The asset class risk ladder
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Deep Dive Recap
+SUMMARY:[BOFU] Deep Dive Recap: The asset class risk ladder
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Deep Dive Recap
  \nChannels: LinkedIn\, Instagram\nHook: From lowest to highest risk: the a
  sset class ladder.\nKey message: Cash\, bonds\, gold\, index funds\, stock
- s\, structured\, private. Risk\, liquidity\, access.\nCTA: Save this and r
- ank your own holdings.\nKPI: Saves\, shares\nOwner: Bhoomi\nStatus: Idea\n
- Notes: Recap carousel of this week's Deep Dive. Last slide: save and share
- . | Add: Investments are subject to market risk. Past performance is not i
- ndicative of future returns. | Private market and pre-IPO investments are 
- illiquid and high risk. | Structured products carry issuer and market risk
- . Never describe returns as guaranteed. | Illustrative example only. Not a
-  projection or guarantee of returns.
+ s\, structured\, private. Risk\, liquidity\, access.\nCTA: Start free on V
+ alura\, it takes 10 minutes.\nKPI: Link clicks\, signups\nOwner: Bhoomi\nS
+ tatus: Idea\nNotes: Recap carousel of this week's Deep Dive. Last slide: s
+ ave and share. | Add: Investments are subject to market risk. Past perform
+ ance is not indicative of future returns. | Private market and pre-IPO inv
+ estments are illiquid and high risk. | Structured products carry issuer an
+ d market risk. Never describe returns as guaranteed. | Illustrative exampl
+ e only. Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3151,16 +3158,16 @@ UID:VAL-174@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270114T084500
 DTEND;TZID=Asia/Kolkata:20270114T091500
-SUMMARY:[MOFU] Morning Pulse: Morning Pulse: What Savers Should Know
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[BOFU] Morning Pulse: Morning Pulse: What Savers Should Know
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Rates today: repo [LEVEL]\,
   10-year [LEVEL]\, FD benchmark [LEVEL]. The takeaway for your savings: [O
  NE LINE].\nKey message: Compare your savings rate with inflation\, not jus
- t with last year.\nCTA: Get Week in Markets every Saturday by email or Wha
- tsApp.\nKPI: Link taps\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-
- in template: replace [BRACKETS] with live data. Instagram Story + WhatsApp
-  broadcast + LinkedIn post. Informational only\, not investment advice. | 
- Verify facts and figures against a primary source before publishing.
+ t with last year.\nCTA: See your portfolio on Command Centre.\nKPI: Link t
+ aps\, signups\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replac
+ e [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + Linked
+ In post. Informational only\, not investment advice. | Verify facts and fi
+ gures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3169,19 +3176,19 @@ UID:VAL-175@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270114T100000
 DTEND;TZID=Asia/Kolkata:20270114T103000
-SUMMARY:[MOFU] The Valura Playbook: Asset Classes Explained for Indian Inv
+SUMMARY:[BOFU] The Valura Playbook: Asset Classes Explained for Indian Inv
  estors: Stocks\, ETFs\, Bonds\, Gold and Private Markets
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: A plain guide to eight asset classes\,
   what they do\, and how to combine them.\nKey message: Target keyword: ass
  et classes India investors. A plain guide to eight asset classes\, what th
- ey do\, and how to combine them.\nCTA: Explore them on Valura.\nKPI: Time 
- on page\, email signups\nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ b
- lock. Internal link to the free tool. | Add: Investments are subject to ma
- rket risk. Past performance is not indicative of future returns. | Private
-  market and pre-IPO investments are illiquid and high risk. | Structured p
- roducts carry issuer and market risk. Never describe returns as guaranteed
- . | Illustrative example only. Not a projection or guarantee of returns.
+ ey do\, and how to combine them.\nCTA: Start your plan on Valura.\nKPI: CT
+ A clicks\, signups\nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block.
+  Internal link to the free tool. | Add: Investments are subject to market 
+ risk. Past performance is not indicative of future returns. | Private mark
+ et and pre-IPO investments are illiquid and high risk. | Structured produc
+ ts carry issuer and market risk. Never describe returns as guaranteed. | I
+ llustrative example only. Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3210,14 +3217,15 @@ UID:VAL-177@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270114T183000
 DTEND;TZID=Asia/Kolkata:20270114T190000
-SUMMARY:[MOFU] Case File Thursday: The 2% fee and a 25-year corpus
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Case File Thurs
+SUMMARY:[BOFU] Case File Thursday: The 2% fee and a 25-year corpus
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Case File Thurs
  day\nChannels: LinkedIn\, Instagram\nHook: A 2% annual fee looks small. Ov
  er 25 years it is not.\nKey message: Fees compound against you. Compare to
- tal costs before you commit.\nCTA: Compare fees on Valura.\nKPI: Saves\, s
- hares\nOwner: Soham\nStatus: Idea\nNotes: Use own arithmetic\, show assump
- tions | Illustrative example only. Not a projection or guarantee of return
- s. | Verify facts and figures against a primary source before publishing.
+ tal costs before you commit.\nCTA: Start free on Valura\, it takes 10 minu
+ tes.\nKPI: Link clicks\, signups\nOwner: Soham\nStatus: Idea\nNotes: Use o
+ wn arithmetic\, show assumptions | Illustrative example only. Not a projec
+ tion or guarantee of returns. | Verify facts and figures against a primary
+  source before publishing.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3352,14 +3360,15 @@ UID:VAL-185@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270116T100000
 DTEND;TZID=Asia/Kolkata:20270116T103000
-SUMMARY:[MOFU] Week in Markets: Week in Markets: Tax season
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
+SUMMARY:[BOFU] Week in Markets: Week in Markets: Tax season
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
  Channels: LinkedIn\, Instagram\nHook: Week in Markets\, [DATE RANGE]: and 
  3 tax moves before March\nKey message: Fill-in template. Five points: what
   moved\, why\, what did not change\, one number\, one thing to ignore.\nCT
- A: Get the weekly wrap by email or WhatsApp.\nKPI: Saves\, shares\nOwner: 
- Soham\nStatus: Idea\nNotes: Fill-in template for the weekly wrap carousel.
-  | Verify facts and figures against a primary source before publishing.
+ A: Start free on Valura\, it takes 10 minutes.\nKPI: Link clicks\, signups
+ \nOwner: Soham\nStatus: Idea\nNotes: Fill-in template for the weekly wrap 
+ carousel. | Verify facts and figures against a primary source before publi
+ shing.
 CATEGORIES:Market Pulse,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3400,13 +3409,14 @@ UID:VAL-188@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270116T200000
 DTEND;TZID=Asia/Kolkata:20270116T203000
-SUMMARY:[TOFU] Answer\, Don't Pitch: What is the Rule of 72?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+SUMMARY:[MOFU] Answer\, Don't Pitch: What is the Rule of 72?
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Quora\nHook: Divide 72 by the annual return to estimate y
- ears to double.\nKey message: A rough guide\, not a promise.\nCTA: Profile
-  link only.\nKPI: Upvotes\, views\nOwner: Bhoomi\nStatus: Idea\nNotes: Ans
- wer the exact question. One soft mention at most\, disclosed in profile. |
-  Illustrative example only. Not a projection or guarantee of returns.
+ ears to double.\nKey message: A rough guide\, not a promise.\nCTA: No link
+ . Offer a resource if asked.\nKPI: Upvotes\, profile visits\nOwner: Bhoomi
+ \nStatus: Idea\nNotes: Answer the exact question. One soft mention at most
+ \, disclosed in profile. | Illustrative example only. Not a projection or 
+ guarantee of returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3433,19 +3443,19 @@ UID:VAL-190@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270117T130000
 DTEND;TZID=Asia/Kolkata:20270117T133000
-SUMMARY:[TOFU] Explain It Like I'm 25: Explain It Like I'm 25: Structured 
+SUMMARY:[MOFU] Explain It Like I'm 25: Explain It Like I'm 25: Structured 
  products
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Explain It Like
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Explain It Like
   I'm 25\nChannels: Instagram\, YouTube\, LinkedIn\nHook: Structured produc
  ts without the jargon.\nKey message: They bundle a payoff rule with market
-  linked outcomes. Returns are not guaranteed.\nCTA: Save and read the term
-  sheet checklist.\nKPI: Views\, follows\nOwner: Nirbhai\nStatus: Idea\nNot
- es: Cross-post Reels\, Shorts\, LinkedIn video. Captions burned in. | Add:
-  Investments are subject to market risk. Past performance is not indicativ
- e of future returns. | Private market and pre-IPO investments are illiquid
-  and high risk. | Structured products carry issuer and market risk. Never 
- describe returns as guaranteed. | Illustrative example only. Not a project
- ion or guarantee of returns.
+  linked outcomes. Returns are not guaranteed.\nCTA: Save this for later.\n
+ KPI: Saves\, shares\nOwner: Nirbhai\nStatus: Idea\nNotes: Cross-post Reels
+ \, Shorts\, LinkedIn video. Captions burned in. | Add: Investments are sub
+ ject to market risk. Past performance is not indicative of future returns.
+  | Private market and pre-IPO investments are illiquid and high risk. | St
+ ructured products carry issuer and market risk. Never describe returns as 
+ guaranteed. | Illustrative example only. Not a projection or guarantee of 
+ returns.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3487,13 +3497,13 @@ UID:VAL-193@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270118T100000
 DTEND;TZID=Asia/Kolkata:20270118T103000
-SUMMARY:[MOFU] The Valura Playbook: How to Save Tax on LTCG: Six Legal Way
+SUMMARY:[BOFU] The Valura Playbook: How to Save Tax on LTCG: Six Legal Way
  s
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: Exemptions\, harvesting\, holding peri
  ods and more\, with limits explained.\nKey message: Target keyword: save t
  ax on LTCG. Exemptions\, harvesting\, holding periods and more\, with limi
- ts explained.\nCTA: Estimate your tax.\nKPI: Time on page\, email signups\
+ ts explained.\nCTA: Start your plan on Valura.\nKPI: CTA clicks\, signups\
  nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block with schema. Intern
  al link to the free tool. | Tax rules change. Confirm current rates and ru
  les before publishing. Not tax advice. | Verify facts and figures against 
@@ -3506,16 +3516,16 @@ UID:VAL-194@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270118T110000
 DTEND;TZID=Asia/Kolkata:20270118T113000
-SUMMARY:[TOFU] Answer\, Don't Pitch: How do couples plan investments toget
+SUMMARY:[MOFU] Answer\, Don't Pitch: How do couples plan investments toget
  her?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: Start with shared goals\, then respect diff
  erent risk comfort.\nKey message: One joint goal list\, individual account
- s if needed\, quarterly review.\nCTA: No link.\nKPI: Upvotes\, views\nOwne
- r: Bhoomi\nStatus: Idea\nNotes: Check subreddit rules first (for example r
- /IndiaInvestments\, r/personalfinanceindia). Disclose affiliation if Valur
- a is mentioned. | Illustrative example only. Not a projection or guarantee
-  of returns.
+ s if needed\, quarterly review.\nCTA: No link. Offer a resource if asked.\
+ nKPI: Upvotes\, profile visits\nOwner: Bhoomi\nStatus: Idea\nNotes: Check 
+ subreddit rules first (for example r/IndiaInvestments\, r/personalfinancei
+ ndia). Disclose affiliation if Valura is mentioned. | Illustrative example
+  only. Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3540,16 +3550,16 @@ UID:VAL-196@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270119T084500
 DTEND;TZID=Asia/Kolkata:20270119T091500
-SUMMARY:[TOFU] Morning Pulse: Morning Pulse: Global Cues
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Global Cues
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: US closed [UP/DOWN X%] over
  night on [DRIVER]. What it could mean for India's open: [ONE LINE].\nKey m
  essage: Global moves can swing sentiment for a day. Long-term goals do not
-  change overnight.\nCTA: Follow for the daily pulse.\nKPI: Story views\, r
- eplies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRAC
- KETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn post
- . Informational only\, not investment advice. | Verify facts and figures a
- gainst a primary source before publishing.
+  change overnight.\nCTA: Get Week in Markets every Saturday.\nKPI: Link ta
+ ps\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace
+  [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedI
+ n post. Informational only\, not investment advice. | Verify facts and fig
+ ures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3612,13 +3622,13 @@ UID:VAL-200@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270119T190000
 DTEND;TZID=Asia/Kolkata:20270119T193000
-SUMMARY:[MOFU] The Valura Deep Dive: Goals first: retirement\, your child'
+SUMMARY:[BOFU] The Valura Deep Dive: Goals first: retirement\, your child'
  s education\, a home
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Deep
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Deep
   Dive\nChannels: YouTube\nHook: Start with the goal\, not the fund. Here i
  s the four-step goal plan.\nKey message: Name the goal\, price it\, set th
  e horizon\, then choose products. The plan matters more than the pick.\nCT
- A: Set your first goal in Valura Compass.\nKPI: Avg view duration\, saves\
+ A: Try it on Valura\, link in bio.\nKPI: Clicks to signup\, demo bookings\
  nOwner: Soham\nStatus: Idea\nNotes: Chapters in description. Pinned commen
  t with the tool link. | Add: Investments are subject to market risk. Past 
  performance is not indicative of future returns. | Illustrative example on
@@ -3631,15 +3641,16 @@ UID:VAL-201@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270119T200000
 DTEND;TZID=Asia/Kolkata:20270119T203000
-SUMMARY:[MOFU] Answer\, Don't Pitch: How do I plan retirement in India?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+SUMMARY:[BOFU] Answer\, Don't Pitch: How do I plan retirement in India?
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Quora\nHook: Estimate expenses\, inflation and years to r
  etirement\, then back into a monthly amount.\nKey message: Mix equity\, de
- bt and retirement products.\nCTA: Profile link only.\nKPI: Upvotes\, profi
- le visits\nOwner: Bhoomi\nStatus: Idea\nNotes: Answer the exact question. 
- One soft mention at most\, disclosed in profile. | Add: Investments are su
- bject to market risk. Past performance is not indicative of future returns
- . | Illustrative example only. Not a projection or guarantee of returns.
+ bt and retirement products.\nCTA: Mention Valura only if asked\, with disc
+ losure.\nKPI: Profile visits\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes
+ : Answer the exact question. One soft mention at most\, disclosed in profi
+ le. | Add: Investments are subject to market risk. Past performance is not
+  indicative of future returns. | Illustrative example only. Not a projecti
+ on or guarantee of returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3666,17 +3677,18 @@ UID:VAL-203@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270120T110000
 DTEND;TZID=Asia/Kolkata:20270120T113000
-SUMMARY:[MOFU] Answer\, Don't Pitch: What is an STP and when should I use 
+SUMMARY:[BOFU] Answer\, Don't Pitch: What is an STP and when should I use 
  it?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: Use it to move a lump sum gradually.\nKey m
  essage: A Systematic Transfer Plan moves money from a safe fund to an equi
- ty fund in steps.\nCTA: No link.\nKPI: Upvotes\, profile visits\nOwner: Bh
- oomi\nStatus: Idea\nNotes: Check subreddit rules first (for example r/Indi
- aInvestments\, r/personalfinanceindia). Disclose affiliation if Valura is 
- mentioned. | Add: Investments are subject to market risk. Past performance
-  is not indicative of future returns. | Tax rules change. Confirm current 
- rates and rules before publishing. Not tax advice.
+ ty fund in steps.\nCTA: Mention Valura only if asked\, with disclosure.\nK
+ PI: Profile visits\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Check su
+ breddit rules first (for example r/IndiaInvestments\, r/personalfinanceind
+ ia). Disclose affiliation if Valura is mentioned. | Add: Investments are s
+ ubject to market risk. Past performance is not indicative of future return
+ s. | Tax rules change. Confirm current rates and rules before publishing. 
+ Not tax advice.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3719,16 +3731,16 @@ UID:VAL-206@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270121T084500
 DTEND;TZID=Asia/Kolkata:20270121T091500
-SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Rupee and Rates
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[BOFU] Morning Pulse: Morning Pulse: Rupee and Rates
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: USD/INR at [LEVEL]. 10-year
   yield at [LEVEL]. What it means for savers and borrowers: [ONE LINE].\nKe
  y message: Currency and rates shape real returns. Know your exposure.\nCTA
- : Get Week in Markets every Saturday by email or WhatsApp.\nKPI: Link taps
- \, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [
- BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn 
- post. Informational only\, not investment advice. | Verify facts and figur
- es against a primary source before publishing.
+ : See your portfolio on Command Centre.\nKPI: Link taps\, signups\nOwner: 
+ Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRACKETS] with live
+  data. Instagram Story + WhatsApp broadcast + LinkedIn post. Informational
+  only\, not investment advice. | Verify facts and figures against a primar
+ y source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3737,17 +3749,17 @@ UID:VAL-207@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270121T100000
 DTEND;TZID=Asia/Kolkata:20270121T103000
-SUMMARY:[MOFU] The Valura Playbook: Goal-Based Investing in India: How to 
+SUMMARY:[BOFU] The Valura Playbook: Goal-Based Investing in India: How to 
  Plan Retirement\, Education and a Home
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: A step-by-step guide to turning life g
  oals into a monthly investing plan.\nKey message: Target keyword: goal bas
  ed investing India. A step-by-step guide to turning life goals into a mont
- hly investing plan.\nCTA: Use Compass to build yours.\nKPI: Time on page\,
-  email signups\nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block. Int
- ernal link to the free tool. | Add: Investments are subject to market risk
- . Past performance is not indicative of future returns. | Illustrative exa
- mple only. Not a projection or guarantee of returns.
+ hly investing plan.\nCTA: Start your plan on Valura.\nKPI: CTA clicks\, si
+ gnups\nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block. Internal lin
+ k to the free tool. | Add: Investments are subject to market risk. Past pe
+ rformance is not indicative of future returns. | Illustrative example only
+ . Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3775,13 +3787,13 @@ UID:VAL-209@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270121T130000
 DTEND;TZID=Asia/Kolkata:20270121T133000
-SUMMARY:[TOFU] Real Investor\, Real Question: Real Investor\, Real Questio
+SUMMARY:[MOFU] Real Investor\, Real Question: Real Investor\, Real Questio
  n: Child's foreign education
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Real Investor\,
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Real Investor\,
   Real Question\nChannels: Instagram\, YouTube\, LinkedIn\nHook: Child goin
  g abroad for studies? Save in the currency you will pay in.\nKey message: 
  Costs abroad are in foreign currency\, so rupee-only savings carry currenc
- y risk.\nCTA: Plan it in Compass.\nKPI: Views\, follows\nOwner: Soham\nSta
+ y risk.\nCTA: Save this for later.\nKPI: Saves\, shares\nOwner: Soham\nSta
  tus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Captions bur
  ned in. | Add: Investments are subject to market risk. Past performance is
   not indicative of future returns. | Illustrative example only. Not a proj
@@ -3813,15 +3825,15 @@ UID:VAL-211@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270121T200000
 DTEND;TZID=Asia/Kolkata:20270121T203000
-SUMMARY:[TOFU] Answer\, Don't Pitch: What is diversification and why does 
+SUMMARY:[MOFU] Answer\, Don't Pitch: What is diversification and why does 
  it matter?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Quora\nHook: It means not putting all your eggs in one ba
- sket.\nKey message: Spread across assets\, sectors and countries.\nCTA: Pr
- ofile link only.\nKPI: Upvotes\, views\nOwner: Bhoomi\nStatus: Idea\nNotes
- : Answer the exact question. One soft mention at most\, disclosed in profi
- le. | Add: Investments are subject to market risk. Past performance is not
-  indicative of future returns.
+ sket.\nKey message: Spread across assets\, sectors and countries.\nCTA: No
+  link. Offer a resource if asked.\nKPI: Upvotes\, profile visits\nOwner: B
+ hoomi\nStatus: Idea\nNotes: Answer the exact question. One soft mention at
+  most\, disclosed in profile. | Add: Investments are subject to market ris
+ k. Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3848,16 +3860,16 @@ UID:VAL-213@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270122T110000
 DTEND;TZID=Asia/Kolkata:20270122T113000
-SUMMARY:[TOFU] Answer\, Don't Pitch: Market is down 10 percent. Should I s
+SUMMARY:[MOFU] Answer\, Don't Pitch: Market is down 10 percent. Should I s
  top my SIPs?
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: Usually the plan says keep going. Here is w
  hy.\nKey message: Falls give more units for the same amount. Stopping can 
- lock in poor behaviour.\nCTA: No link.\nKPI: Upvotes\, views\nOwner: Bhoom
- i\nStatus: Idea\nNotes: Check subreddit rules first (for example r/IndiaIn
- vestments\, r/personalfinanceindia). Disclose affiliation if Valura is men
- tioned. | Add: Investments are subject to market risk. Past performance is
-  not indicative of future returns.
+ lock in poor behaviour.\nCTA: No link. Offer a resource if asked.\nKPI: Up
+ votes\, profile visits\nOwner: Bhoomi\nStatus: Idea\nNotes: Check subreddi
+ t rules first (for example r/IndiaInvestments\, r/personalfinanceindia). D
+ isclose affiliation if Valura is mentioned. | Add: Investments are subject
+  to market risk. Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3866,13 +3878,14 @@ UID:VAL-214@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270122T183000
 DTEND;TZID=Asia/Kolkata:20270122T190000
-SUMMARY:[MOFU] Framework Friday: Rebalancing: when and how often
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Framework Frida
+SUMMARY:[BOFU] Framework Friday: Rebalancing: when and how often
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Framework Frida
  y\nChannels: LinkedIn\, Instagram\nHook: Rebalance on a rule\, not on a fe
  eling.\nKey message: Annual or threshold-based rebalancing keeps risk in l
- ine without overtrading.\nCTA: Try the one-click rebalancer.\nKPI: Saves\,
-  shares\nOwner: Bhoomi\nStatus: Idea\nNotes: Add: Investments are subject 
- to market risk. Past performance is not indicative of future returns.
+ ine without overtrading.\nCTA: Start free on Valura\, it takes 10 minutes.
+ \nKPI: Link clicks\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Add: Inv
+ estments are subject to market risk. Past performance is not indicative of
+  future returns.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3914,15 +3927,15 @@ UID:VAL-217@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270123T100000
 DTEND;TZID=Asia/Kolkata:20270123T103000
-SUMMARY:[MOFU] Week in Markets: Week in Markets: Policy week ahead
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
+SUMMARY:[BOFU] Week in Markets: Week in Markets: Policy week ahead
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
  Channels: LinkedIn\, Instagram\nHook: Week in Markets\, [DATE RANGE]: the 
  Fed\, the Budget and what to ignore\nKey message: Fill-in template. Five p
  oints: what moved\, why\, what did not change\, one number\, one thing to 
- ignore.\nCTA: Get the weekly wrap by email or WhatsApp.\nKPI: Saves\, shar
- es\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template for the weekly wra
- p carousel. | Verify facts and figures against a primary source before pub
- lishing.
+ ignore.\nCTA: Start free on Valura\, it takes 10 minutes.\nKPI: Link click
+ s\, signups\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template for the w
+ eekly wrap carousel. | Verify facts and figures against a primary source b
+ efore publishing.
 CATEGORIES:Market Pulse,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3949,17 +3962,17 @@ UID:VAL-219@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270123T130000
 DTEND;TZID=Asia/Kolkata:20270123T133000
-SUMMARY:[MOFU] Explain It Like I'm 25: Explain It Like I'm 25: Retirement 
+SUMMARY:[BOFU] Explain It Like I'm 25: Explain It Like I'm 25: Retirement 
  SIP math
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Explain It Like
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Explain It Like
   I'm 25\nChannels: Instagram\, YouTube\, LinkedIn\nHook: Retirement corpus
  : the SIP math you can do on your phone.\nKey message: Monthly amount\, ye
  ars and an assumed return give a rough corpus. Assumptions are not promise
- s.\nCTA: Try the SIP calculator.\nKPI: Saves\, shares\nOwner: Soham\nStatu
- s: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Captions burne
- d in. | Add: Investments are subject to market risk. Past performance is n
- ot indicative of future returns. | Illustrative example only. Not a projec
- tion or guarantee of returns.
+ s.\nCTA: Try it on Valura\, link in bio.\nKPI: Link clicks\, signups\nOwne
+ r: Soham\nStatus: Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video.
+  Captions burned in. | Add: Investments are subject to market risk. Past p
+ erformance is not indicative of future returns. | Illustrative example onl
+ y. Not a projection or guarantee of returns.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4034,16 +4047,16 @@ UID:VAL-224@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270125T084500
 DTEND;TZID=Asia/Kolkata:20270125T091500
-SUMMARY:[TOFU] Morning Pulse: Morning Pulse: Week Ahead
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Week Ahead
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Nifty opened the week at [N
  IFTY LEVEL]. Three things to watch: [EVENT 1]\, [EVENT 2]\, [EVENT 3].\nKe
  y message: Plan for the week\, ignore the noise. Only act if one of these 
- changes your goal.\nCTA: Follow for the daily pulse.\nKPI: Story views\, r
- eplies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRAC
- KETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn post
- . Informational only\, not investment advice. | Verify facts and figures a
- gainst a primary source before publishing.
+ changes your goal.\nCTA: Get Week in Markets every Saturday.\nKPI: Link ta
+ ps\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace
+  [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedI
+ n post. Informational only\, not investment advice. | Verify facts and fig
+ ures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4052,16 +4065,16 @@ UID:VAL-225@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270125T100000
 DTEND;TZID=Asia/Kolkata:20270125T103000
-SUMMARY:[TOFU] The Valura Playbook: Index Funds for Beginners: A Simple Lo
+SUMMARY:[MOFU] The Valura Playbook: Index Funds for Beginners: A Simple Lo
  ng-Term Strategy
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: What index funds are\, why they suit b
  eginners\, and how to start.\nKey message: Target keyword: index funds for
   beginners India. What index funds are\, why they suit beginners\, and how
-  to start.\nCTA: Start a SIP on Valura.\nKPI: Organic sessions\, keyword r
- ank\nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block with schema. In
- ternal link to the free tool. | Add: Investments are subject to market ris
- k. Past performance is not indicative of future returns.
+  to start.\nCTA: Get the checklist by email.\nKPI: Time on page\, email si
+ gnups\nOwner: Manas\nStatus: Idea\nNotes: H2s plus FAQ block with schema. 
+ Internal link to the free tool. | Add: Investments are subject to market r
+ isk. Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4088,17 +4101,17 @@ UID:VAL-227@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270125T130000
 DTEND;TZID=Asia/Kolkata:20270125T133000
-SUMMARY:[TOFU] 60-Second Myth: 60-Second Myth: 10\,000 a month illustratio
+SUMMARY:[MOFU] 60-Second Myth: 60-Second Myth: 10\,000 a month illustratio
  n
-DESCRIPTION:Funnel: TOFU | Pillar: Evergreen Core\nSeries: 60-Second Myth\
+DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: 60-Second Myth\
  nChannels: Instagram\, YouTube\, LinkedIn\nHook: Rs 10\,000 a month for 10
  \, 20 and 30 years. Illustration only.\nKey message: Time and consistency 
  drive the outcome more than the starting amount. Returns are not guarantee
- d.\nCTA: Run your own numbers.\nKPI: Views\, follows\nOwner: Soham\nStatus
- : Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Captions burned
-  in. | Add: Investments are subject to market risk. Past performance is no
- t indicative of future returns. | Illustrative example only. Not a project
- ion or guarantee of returns.
+ d.\nCTA: Save this for later.\nKPI: Saves\, shares\nOwner: Soham\nStatus: 
+ Idea\nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Captions burned i
+ n. | Add: Investments are subject to market risk. Past performance is not 
+ indicative of future returns. | Illustrative example only. Not a projectio
+ n or guarantee of returns.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4107,14 +4120,14 @@ UID:VAL-228@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270125T183000
 DTEND;TZID=Asia/Kolkata:20270125T190000
-SUMMARY:[MOFU] Myth Monday: Myth: Tax makes global investing not worth it
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Myth Monday\nCh
+SUMMARY:[BOFU] Myth Monday: Myth: Tax makes global investing not worth it
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Myth Monday\nCh
  annels: LinkedIn\, Instagram\nHook: Tax is a cost to plan for\, not a reas
  on to skip diversification.\nKey message: Relief mechanisms exist\, so com
- pare after-tax outcomes before deciding.\nCTA: Estimate with the Investmen
- t Tax Calculator.\nKPI: Saves\, shares\nOwner: Bhoomi\nStatus: Idea\nNotes
- : Tax rules change. Confirm current rates and rules before publishing. Not
-  tax advice. | Global investing carries currency and country risk.
+ pare after-tax outcomes before deciding.\nCTA: Start free on Valura\, it t
+ akes 10 minutes.\nKPI: Link clicks\, signups\nOwner: Bhoomi\nStatus: Idea\
+ nNotes: Tax rules change. Confirm current rates and rules before publishin
+ g. Not tax advice. | Global investing carries currency and country risk.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4194,16 +4207,16 @@ UID:VAL-233@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270126T200000
 DTEND;TZID=Asia/Kolkata:20270126T203000
-SUMMARY:[MOFU] Answer\, Don't Pitch: Which is better\, old or new tax regi
+SUMMARY:[BOFU] Answer\, Don't Pitch: Which is better\, old or new tax regi
  me?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Quora\nHook: It depends on your deductions and investment
- s.\nKey message: Compare both numbers each year.\nCTA: Profile link only.\
- nKPI: Upvotes\, profile visits\nOwner: Bhoomi\nStatus: Idea\nNotes: Answer
-  the exact question. One soft mention at most\, disclosed in profile. | Ta
- x rules change. Confirm current rates and rules before publishing. Not tax
-  advice. | Verify facts and figures against a primary source before publis
- hing.
+ s.\nKey message: Compare both numbers each year.\nCTA: Mention Valura only
+  if asked\, with disclosure.\nKPI: Profile visits\, signups\nOwner: Bhoomi
+ \nStatus: Idea\nNotes: Answer the exact question. One soft mention at most
+ \, disclosed in profile. | Tax rules change. Confirm current rates and rul
+ es before publishing. Not tax advice. | Verify facts and figures against a
+  primary source before publishing.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4231,18 +4244,18 @@ UID:VAL-235@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270127T110000
 DTEND;TZID=Asia/Kolkata:20270127T113000
-SUMMARY:[MOFU] Answer\, Don't Pitch: NRI in UAE: how do I invest in India 
+SUMMARY:[BOFU] Answer\, Don't Pitch: NRI in UAE: how do I invest in India 
  and globally from one place?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: The routes depend on residency and account 
  type.\nKey message: NRE and NRO accounts\, repatriation rules and tax trea
- tment all matter.\nCTA: No link.\nKPI: Upvotes\, profile visits\nOwner: Bh
- oomi\nStatus: Idea\nNotes: Check subreddit rules first (for example r/Indi
- aInvestments\, r/personalfinanceindia). Disclose affiliation if Valura is 
- mentioned. | Tax rules change. Confirm current rates and rules before publ
- ishing. Not tax advice. | Regulatory and licence wording must be approved 
- by compliance. | Verify facts and figures against a primary source before 
- publishing.
+ tment all matter.\nCTA: Mention Valura only if asked\, with disclosure.\nK
+ PI: Profile visits\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Check su
+ breddit rules first (for example r/IndiaInvestments\, r/personalfinanceind
+ ia). Disclose affiliation if Valura is mentioned. | Tax rules change. Conf
+ irm current rates and rules before publishing. Not tax advice. | Regulator
+ y and licence wording must be approved by compliance. | Verify facts and f
+ igures against a primary source before publishing.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4268,14 +4281,15 @@ UID:VAL-237@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270127T183000
 DTEND;TZID=Asia/Kolkata:20270127T190000
-SUMMARY:[MOFU] Deep Dive Recap: The market crash protocol
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Deep Dive Recap
+SUMMARY:[BOFU] Deep Dive Recap: The market crash protocol
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Deep Dive Recap
  \nChannels: LinkedIn\, Instagram\nHook: Markets fall. What do you do first
  ? Slide 2 is the one people skip.\nKey message: Four steps: pause\, review
-  goals\, rebalance\, automate.\nCTA: Save this for the next dip.\nKPI: Sav
- es\, shares\nOwner: Bhoomi\nStatus: Idea\nNotes: Recap carousel of this we
- ek's Deep Dive. Last slide: save and share. | Add: Investments are subject
-  to market risk. Past performance is not indicative of future returns.
+  goals\, rebalance\, automate.\nCTA: Start free on Valura\, it takes 10 mi
+ nutes.\nKPI: Link clicks\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Re
+ cap carousel of this week's Deep Dive. Last slide: save and share. | Add: 
+ Investments are subject to market risk. Past performance is not indicative
+  of future returns.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4301,16 +4315,16 @@ UID:VAL-239@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270128T084500
 DTEND;TZID=Asia/Kolkata:20270128T091500
-SUMMARY:[MOFU] Morning Pulse: Morning Pulse: What Savers Should Know
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[BOFU] Morning Pulse: Morning Pulse: What Savers Should Know
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: Rates today: repo [LEVEL]\,
   10-year [LEVEL]\, FD benchmark [LEVEL]. The takeaway for your savings: [O
  NE LINE].\nKey message: Compare your savings rate with inflation\, not jus
- t with last year.\nCTA: Get Week in Markets every Saturday by email or Wha
- tsApp.\nKPI: Link taps\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-
- in template: replace [BRACKETS] with live data. Instagram Story + WhatsApp
-  broadcast + LinkedIn post. Informational only\, not investment advice. | 
- Verify facts and figures against a primary source before publishing.
+ t with last year.\nCTA: See your portfolio on Command Centre.\nKPI: Link t
+ aps\, signups\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replac
+ e [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + Linked
+ In post. Informational only\, not investment advice. | Verify facts and fi
+ gures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4356,16 +4370,16 @@ UID:VAL-242@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270128T183000
 DTEND;TZID=Asia/Kolkata:20270128T190000
-SUMMARY:[MOFU] Case File Thursday: A couple's joint plan (composite exampl
+SUMMARY:[BOFU] Case File Thursday: A couple's joint plan (composite exampl
  e)
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Case File Thurs
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Case File Thurs
  day\nChannels: LinkedIn\, Instagram\nHook: Two incomes\, two sets of goals
  \, one plan. Here is how a couple built theirs.\nKey message: Joint planni
  ng means shared goals\, separate risk comfort\, and one review rhythm. Com
- posite example\, not a real customer.\nCTA: Plan your goals together.\nKPI
- : Saves\, shares\nOwner: Bhoomi\nStatus: Idea\nNotes: Label as composite e
- xample | Illustrative example only. Not a projection or guarantee of retur
- ns.
+ posite example\, not a real customer.\nCTA: Start free on Valura\, it take
+ s 10 minutes.\nKPI: Link clicks\, signups\nOwner: Bhoomi\nStatus: Idea\nNo
+ tes: Label as composite example | Illustrative example only. Not a project
+ ion or guarantee of returns.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4429,16 +4443,16 @@ UID:VAL-246@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270129T130000
 DTEND;TZID=Asia/Kolkata:20270129T133000
-SUMMARY:[MOFU] Explain It Like I'm 25: Explain It Like I'm 25: Discipline 
+SUMMARY:[BOFU] Explain It Like I'm 25: Explain It Like I'm 25: Discipline 
  Score
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Explain It Like
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Explain It Like
   I'm 25\nChannels: Instagram\, YouTube\, LinkedIn\nHook: What is a Discipl
  ine Score and why does it matter?\nKey message: It measures how consistent
- ly you follow your own plan\, not how lucky you were.\nCTA: Get your score
-  on Valura.\nKPI: Saves\, shares\nOwner: Soham\nStatus: Idea\nNotes: Cross
- -post Reels\, Shorts\, LinkedIn video. Captions burned in. | Add: Investme
- nts are subject to market risk. Past performance is not indicative of futu
- re returns.
+ ly you follow your own plan\, not how lucky you were.\nCTA: Try it on Valu
+ ra\, link in bio.\nKPI: Link clicks\, signups\nOwner: Soham\nStatus: Idea\
+ nNotes: Cross-post Reels\, Shorts\, LinkedIn video. Captions burned in. | 
+ Add: Investments are subject to market risk. Past performance is not indic
+ ative of future returns.
 CATEGORIES:Evergreen Core,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4447,14 +4461,15 @@ UID:VAL-247@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270129T183000
 DTEND;TZID=Asia/Kolkata:20270129T190000
-SUMMARY:[MOFU] Framework Friday: The 5-question checklist before you buy a
+SUMMARY:[BOFU] Framework Friday: The 5-question checklist before you buy a
  nything
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Framework Frida
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Framework Frida
  y\nChannels: LinkedIn\, Instagram\nHook: Five questions that stop most bad
   purchases.\nKey message: What is the job\, the risk\, the cost\, the exit
-  and the alternative?\nCTA: Save this before your next buy.\nKPI: Saves\, 
- shares\nOwner: Bhoomi\nStatus: Idea\nNotes: Add: Investments are subject t
- o market risk. Past performance is not indicative of future returns.
+  and the alternative?\nCTA: Start free on Valura\, it takes 10 minutes.\nK
+ PI: Link clicks\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Add: Invest
+ ments are subject to market risk. Past performance is not indicative of fu
+ ture returns.
 CATEGORIES:Evergreen Core,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4497,14 +4512,15 @@ UID:VAL-250@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270130T100000
 DTEND;TZID=Asia/Kolkata:20270130T103000
-SUMMARY:[MOFU] Week in Markets: Week in Markets: Pre-Budget positioning
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
+SUMMARY:[BOFU] Week in Markets: Week in Markets: Pre-Budget positioning
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
  Channels: LinkedIn\, Instagram\nHook: Budget is [N] days away: what to ign
  ore and what to watch\nKey message: Fill-in template. Five points: what mo
  ved\, why\, what did not change\, one number\, one thing to ignore.\nCTA: 
- Get the weekly wrap by email or WhatsApp.\nKPI: Saves\, shares\nOwner: Soh
- am\nStatus: Idea\nNotes: Fill-in template for the weekly wrap carousel. | 
- Verify facts and figures against a primary source before publishing.
+ Start free on Valura\, it takes 10 minutes.\nKPI: Link clicks\, signups\nO
+ wner: Soham\nStatus: Idea\nNotes: Fill-in template for the weekly wrap car
+ ousel. | Verify facts and figures against a primary source before publishi
+ ng.
 CATEGORIES:Market Pulse,Carousel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4513,16 +4529,16 @@ UID:VAL-251@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270130T110000
 DTEND;TZID=Asia/Kolkata:20270130T113000
-SUMMARY:[TOFU] Week in Markets: Week in Markets in 45 seconds: Pre-Budget 
+SUMMARY:[MOFU] Week in Markets: Week in Markets in 45 seconds: Pre-Budget 
  positioning
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Week in Markets\n
  Channels: Instagram\, YouTube\, LinkedIn\nHook: Budget is coming. Three th
  ings investors keep getting wrong: [MYTH 1]\, [MYTH 2]\, [MYTH 3].\nKey me
  ssage: Voiceover from the carousel. Three beats: what moved\, why\, what t
- o ignore.\nCTA: Follow for the weekly wrap.\nKPI: Views\, follows\nOwner: 
- Soham\nStatus: Idea\nNotes: Fill-in template. Cross-post Reels\, Shorts\, 
- LinkedIn video. | Verify facts and figures against a primary source before
-  publishing.
+ o ignore.\nCTA: Save this for later.\nKPI: Saves\, shares\nOwner: Soham\nS
+ tatus: Idea\nNotes: Fill-in template. Cross-post Reels\, Shorts\, LinkedIn
+  video. | Verify facts and figures against a primary source before publish
+ ing.
 CATEGORIES:Market Pulse,Short video
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4547,15 +4563,15 @@ UID:VAL-253@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270130T200000
 DTEND;TZID=Asia/Kolkata:20270130T203000
-SUMMARY:[MOFU] Answer\, Don't Pitch: What is a Discipline Score in investi
+SUMMARY:[BOFU] Answer\, Don't Pitch: What is a Discipline Score in investi
  ng?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Quora\nHook: A measure of how consistently you follow you
- r plan.\nKey message: It rewards habits\, not luck.\nCTA: Soft mention wit
- h disclosure.\nKPI: Upvotes\, profile visits\nOwner: Bhoomi\nStatus: Idea\
- nNotes: Answer the exact question. One soft mention at most\, disclosed in
-  profile. | Add: Investments are subject to market risk. Past performance 
- is not indicative of future returns.
+ r plan.\nKey message: It rewards habits\, not luck.\nCTA: Mention Valura o
+ nly if asked\, with disclosure.\nKPI: Profile visits\, signups\nOwner: Bho
+ omi\nStatus: Idea\nNotes: Answer the exact question. One soft mention at m
+ ost\, disclosed in profile. | Add: Investments are subject to market risk.
+  Past performance is not indicative of future returns.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4634,18 +4650,18 @@ UID:VAL-258@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270201T100000
 DTEND;TZID=Asia/Kolkata:20270201T103000
-SUMMARY:[MOFU] The Valura Playbook: Pre-IPO Investing in India: Risks\, Re
+SUMMARY:[BOFU] The Valura Playbook: Pre-IPO Investing in India: Risks\, Re
  wards and Who It Suits
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: The Valura Play
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: The Valura Play
  book\nChannels: Website Blog\nHook: How pre-IPO works\, the risks\, and ho
  w much to allocate.\nKey message: Target keyword: pre IPO investing India.
-  How pre-IPO works\, the risks\, and how much to allocate.\nCTA: Read the 
- risk page first.\nKPI: Time on page\, email signups\nOwner: Manas\nStatus:
-  Idea\nNotes: H2s plus FAQ block with schema. Internal link to the free to
- ol. | Private market and pre-IPO investments are illiquid and high risk. |
-  Add: Investments are subject to market risk. Past performance is not indi
- cative of future returns. | Verify facts and figures against a primary sou
- rce before publishing.
+  How pre-IPO works\, the risks\, and how much to allocate.\nCTA: Start you
+ r plan on Valura.\nKPI: CTA clicks\, signups\nOwner: Manas\nStatus: Idea\n
+ Notes: H2s plus FAQ block with schema. Internal link to the free tool. | P
+ rivate market and pre-IPO investments are illiquid and high risk. | Add: I
+ nvestments are subject to market risk. Past performance is not indicative 
+ of future returns. | Verify facts and figures against a primary source bef
+ ore publishing.
 CATEGORIES:Evergreen Core,Blog
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4673,15 +4689,16 @@ UID:VAL-260@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270201T110000
 DTEND;TZID=Asia/Kolkata:20270201T113000
-SUMMARY:[MOFU] Answer\, Don't Pitch: What fees should I look for in a port
+SUMMARY:[BOFU] Answer\, Don't Pitch: What fees should I look for in a port
  folio platform?
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Answer\, Don't 
  Pitch\nChannels: Reddit\nHook: Look beyond the headline fee.\nKey message:
   Platform fee\, fund expense\, trading cost\, forex spread and exit load a
- ll add up.\nCTA: No link.\nKPI: Upvotes\, profile visits\nOwner: Bhoomi\nS
- tatus: Idea\nNotes: Check subreddit rules first (for example r/IndiaInvest
- ments\, r/personalfinanceindia). Disclose affiliation if Valura is mention
- ed. | Verify facts and figures against a primary source before publishing.
+ ll add up.\nCTA: Mention Valura only if asked\, with disclosure.\nKPI: Pro
+ file visits\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Check subreddit
+  rules first (for example r/IndiaInvestments\, r/personalfinanceindia). Di
+ sclose affiliation if Valura is mentioned. | Verify facts and figures agai
+ nst a primary source before publishing.
 CATEGORIES:Evergreen Core,Answer
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4707,16 +4724,16 @@ UID:VAL-262@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270202T084500
 DTEND;TZID=Asia/Kolkata:20270202T091500
-SUMMARY:[TOFU] Morning Pulse: Morning Pulse: Global Cues
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Global Cues
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: US closed [UP/DOWN X%] over
  night on [DRIVER]. What it could mean for India's open: [ONE LINE].\nKey m
  essage: Global moves can swing sentiment for a day. Long-term goals do not
-  change overnight.\nCTA: Follow for the daily pulse.\nKPI: Story views\, r
- eplies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRAC
- KETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn post
- . Informational only\, not investment advice. | Verify facts and figures a
- gainst a primary source before publishing.
+  change overnight.\nCTA: Get Week in Markets every Saturday.\nKPI: Link ta
+ ps\, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace
+  [BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedI
+ n post. Informational only\, not investment advice. | Verify facts and fig
+ ures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4777,17 +4794,17 @@ UID:VAL-266@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270203T084500
 DTEND;TZID=Asia/Kolkata:20270203T091500
-SUMMARY:[TOFU] Morning Pulse: Morning Pulse: Sector Spotlight
-DESCRIPTION:Funnel: TOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Sector Spotlight
+DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: [SECTOR] moved [X%] yesterd
  ay because [DRIVER]. The long-term view: [ONE LINE].\nKey message: Sector 
- moves are loud. Check how much of your portfolio sits there.\nCTA: Follow 
- for the daily pulse.\nKPI: Story views\, replies\nOwner: Soham\nStatus: Id
- ea\nNotes: Fill-in template: replace [BRACKETS] with live data. Instagram 
- Story + WhatsApp broadcast + LinkedIn post. Informational only\, not inves
- tment advice. | RBI MPC decision expected in the first week of Feb 2027. V
- erify date. | Verify facts and figures against a primary source before pub
- lishing.
+ moves are loud. Check how much of your portfolio sits there.\nCTA: Get Wee
+ k in Markets every Saturday.\nKPI: Link taps\, replies\nOwner: Soham\nStat
+ us: Idea\nNotes: Fill-in template: replace [BRACKETS] with live data. Inst
+ agram Story + WhatsApp broadcast + LinkedIn post. Informational only\, not
+  investment advice. | RBI MPC decision expected in the first week of Feb 2
+ 027. Verify date. | Verify facts and figures against a primary source befo
+ re publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4830,17 +4847,16 @@ UID:VAL-269@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270204T084500
 DTEND;TZID=Asia/Kolkata:20270204T091500
-SUMMARY:[MOFU] Morning Pulse: Morning Pulse: Rupee and Rates
-DESCRIPTION:Funnel: MOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
+SUMMARY:[BOFU] Morning Pulse: Morning Pulse: Rupee and Rates
+DESCRIPTION:Funnel: BOFU | Pillar: Market Pulse\nSeries: Morning Pulse\nCh
  annels: Instagram\, WhatsApp\, LinkedIn\nHook: USD/INR at [LEVEL]. 10-year
   yield at [LEVEL]. What it means for savers and borrowers: [ONE LINE].\nKe
  y message: Currency and rates shape real returns. Know your exposure.\nCTA
- : Get Week in Markets every Saturday by email or WhatsApp.\nKPI: Link taps
- \, replies\nOwner: Soham\nStatus: Idea\nNotes: Fill-in template: replace [
- BRACKETS] with live data. Instagram Story + WhatsApp broadcast + LinkedIn 
- post. Informational only\, not investment advice. | RBI MPC decision windo
- w. Verify date. | Verify facts and figures against a primary source before
-  publishing.
+ : See your portfolio on Command Centre.\nKPI: Link taps\, signups\nOwner: 
+ Soham\nStatus: Idea\nNotes: Fill-in template: replace [BRACKETS] with live
+  data. Instagram Story + WhatsApp broadcast + LinkedIn post. Informational
+  only\, not investment advice. | RBI MPC decision window. Verify date. | V
+ erify facts and figures against a primary source before publishing.
 CATEGORIES:Market Pulse,Story
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4972,15 +4988,16 @@ UID:VAL-277@valura-content-plan
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Kolkata:20270205T183000
 DTEND;TZID=Asia/Kolkata:20270205T190000
-SUMMARY:[MOFU] Framework Friday: Net worth snapshot: assets minus liabilit
+SUMMARY:[BOFU] Framework Friday: Net worth snapshot: assets minus liabilit
  ies
-DESCRIPTION:Funnel: MOFU | Pillar: Evergreen Core\nSeries: Framework Frida
+DESCRIPTION:Funnel: BOFU | Pillar: Evergreen Core\nSeries: Framework Frida
  y\nChannels: LinkedIn\, Instagram\nHook: Do you know your number? Assets m
  inus liabilities\, in ten minutes.\nKey message: A yearly net worth check 
  shows progress that monthly returns hide. List assets\, list debts\, track
-  the change.\nCTA: Add your holdings to Command Centre.\nKPI: Saves\, shar
- es\nOwner: Bhoomi\nStatus: Idea\nNotes: Add: Investments are subject to ma
- rket risk. Past performance is not indicative of future returns.
+  the change.\nCTA: Start free on Valura\, it takes 10 minutes.\nKPI: Link 
+ clicks\, signups\nOwner: Bhoomi\nStatus: Idea\nNotes: Add: Investments are
+  subject to market risk. Past performance is not indicative of future retu
+ rns.
 CATEGORIES:Evergreen Core,Single post
 TRANSP:TRANSPARENT
 END:VEVENT

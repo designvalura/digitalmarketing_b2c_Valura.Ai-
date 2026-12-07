@@ -57,20 +57,19 @@ export function validatePlan(plan, rules) {
   const egPct = pct(eg, filled.length);
   check('Pillar mix within tolerance', Math.abs(egPct - pm['Evergreen Core']) <= pm.tolerance, `Evergreen ${egPct}%, Pulse ${pct(mp, filled.length)}% (target ${pm['Evergreen Core']}/${pm['Market Pulse']} +/-${pm.tolerance}), reserved excluded`);
 
-  // 6. Funnel mix per month (excluding reserved)
+  // 6. Funnel mix per 20-day phase (excluding reserved)
   const funnel = {};
-  for (const m of [1, 2]) {
-    const rs = filled.filter((r) => r.month === m);
-    const tgt = rules.targets.funnelMix[String(m)];
-    const tol = rules.targets.funnelMix.tolerance;
+  const fp = rules.targets.funnelPhases;
+  fp.phases.forEach((ph, idx) => {
+    const rs = filled.filter((r) => r.dayNo >= ph.from && r.dayNo <= ph.to);
     const cnt = { TOFU: 0, MOFU: 0, BOFU: 0 };
     rs.forEach((r) => cnt[r.funnel]++);
-    funnel[m] = { total: rs.length, counts: cnt, pct: {}, target: tgt };
+    funnel[idx + 1] = { name: ph.name, total: rs.length, counts: cnt, pct: {}, target: ph.mix };
     for (const f of ['TOFU', 'MOFU', 'BOFU']) {
-      funnel[m].pct[f] = pct(cnt[f], rs.length);
-      check(`Funnel month ${m} ${f}`, Math.abs(funnel[m].pct[f] - tgt[f]) <= tol, `${funnel[m].pct[f]}% (target ${tgt[f]}% +/-${tol})`);
+      funnel[idx + 1].pct[f] = pct(cnt[f], rs.length);
+      check(`Funnel ${ph.name} ${f}`, Math.abs(funnel[idx + 1].pct[f] - ph.mix[f]) <= fp.tolerance, `${funnel[idx + 1].pct[f]}% (target ${ph.mix[f]}% +/-${fp.tolerance})`);
     }
-  }
+  });
 
   // 7. No consecutive-day same format on same channel (Evergreen only)
   const seen = new Map();

@@ -46,19 +46,6 @@
       "Market Pulse": 30,
       "tolerance": 5
     },
-    "funnelMix": {
-      "1": {
-        "TOFU": 50,
-        "MOFU": 30,
-        "BOFU": 20
-      },
-      "2": {
-        "TOFU": 40,
-        "MOFU": 35,
-        "BOFU": 25
-      },
-      "tolerance": 5
-    },
     "expectedCounts": {
       "Short video (Evergreen)": 30,
       "Long video": 8,
@@ -69,6 +56,42 @@
       "Quora answers": 26,
       "Daily snapshot": 60,
       "Week in Markets wrap pieces": 24
+    },
+    "funnelPhases": {
+      "_note": "Funnel mix by 20-day phase, not by day. Change here and re-run generate-plan.",
+      "tolerance": 2,
+      "phases": [
+        {
+          "name": "Phase 1: Awareness",
+          "from": 1,
+          "to": 20,
+          "mix": {
+            "TOFU": 50,
+            "MOFU": 50,
+            "BOFU": 0
+          }
+        },
+        {
+          "name": "Phase 2: Consideration to conversion",
+          "from": 21,
+          "to": 40,
+          "mix": {
+            "TOFU": 25,
+            "MOFU": 25,
+            "BOFU": 50
+          }
+        },
+        {
+          "name": "Phase 3: Conversion",
+          "from": 41,
+          "to": 60,
+          "mix": {
+            "TOFU": 20,
+            "MOFU": 20,
+            "BOFU": 60
+          }
+        }
+      ]
     }
   },
   "exemptFromConsecutiveFormatRule": [
@@ -191,42 +214,5 @@
       "story": "Get Week in Markets every Saturday."
     }
   },
-  "funnelOverrides": [
-    {
-      "_why": "Tool CTAs are product actions, so Month 1 tools count as BOFU",
-      "series": "Tool Tuesday",
-      "month": 1,
-      "to": "BOFU",
-      "keepCta": true
-    },
-    {
-      "series": "The Valura Letter",
-      "month": 1,
-      "weeks": [
-        2,
-        3
-      ],
-      "to": "BOFU"
-    },
-    {
-      "series": "The Valura Playbook",
-      "month": 1,
-      "from": "MOFU",
-      "to": "BOFU",
-      "limit": 2
-    },
-    {
-      "series": "Starter Saturday",
-      "month": 1,
-      "from": "MOFU",
-      "to": "BOFU"
-    },
-    {
-      "series": "Answer, Don't Pitch",
-      "month": 2,
-      "from": "MOFU",
-      "to": "TOFU",
-      "limit": 3
-    }
-  ]
+  "funnelOverrides": []
 }

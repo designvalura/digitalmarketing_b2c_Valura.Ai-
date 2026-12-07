@@ -232,6 +232,28 @@ const group = (r) => ({ 'Short video': 'video', 'Long video': 'video', Carousel:
     });
 });
 
+// ---------- Funnel by 20-day phase (rules.targets.funnelPhases) ----------
+const NAT = { TOFU: 0, MOFU: 1, BOFU: 2 };
+for (const ph of rules.targets.funnelPhases.phases) {
+  const rs = rows.filter((r) => !r.reserved && r.dayNo >= ph.from && r.dayNo <= ph.to);
+  const total = rs.length;
+  const nT = Math.round((total * ph.mix.TOFU) / 100);
+  const nM = Math.round((total * ph.mix.MOFU) / 100);
+  // keep each piece close to its natural funnel stage, spread evenly over the days
+  const hash = (r) => (r.dayNo * 7919 + r._order * 104729) % 1009;
+  rs.sort((a, b) => NAT[a.funnel] - NAT[b.funnel] || hash(a) - hash(b));
+  rs.forEach((r, i) => {
+    const f = i < nT ? 'TOFU' : i < nT + nM ? 'MOFU' : 'BOFU';
+    r.phase = ph.name;
+    if (r.funnel !== f) {
+      r.funnel = f;
+      r.kpi = rules.kpis[f][r.format];
+      r.cta = rules.ctaLadder[f][group(r)];
+    }
+  });
+}
+rows.filter((r) => r.reserved).forEach((r) => (r.phase = rules.targets.funnelPhases.phases.find((p) => r.dayNo >= p.from && r.dayNo <= p.to)?.name || ''));
+
 // ---------- Final ids and links ----------
 rows.sort((a, b) => a.date.localeCompare(b.date) || a.publishTime.localeCompare(b.publishTime) || a._order - b._order);
 rows.forEach((r, i) => (r.id = `VAL-${String(i + 1).padStart(3, '0')}`));
