@@ -1,0 +1,231 @@
+{
+  "brand": "Valura.Ai",
+  "description": "AI wealth platform for India-first retail investors (NRI and GCC secondary). Global and domestic investing, goals, discipline.",
+  "startDate": "2027-01-04",
+  "totalDays": 60,
+  "timezone": "IST",
+  "monthSplitDay": 30,
+  "cadence": {
+    "shortVideoEveryNDays": 2,
+    "longVideoWeekday": "Tue",
+    "longVideoMaxWeeks": 8,
+    "staticDaily": true,
+    "blogDays": [
+      "Mon",
+      "Thu"
+    ],
+    "blogStubExtraOnDay": 60,
+    "newsletterWeekday": "Thu",
+    "newsletterMaxWeeks": 8,
+    "redditDays": [
+      "Mon",
+      "Wed",
+      "Fri"
+    ],
+    "quoraDays": [
+      "Tue",
+      "Thu",
+      "Sat"
+    ],
+    "wrapWeekday": "Sat",
+    "wrapMaxWeeks": 8,
+    "reservedPerWeek": 2,
+    "reservedOverrides": {
+      "5": 3
+    },
+    "reservedStubCount": 1,
+    "reservedWeekdays": [
+      "Tue",
+      "Thu"
+    ]
+  },
+  "targets": {
+    "pillarMix": {
+      "Evergreen Core": 70,
+      "Market Pulse": 30,
+      "tolerance": 5
+    },
+    "funnelMix": {
+      "1": {
+        "TOFU": 50,
+        "MOFU": 30,
+        "BOFU": 20
+      },
+      "2": {
+        "TOFU": 40,
+        "MOFU": 35,
+        "BOFU": 25
+      },
+      "tolerance": 5
+    },
+    "expectedCounts": {
+      "Short video (Evergreen)": 30,
+      "Long video": 8,
+      "Static posts": 60,
+      "Blog": 17,
+      "Newsletter email": 8,
+      "Reddit answers": 26,
+      "Quora answers": 26,
+      "Daily snapshot": 60,
+      "Week in Markets wrap pieces": 24
+    }
+  },
+  "exemptFromConsecutiveFormatRule": [
+    "Market Pulse"
+  ],
+  "staticSeriesByWeekday": {
+    "Mon": "Myth Monday",
+    "Tue": "Tool Tuesday",
+    "Wed": "Walkthrough Wednesday",
+    "Thu": "Case File Thursday",
+    "Fri": "Framework Friday",
+    "Sat": "Starter Saturday",
+    "Sun": "Smart Money Sunday"
+  },
+  "times": {
+    "snapshot": "08:45",
+    "shortVideo": "13:00",
+    "staticMain": "18:30",
+    "longVideo": "19:00",
+    "blog": "10:00",
+    "newsletter": "07:30",
+    "wrap": "10:00",
+    "wrapEmail": "09:00",
+    "reddit": "11:00",
+    "quora": "20:00",
+    "reserved": "10:00"
+  },
+  "owners": {
+    "default": {
+      "Short video": "Satakshi",
+      "Long video": "Satakshi",
+      "Carousel": "Bhoomi",
+      "Single post": "Bhoomi",
+      "Blog": "Manas",
+      "Email": "Manas",
+      "Answer": "Bhoomi",
+      "Story": "Soham"
+    },
+    "pulse": "Soham"
+  },
+  "buckets": {
+    "GI": "Global Investing 101",
+    "RT": "Rules, Routes and Tax (Global)",
+    "AC": "Asset Classes Explained",
+    "GH": "Goals and Money Habits",
+    "TS": "Tax-Smart Investing (India)",
+    "PT": "Valura Product and Tools",
+    "TR": "Trust, Safety and Regulation",
+    "FC": "Founder, Community and Proof",
+    "PS": "Morning Pulse (Daily Snapshot)",
+    "WM": "Week in Markets (Weekly Wrap)",
+    "BB": "Breaking Brief (Reactive)"
+  },
+  "kpis": {
+    "TOFU": {
+      "Short video": "Views, follows",
+      "Long video": "Watch time, subscribers",
+      "Carousel": "Reach, follows",
+      "Single post": "Reach, follows",
+      "Blog": "Organic sessions, keyword rank",
+      "Email": "Open rate, list growth",
+      "Answer": "Upvotes, views",
+      "Story": "Story views, replies"
+    },
+    "MOFU": {
+      "Short video": "Saves, shares",
+      "Long video": "Avg view duration, saves",
+      "Carousel": "Saves, shares",
+      "Single post": "Saves, shares",
+      "Blog": "Time on page, email signups",
+      "Email": "Click rate, WhatsApp signups",
+      "Answer": "Upvotes, profile visits",
+      "Story": "Link taps, replies"
+    },
+    "BOFU": {
+      "Short video": "Link clicks, signups",
+      "Long video": "Clicks to signup, demo bookings",
+      "Carousel": "Link clicks, signups",
+      "Single post": "Link clicks, signups",
+      "Blog": "CTA clicks, signups",
+      "Email": "Signups, demo bookings",
+      "Answer": "Profile visits, signups",
+      "Story": "Link taps, signups"
+    }
+  },
+  "disclaimers": {
+    "rk": "Add: Investments are subject to market risk. Past performance is not indicative of future returns.",
+    "tx": "Tax rules change. Confirm current rates and rules before publishing. Not tax advice.",
+    "il": "Illustrative example only. Not a projection or guarantee of returns.",
+    "fx": "Global investing carries currency and country risk.",
+    "pv": "Private market and pre-IPO investments are illiquid and high risk.",
+    "sp": "Structured products carry issuer and market risk. Never describe returns as guaranteed.",
+    "vf": "Verify facts and figures against a primary source before publishing.",
+    "rg": "Regulatory and licence wording must be approved by compliance.",
+    "tm": "Testimonial: use only a real customer with written consent."
+  },
+  "ctaLadder": {
+    "BOFU": {
+      "post": "Start free on Valura, it takes 10 minutes.",
+      "blog": "Start your plan on Valura.",
+      "email": "Start free on Valura, it takes 10 minutes.",
+      "answer": "Mention Valura only if asked, with disclosure.",
+      "video": "Try it on Valura, link in bio.",
+      "story": "See your portfolio on Command Centre."
+    },
+    "TOFU": {
+      "post": "Follow for more.",
+      "blog": "Read the next guide in the series.",
+      "email": "Forward this to one friend.",
+      "answer": "No link. Answer only.",
+      "video": "Follow for more.",
+      "story": "Follow for the daily pulse."
+    },
+    "MOFU": {
+      "post": "Save this for later.",
+      "blog": "Get the checklist by email.",
+      "email": "Reply with your question.",
+      "answer": "No link. Offer a resource if asked.",
+      "video": "Save this for later.",
+      "story": "Get Week in Markets every Saturday."
+    }
+  },
+  "funnelOverrides": [
+    {
+      "_why": "Tool CTAs are product actions, so Month 1 tools count as BOFU",
+      "series": "Tool Tuesday",
+      "month": 1,
+      "to": "BOFU",
+      "keepCta": true
+    },
+    {
+      "series": "The Valura Letter",
+      "month": 1,
+      "weeks": [
+        2,
+        3
+      ],
+      "to": "BOFU"
+    },
+    {
+      "series": "The Valura Playbook",
+      "month": 1,
+      "from": "MOFU",
+      "to": "BOFU",
+      "limit": 2
+    },
+    {
+      "series": "Starter Saturday",
+      "month": 1,
+      "from": "MOFU",
+      "to": "BOFU"
+    },
+    {
+      "series": "Answer, Don't Pitch",
+      "month": 2,
+      "from": "MOFU",
+      "to": "TOFU",
+      "limit": 3
+    }
+  ]
+}

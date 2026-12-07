@@ -1,0 +1,74 @@
+{
+  "LinkedIn": {
+    "role": "Authority and trust. Daily Morning Pulse text plus one evening static, plus repurposed short video.",
+    "frequency": "Daily (2 posts), plus short video on alternate days",
+    "tone": "Professional, plain English, first-person insight. No jargon walls.",
+    "length": "Text 600 to 1,200 characters. Carousel 7 to 10 slides. Video 30 to 60 seconds with captions.",
+    "hashtags": "3 to 5, at the end. Example: #PersonalFinance #GlobalInvesting #IndiaInvesting",
+    "bestTime": "08:45 IST (Pulse), 18:30 IST (static)",
+    "rules": "First line is the hook. No external link in the body, put it in the first comment. Add disclaimer line where flagged."
+  },
+  "Instagram": {
+    "role": "Reach and habit. Reels, carousels, single posts, daily Story pulse.",
+    "frequency": "Daily static plus Reel on alternate days plus daily Story",
+    "tone": "Warm, visual, quick. Hinglish allowed in video hooks.",
+    "length": "Reel 20 to 45 seconds. Caption under 150 words. Carousel 6 to 9 slides.",
+    "hashtags": "5 to 8 in caption or first comment, mix broad and niche.",
+    "bestTime": "08:45 IST (Story), 13:00 IST (Reel), 18:30 IST (static)",
+    "rules": "Hook inside the first 3 seconds. Captions burned in. Save-worthy last slide. Disclaimer in caption where flagged."
+  },
+  "YouTube": {
+    "role": "Weekly long-form Deep Dive plus Shorts. Depth and search.",
+    "frequency": "1 long video a week (Tuesday), Shorts on alternate days",
+    "tone": "Teacher style. Clear, structured, examples with numbers.",
+    "length": "Long 8 to 14 minutes. Shorts 20 to 45 seconds.",
+    "hashtags": "3 in description. Keyword-led title under 60 characters.",
+    "bestTime": "19:00 IST Tuesday (long), 13:00 IST (Shorts)",
+    "rules": "Chapters in description. Pinned comment with the free tool link. Disclaimer in first line of description where flagged."
+  },
+  "WhatsApp": {
+    "role": "Daily snapshot and weekly wrap link. Habit channel.",
+    "frequency": "Daily at 08:45 IST, plus Saturday wrap link",
+    "tone": "Short, personal, no hype. Emoji sparingly.",
+    "length": "Under 80 words per broadcast.",
+    "hashtags": "None.",
+    "bestTime": "08:45 IST",
+    "rules": "Opt-in only. One link per message. Always include an unsubscribe line. No return claims."
+  },
+  "Email": {
+    "role": "Weekly Valura Letter (Thursday) and Week in Markets (Saturday).",
+    "frequency": "2 a week",
+    "tone": "Like a note from a smart friend. One idea per email.",
+    "length": "250 to 450 words. One primary CTA.",
+    "hashtags": "None.",
+    "bestTime": "07:30 IST Thursday, 09:00 IST Saturday",
+    "rules": "Subject under 50 characters. Preheader used. Disclaimer footer on every send. Unsubscribe link."
+  },
+  "Reddit": {
+    "role": "Value-first answers in finance subreddits. Not ads.",
+    "frequency": "3 a week (Mon, Wed, Fri)",
+    "tone": "Helpful peer. Answer first, nuance second, no marketing voice.",
+    "length": "150 to 400 words, plain text, short paragraphs.",
+    "hashtags": "None.",
+    "bestTime": "11:00 IST",
+    "rules": "Read each subreddit's rules first. Disclose affiliation if Valura is mentioned. No links unless asked. Never post the same text twice."
+  },
+  "Quora": {
+    "role": "Evergreen answers that rank in search.",
+    "frequency": "3 a week (Tue, Thu, Sat)",
+    "tone": "Clear, expert, example-led.",
+    "length": "200 to 450 words with a short list or numbers.",
+    "hashtags": "None, use topic tags.",
+    "bestTime": "20:00 IST",
+    "rules": "Answer the exact question. One soft mention of Valura per answer at most, with disclosure in the profile. No guarantees."
+  },
+  "Website Blog": {
+    "role": "SEO and AEO pillar posts, each mapped to one target keyword.",
+    "frequency": "2 a week (Mon, Thu)",
+    "tone": "Explainer, plain English, structured with H2s and FAQs.",
+    "length": "1,200 to 1,800 words.",
+    "hashtags": "None.",
+    "bestTime": "10:00 IST",
+    "rules": "Target keyword in title, H1, first 100 words, meta description. FAQ block with schema. Internal links to tools. Date-stamp and sources."
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "_readme": "Hand-authored topics, mined from the Valura workbooks. Static rows are arrays: [bucket, funnel, topic, hook, key message, CTA, flags, owner, notes]. Flags map to config/rules.json disclaimers.",
+  "deepDives": [
+    {
+      "bucket": "GI", "owner": "Satakshi", "flags": "rk,fx,vf",
+      "dd": ["MOFU", "Why your whole portfolio sits in 4% of the world", "India is about 4% of global market cap. If 100% of your money sits here, that is a big single bet. Here is how to think about it.", "One-market concentration is a risk even when that market is doing well. Global diversification spreads country, currency and sector risk.", "Watch, then run the free Asset Class Explorer on Valura."],
+      "shorts": [
+        ["TOFU", "60-Second Myth", "India is 4% of the world's market", "Indian stocks are about 4% of the world's market value. Is your portfolio 100% Indian?", "Concentration is a choice, not a default.", "Follow for global investing basics."],
+        ["TOFU", "Explain It Like I'm 25", "Japan: a one-market warning", "Japan was the world's number 2 market in 1989. Then roughly 30 flat years.", "No single market wins forever. Spread the risk.", "Part 2 on YouTube, link in bio."],
+        ["TOFU", "Real Investor, Real Question", "Your FD real return", "Your FD pays 7%. Inflation takes 5 to 6. Do the real-return math before you feel safe.", "Real return is what is left after inflation and tax.", "Try the FD/RD calculator, link in bio."]
+      ],
+      "carousel": ["TOFU", "5 numbers that show one-market risk", "Where does India sit on the world map of money? Slide 1 has the answer.", "Five numbers: share of global market cap, home bias, currency drift, inflation, one decade of returns.", "Save this and share it with someone who only owns Indian stocks."],
+      "blog": ["TOFU", "What Is Global Investing? A Plain-English Guide for Indian Investors", "global investing for Indian investors", "Global investing means owning assets outside your home country. Here is what it is, why people do it, and how to start safely.", "Read the guide, then check your own home-bias score."],
+      "email": ["MOFU", "The 4% problem (and a 2-minute fix)", "Most Indian portfolios are 100% local. This week: how to check yours in two minutes.", "Reply with your biggest worry about investing abroad. We read every reply."]
+    },
+    {
+      "bucket": "RT", "owner": "Satakshi", "flags": "rk,fx,tx,vf,rg",
+      "dd": ["MOFU", "LRS, FEMA and GIFT City: the 3 rules that unlock global investing", "One rule stopped you from investing abroad. Another allows it. Twelve minutes to understand both.", "FEMA sets the boundaries, LRS gives residents a yearly allowance, GIFT City is India's own route to global products. Know all three before you invest.", "Download the LRS checklist, link in description."],
+      "shorts": [
+        ["TOFU", "Explain It Like I'm 25", "Your yearly allowance", "You have a $250,000 yearly ticket to invest abroad. Are you using any of it?", "LRS lets resident individuals remit a set amount each year for permitted purposes.", "Watch the full explainer on YouTube."],
+        ["TOFU", "60-Second Myth", "FEMA vs LRS", "FEMA says what you cannot do. LRS says what you can. Forty seconds.", "Two rules, two jobs. Most confusion comes from mixing them up.", "Save for later."],
+        ["TOFU", "Explain It Like I'm 25", "GIFT City in 30 seconds", "GIFT City is India's own global financial hub. Here is why that matters to you.", "It is a regulated route to global products without leaving the Indian system.", "Follow for the next part."]
+      ],
+      "carousel": ["MOFU", "LRS in 6 slides: limit, route, tax, paperwork", "LRS in six slides. Screenshot slide 4.", "Allowance, routes, documents, tax collected at source, common mistakes.", "Save this, then check the current limit and rates before you remit."],
+      "blog": ["MOFU", "LRS Explained: How Much Can You Invest Abroad Each Year?", "LRS limit for investing abroad", "LRS lets residents send money abroad each year. Here is what it covers, how much, and what to check first.", "Open the checklist and talk to Valura support before you remit."],
+      "email": ["MOFU", "Your yearly global investing allowance, explained", "Most residents never use their LRS allowance. A quick guide to what it is and what to check first.", "Hit reply with your questions, we will answer in next week's letter."]
+    },
+    {
+      "bucket": "RT", "owner": "Satakshi", "flags": "tx,fx,vf",
+      "dd": ["MOFU", "Tax on global investing: what you actually owe", "People skip global investing because of tax fear. Clarity kills fear. Here is the full picture.", "Know the three layers: tax abroad, tax in India, and relief so you are not taxed twice. Rates change, so always confirm the current rules.", "Use the Investment Tax Calculator on Valura."],
+      "shorts": [
+        ["TOFU", "60-Second Myth", "No, you will not pay tax twice", "No, you will not pay tax twice on the same gain. DTAA in 45 seconds.", "Double tax relief treaties exist so the same income is not fully taxed in two countries.", "Full explainer on YouTube."],
+        ["MOFU", "Explain It Like I'm 25", "US dividends and withholding", "US dividends arrive with tax already taken. What gets withheld and what you can claim.", "Withholding at source can often be claimed as a credit when you file in India.", "Save this before filing season."],
+        ["MOFU", "Real Investor, Real Question", "Short term vs long term on foreign assets", "Short term or long term? The holding period decides your tax. Here is the simple version.", "Holding period and asset type decide the rate, so check both.", "Try the Investment Tax Calculator."]
+      ],
+      "carousel": ["MOFU", "Foreign investing tax cheat sheet", "Four tax questions every global investor asks. Answers inside.", "Where tax is deducted, what you report in India, how relief works, what to keep on file.", "Save this and confirm current rates with your CA."],
+      "blog": ["MOFU", "Tax on US Stocks for Indian Investors: A Simple Guide", "tax on US stocks India", "A plain guide to dividends, capital gains, withholding and reporting for Indian residents holding US assets.", "Estimate your tax with the free calculator."],
+      "email": ["MOFU", "The tax questions everyone asks about global investing", "Three tax questions, three short answers, and one tool that does the math for you.", "Reply with your tax question, we will include it next week."]
+    },
+    {
+      "bucket": "AC", "owner": "Riya", "flags": "rk,fx,il",
+      "dd": ["MOFU", "Your first global portfolio in 3 steps", "Step one, pick the building block. Step two, pick the mix. Step three, automate. Fifteen minutes.", "Start with broad, low-cost building blocks, pick a global share you can stick with, then automate the investing so behaviour does not get in the way.", "Build a sample mix in the Asset Class Explorer."],
+      "shorts": [
+        ["TOFU", "Explain It Like I'm 25", "ETFs in 40 seconds", "One ETF, 500 companies. Here is how that works.", "An ETF is a basket you buy in one transaction, so you spread risk across many companies.", "Follow for part 2."],
+        ["MOFU", "Real Investor, Real Question", "How much global is enough", "How much global is enough? Ten, twenty or thirty percent?", "It depends on goals, horizon and comfort with currency swings. Start small and increase.", "Use the allocation framework, link in bio."],
+        ["MOFU", "Explain It Like I'm 25", "SIP vs lump sum", "SIP or lump sum for global funds? What the research says.", "Lump sum has historically done better more often, but SIPs protect you from regret and bad timing.", "Try the SIP calculator."]
+      ],
+      "carousel": ["MOFU", "A starter allocation, explained (illustrative)", "A starter mix in four buckets. This is an example, not advice.", "Core global, India core, bonds or gold, and a small satellite. Why each one exists.", "Save this, then build yours on Valura."],
+      "blog": ["MOFU", "How to Build a Globally Diversified Portfolio as an Indian Investor", "global diversified portfolio India", "A step-by-step approach to building a diversified portfolio using global and Indian assets.", "Start your plan on Valura."],
+      "email": ["BOFU", "Build your starter global portfolio this week", "A three-step plan you can finish in one sitting.", "Start on Valura, it takes about 10 minutes."]
+    },
+    {
+      "bucket": "TS", "owner": "Soham", "flags": "tx,rk,vf",
+      "dd": ["MOFU", "Tax-smart investing before March 31", "March is when tax mistakes become permanent. Here are five checks to run before the year ends.", "Use your yearly exemptions, harvest losses where it makes sense, pick the regime that fits, and avoid last-minute product buying.", "Run the Income Tax and Investment Tax calculators."],
+      "shorts": [
+        ["TOFU", "Explain It Like I'm 25", "Tax-loss harvesting", "You can sell a loser to cut your tax bill and keep your plan. Tax-loss harvesting in 45 seconds.", "Booking a loss can offset gains, but rules and costs apply. Check before you act.", "Save this before March."],
+        ["TOFU", "60-Second Myth", "LTCG exemption resets", "Your yearly long-term gains exemption resets every year. Use it or lose it.", "Unused annual exemption cannot be carried forward, so plan before year end.", "Check yours in the calculator."],
+        ["MOFU", "Real Investor, Real Question", "Old or new regime", "Old regime or new regime? The investor's checklist.", "The better regime depends on your deductions and investments, so run both numbers.", "Run both in the Income Tax Calculator."]
+      ],
+      "carousel": ["MOFU", "5 tax checks before 31 March", "Five tax checks before the year ends. Slide 3 saves most people money.", "Gains, losses, exemptions, regime choice and documentation.", "Save this and check with your CA."],
+      "blog": ["MOFU", "Tax-Loss Harvesting in India: How It Works and When It Helps", "tax loss harvesting India", "How tax-loss harvesting works, with examples, limits and costs, and when it is not worth it.", "Model your own numbers on Valura."],
+      "email": ["MOFU", "5 tax checks before the financial year ends", "A short checklist you can finish in ten minutes.", "Reply with your toughest tax question."]
+    },
+    {
+      "bucket": "AC", "owner": "Nirbhai", "flags": "rk,pv,sp,il",
+      "dd": ["MOFU", "8 asset classes, ranked by risk and access", "Stocks, ETFs, mutual funds, bonds, gold, structured products, pre-IPO. What each does and who it is for.", "Each asset class plays a different job in a portfolio. Match the job to your goal and horizon, not to what is trending.", "Open the Asset Class Explorer on Valura."],
+      "shorts": [
+        ["MOFU", "Explain It Like I'm 25", "Dollar bonds", "Earn interest in dollars from India. How does that work?", "Dollar bonds pay interest in USD and add currency exposure, with credit and rate risks.", "Compare options in the Explorer."],
+        ["TOFU", "60-Second Myth", "Pre-IPO reality", "Pre-IPO: who is it actually for? Hint, not everyone.", "Pre-IPO investing is illiquid and high risk, so size it small and understand lock-ins.", "Read the risk page first."],
+        ["TOFU", "Explain It Like I'm 25", "Structured products", "Structured products without the jargon.", "They bundle a payoff rule with market linked outcomes. Returns are not guaranteed.", "Save and read the term sheet checklist."]
+      ],
+      "carousel": ["MOFU", "The asset class risk ladder", "From lowest to highest risk: the asset class ladder.", "Cash, bonds, gold, index funds, stocks, structured, private. Risk, liquidity, access.", "Save this and rank your own holdings."],
+      "blog": ["MOFU", "Asset Classes Explained for Indian Investors: Stocks, ETFs, Bonds, Gold and Private Markets", "asset classes India investors", "A plain guide to eight asset classes, what they do, and how to combine them.", "Explore them on Valura."],
+      "email": ["BOFU", "Which asset class fits which goal?", "A one-page map from goal to asset class.", "Start your goal on Valura."]
+    },
+    {
+      "bucket": "GH", "owner": "Soham", "flags": "rk,il",
+      "dd": ["MOFU", "Goals first: retirement, your child's education, a home", "Start with the goal, not the fund. Here is the four-step goal plan.", "Name the goal, price it, set the horizon, then choose products. The plan matters more than the pick.", "Set your first goal in Valura Compass."],
+      "shorts": [
+        ["TOFU", "Real Investor, Real Question", "Child's foreign education", "Child going abroad for studies? Save in the currency you will pay in.", "Costs abroad are in foreign currency, so rupee-only savings carry currency risk.", "Plan it in Compass."],
+        ["MOFU", "Explain It Like I'm 25", "Retirement SIP math", "Retirement corpus: the SIP math you can do on your phone.", "Monthly amount, years and an assumed return give a rough corpus. Assumptions are not promises.", "Try the SIP calculator."],
+        ["TOFU", "60-Second Myth", "10,000 a month illustration", "Rs 10,000 a month for 10, 20 and 30 years. Illustration only.", "Time and consistency drive the outcome more than the starting amount. Returns are not guaranteed.", "Run your own numbers."]
+      ],
+      "carousel": ["MOFU", "Goal map: pick the horizon, then the product", "Short, medium and long goals need different tools. Here is the map.", "Under 3 years, 3 to 7 years, over 7 years. What fits and what to avoid.", "Save this and set your goal."],
+      "blog": ["MOFU", "Goal-Based Investing in India: How to Plan Retirement, Education and a Home", "goal based investing India", "A step-by-step guide to turning life goals into a monthly investing plan.", "Use Compass to build yours."],
+      "email": ["BOFU", "Set your first goal in Compass", "Pick one goal, add a number, see the monthly plan.", "Open Compass and set your first goal."]
+    },
+    {
+      "bucket": "GH", "owner": "Soham", "flags": "rk",
+      "dd": ["MOFU", "Discipline beats returns: the behaviour gap", "Most people lose to their own behaviour, not the market. Here is the behaviour gap.", "What you do when markets move matters more than what you picked. Systems and scores beat willpower.", "Check your Discipline Score on Valura."],
+      "shorts": [
+        ["TOFU", "60-Second Myth", "Market down 10 percent", "Market down 10 percent? The four things disciplined investors do.", "Pause, check your plan, rebalance if needed, keep investing. No panic selling.", "Save for the next dip."],
+        ["MOFU", "Explain It Like I'm 25", "Discipline Score", "What is a Discipline Score and why does it matter?", "It measures how consistently you follow your own plan, not how lucky you were.", "Get your score on Valura."],
+        ["TOFU", "Real Investor, Real Question", "Why investors lag their funds", "Why investors lag the very funds they own.", "Buying after rallies and selling after falls can cost more than fees.", "Follow for habit-building tips."]
+      ],
+      "carousel": ["MOFU", "The market crash protocol", "Markets fall. What do you do first? Slide 2 is the one people skip.", "Four steps: pause, review goals, rebalance, automate.", "Save this for the next dip."],
+      "blog": ["TOFU", "Why Investor Discipline Matters More Than Fund Returns", "investor discipline", "Evidence and examples on why behaviour often decides outcomes.", "Check your Discipline Score."],
+      "email": ["BOFU", "Your 60-day plan starts now", "Open Valura, set a goal, get your score. Three steps, ten minutes.", "Get started on Valura."]
+    }
+  ],
+  "statics": {
+    "Myth Monday": [
+      ["GI", "TOFU", "Myth: Global investing is only for the rich", "You do not need crores to invest abroad. Small, regular amounts count.", "Access has changed. Fractional and low-minimum routes exist, so size is not the barrier.", "Follow for global investing basics.", "rk,fx"],
+      ["GH", "TOFU", "Myth: A high FD rate means safe wealth", "A 7% FD sounds safe. Now subtract inflation and tax.", "Real return is what remains after inflation and tax. For many savers it is close to zero.", "Run the numbers in the FD/RD calculator.", "il"],
+      ["GH", "TOFU", "Myth: Last year's winner will win again", "The top fund last year is rarely the top fund next year.", "Chasing recent winners is a common behaviour trap. Process beats prediction.", "Save this before your next switch.", "rk"],
+      ["GH", "TOFU", "Myth: You need to time the market", "Nobody rings a bell at the bottom. Time in the market usually beats timing.", "Regular investing removes the need to guess. Rules beat gut feel.", "Start a SIP with a number you can sustain.", "rk"],
+      ["AC", "TOFU", "Myth: My mutual fund is already diversified", "Your mutual fund is not diversified. It just feels that way.", "A large-cap fund can hold the same few big names as your other funds. Check overlap.", "Check your overlap in Command Centre.", "rk,vf"],
+      ["AC", "MOFU", "Myth: Gold is just a festival buy", "Gold has a job in a portfolio, and it is not decoration.", "Gold can diversify equity risk, but returns are uneven and it earns no income.", "Compare gold options in the Explorer.", "rk"],
+      ["RT", "MOFU", "Myth: Tax makes global investing not worth it", "Tax is a cost to plan for, not a reason to skip diversification.", "Relief mechanisms exist, so compare after-tax outcomes before deciding.", "Estimate with the Investment Tax Calculator.", "tx,fx"],
+      ["AC", "MOFU", "Myth: Structured products guarantee returns", "If anyone says guaranteed, read the fine print twice.", "Payoffs depend on conditions and issuer risk. Understand the downside first.", "Read the structured products guide.", "sp,rk"],
+      ["GH", "TOFU", "Myth: I will start when I earn more", "Starting small beats starting later.", "Time does more of the work than the amount in the first years.", "Pick a small SIP and begin this week.", "il"]
+    ],
+    "Tool Tuesday": [
+      ["PT", "MOFU", "SIP Calculator: see the monthly plan", "How much should you invest each month to reach a number?", "Enter goal, years and an assumed return to see a rough monthly amount. Assumptions are not promises.", "Try the SIP calculator.", "il,vf", "Soham", "Confirm tool is live before posting"],
+      ["PT", "MOFU", "Goal and EMI Calculator", "Buying something big? Check the EMI before the excitement.", "Compare EMI against your monthly surplus before committing to a loan.", "Try the Goal and EMI calculator.", "il,vf", "Soham", "Confirm tool is live before posting"],
+      ["PT", "MOFU", "XIRR: your real return on irregular investments", "Your returns are not what the app headline says. XIRR shows the real one.", "XIRR accounts for the timing of each cash flow, which makes SIP returns honest.", "Calculate yours with the XIRR tool.", "il,vf", "Soham", "Confirm tool is live before posting"],
+      ["PT", "MOFU", "FD and RD Calculator vs real return", "FD maturity value looks great until you subtract inflation.", "Compare maturity value with inflation-adjusted value to see real growth.", "Try the FD/RD calculator.", "il,vf", "Soham", "Confirm tool is live before posting"],
+      ["PT", "MOFU", "Buy vs Rent Calculator", "Rent or buy? Do the math, not the family debate.", "Compare total cost, opportunity cost and flexibility before you decide.", "Try the Buy vs Rent calculator.", "il,vf", "Soham", "Confirm tool is live before posting"],
+      ["PT", "MOFU", "Income Tax Calculator: old vs new", "Two tax regimes, one answer for you. Find it in two minutes.", "Enter income and deductions to compare both regimes side by side.", "Try the Income Tax Calculator.", "tx,vf", "Soham", "Confirm tool is live before posting"],
+      ["PT", "BOFU", "Investment Tax Calculator", "What will you really keep after tax on this investment?", "Estimate tax on gains across asset classes and holding periods.", "Try the Investment Tax Calculator.", "tx,vf", "Avneesh", "Confirm tool is live before posting"],
+      ["PT", "BOFU", "Investor Risk Profiler", "How much risk can you actually sleep with? Take the 2-minute test.", "Your risk profile guides the mix. It is not a prediction of returns.", "Take the risk profile on Valura.", "rk", "Soham", "Confirm tool is live before posting"],
+      ["PT", "BOFU", "Goal-Based Investment Planner", "Name the goal, set the date, see the plan.", "A planner turns goals into monthly amounts and a suggested mix.", "Plan your goal in Compass.", "rk,il", "Avneesh", "Confirm tool is live before posting"]
+    ],
+    "Walkthrough Wednesday": [
+      ["PT", "BOFU", "Command Centre: all your investments in one screen", "The average investor checks four apps to see their wealth. Here is one screen.", "Command Centre brings stocks, ETFs, funds, gold and more into a single view.", "Connect your accounts on Valura.", "rk", "Bhoomi", "Record screen demo, 60 seconds"],
+      ["PT", "BOFU", "Compass: turn life goals into a plan", "Tell Compass your goal and date. It builds the plan.", "Compass links goals to monthly amounts and a suggested mix, with reasons.", "Set your first goal in Compass.", "rk,il", "Bhoomi", "Record screen demo, 60 seconds"],
+      ["PT", "BOFU", "Discipline Score: the number your portfolio was missing", "Why do most investors lag the market? Not the picks. The behaviour.", "Discipline Score shows how consistently you follow your plan.", "Check your score on Valura.", "rk", "Bhoomi", "Record screen demo, 60 seconds"],
+      ["PT", "BOFU", "AI Advisor: it shows its work", "An AI that explains the why, not just the what.", "Recommendations come with reasons you can check. Not personalised advice unless stated.", "Ask the AI Advisor your first question.", "rk,rg", "Bhoomi", "Compliance to approve advisory wording"],
+      ["PT", "BOFU", "One-click rebalancer", "Drifted portfolio? Fix it in one click, with reasons.", "Rebalancing brings allocations back to your plan and explains each change.", "Try rebalancing on Valura.", "rk", "Bhoomi", "Record screen demo, 60 seconds"]
+    ],
+    "Case File Thursday": [
+      ["GI", "MOFU", "Rupee at 45 to 84: what a decade did to 10 lakh", "In 2010 one dollar cost about Rs 45. Today it costs far more. What does that do to savings?", "Currency drift quietly changes what your rupees can buy abroad. Illustration, not forecast.", "Read the currency guide.", "il,fx,vf", "Soham", "Verify exchange rates before posting"],
+      ["GI", "MOFU", "Japan 1989: the one-market warning", "Japan was the world's number 2 market in 1989. Then roughly 30 flat years.", "One-market concentration can hurt for decades. History does not repeat, but it rhymes.", "Check your home-bias score.", "rk,vf", "Soham", "Verify Nikkei data before posting"],
+      ["TR", "MOFU", "The 2% fee and a 25-year corpus", "A 2% annual fee looks small. Over 25 years it is not.", "Fees compound against you. Compare total costs before you commit.", "Compare fees on Valura.", "il,vf", "Soham", "Use own arithmetic, show assumptions"],
+      ["GH", "MOFU", "A couple's joint plan (composite example)", "Two incomes, two sets of goals, one plan. Here is how a couple built theirs.", "Joint planning means shared goals, separate risk comfort, and one review rhythm. Composite example, not a real customer.", "Plan your goals together.", "il", "Bhoomi", "Label as composite example"],
+      ["FC", "BOFU", "[TESTIMONIAL] Real user story", "[REAL USER QUOTE] 'Before Valura I ...'", "Replace with a real customer story, with consent and no return claims.", "Join Valura.", "tm,rg", "Bhoomi", "Placeholder: needs real customer and written consent"]
+    ],
+    "Framework Friday": [
+      ["GH", "MOFU", "The 3-bucket framework: safety, growth, aspiration", "Split your money by job, not by product.", "Safety for emergencies, growth for long goals, aspiration for upside. Each bucket has a rule.", "Save and sort your holdings into three buckets.", "rk"],
+      ["GH", "MOFU", "Rule of 72", "How long to double your money? Divide 72 by the return.", "A quick estimate, not a promise. It shows why returns and time both matter.", "Test it in the SIP calculator.", "il"],
+      ["AC", "MOFU", "Core and satellite", "Build the base boring, add the fun small.", "Hold broad low-cost funds as core, add conviction ideas as small satellites.", "See sample mixes on Valura.", "rk"],
+      ["GH", "MOFU", "Emergency fund first: the 6-month rule", "Before you invest, build the cushion.", "Keep 3 to 6 months of expenses in safe, liquid assets so you never sell investments in a crisis.", "Check your cushion in Compass.", "rk"],
+      ["GH", "MOFU", "The 50-30-20 budget for investors", "Needs, wants, future. A simple split to start.", "Adjust the ratios to your life. The point is a plan that runs on autopilot.", "Set up an automatic SIP.", "il"],
+      ["GH", "MOFU", "Asset allocation by age (illustrative)", "Is there an ideal mix for your age? Here is a starting point.", "Age is one input. Goals, income stability and temperament matter as much. Illustrative only.", "Take the risk profile.", "rk,il"],
+      ["GH", "MOFU", "Rebalancing: when and how often", "Rebalance on a rule, not on a feeling.", "Annual or threshold-based rebalancing keeps risk in line without overtrading.", "Try the one-click rebalancer.", "rk"],
+      ["GH", "MOFU", "The 5-question checklist before you buy anything", "Five questions that stop most bad purchases.", "What is the job, the risk, the cost, the exit and the alternative?", "Save this before your next buy.", "rk"]
+    ],
+    "Starter Saturday": [
+      ["GH", "BOFU", "Start in 10 minutes: your first goal", "No jargon. Ten minutes. One goal.", "Name a goal, add a date, see a monthly number, start small.", "Create your free account.", "rk"],
+      ["TR", "BOFU", "What you need to open an account: KYC checklist", "Ready to start? Keep these documents handy.", "KYC essentials: identity, address proof, bank account and a photo. Exact list depends on route.", "Start your KYC on Valura.", "rg,vf"],
+      ["GH", "MOFU", "How much should a beginner invest?", "Start with a number you will not stop.", "A sustainable amount beats an ambitious one. Increase each year.", "Pick your SIP number.", "rk"],
+      ["TR", "BOFU", "FAQ: Is my money safe?", "The first question every investor should ask any platform.", "Check regulation, custody arrangements, fees and who holds your assets. Use only claims verified by compliance.", "Read how we protect your money.", "rg,vf", "Bhoomi", "Compliance to approve all safety claims"],
+      ["RT", "BOFU", "FAQ: Can NRIs invest, and what changes?", "NRI abroad? You have more options than you think.", "Rules differ for NRIs, including accounts and tax. Check your residency status and route.", "Talk to our team.", "tx,rg,vf"],
+      ["TR", "BOFU", "FAQ: What does it cost?", "How to read fees without a finance degree.", "Look at platform fees, product costs and taxes together, not one at a time.", "See our fee page.", "rg,vf"],
+      ["GH", "BOFU", "Your first month plan", "A simple 30-day starter plan.", "Week 1 goal, week 2 account, week 3 first investment, week 4 review.", "Start your 30-day plan.", "rk"],
+      ["GH", "BOFU", "Objection: I am afraid of losing money", "Fear of loss is normal. Here is how to start safely.", "Start small, diversify, match risk to your horizon, and never invest money you need soon.", "Take the risk profile first.", "rk"]
+    ],
+    "Smart Money Sunday": [
+      ["GH", "TOFU", "The compounding fact no one teaches you", "Time does the heavy lifting. Starting early matters more than starting big.", "Compounding rewards patience. Illustration only, not a promise.", "Follow for weekly money habits.", "il,rk"],
+      ["GH", "TOFU", "Start at 25 vs start at 35", "Ten years of delay can cost more than you think.", "The earlier years carry the most compounding weight. Illustration only.", "Start now, even small.", "il"],
+      ["GH", "TOFU", "Pay yourself first", "Automate before you spend.", "A monthly auto-invest on salary day removes decisions.", "Set a SIP today.", "rk"],
+      ["GH", "TOFU", "A market fall is not a panic signal", "Market fall is not panic. It is a patience test.", "Long-term investors plan for falls so they can stay invested.", "Save for the next dip.", "rk"],
+      ["GH", "TOFU", "Couples and money: the 30-minute conversation", "The most useful money meeting you will ever have, in 30 minutes.", "Align on goals, share numbers, split roles, review quarterly.", "Plan together in Compass.", "il"],
+      ["GH", "TOFU", "Lifestyle creep vs wealth", "A raise is a choice, not an obligation to spend.", "Direct part of every raise to investing before lifestyle absorbs it.", "Automate your next raise.", "il"],
+      ["GH", "TOFU", "Habits that build wealth", "Five boring habits behind most wealth stories.", "Spend less than you earn, invest regularly, diversify, review yearly, ignore noise.", "Follow for weekly habits.", "rk"],
+      ["GH", "TOFU", "What is your money for? (poll)", "What is your number one money goal this year? Vote below.", "Goals decide strategy. Name yours first.", "Vote and tell us why.", "il"]
+    ]
+  },
+  "extraShorts": [
+    ["PT", "BOFU", "Valura in 30", "Valura in 30: your whole wealth, one screen", "Command Centre shows stocks, ETFs, funds and gold together.", "Try Command Centre, link in bio.", "rk", "Satakshi"],
+    ["TS", "TOFU", "Real Investor, Real Question", "Should I book losses before March?", "Tax-loss harvesting can help, but costs and rules matter. Check before you act.", "Save for tax season.", "tx,rk", "Satakshi"],
+    ["AC", "TOFU", "Explain It Like I'm 25", "What is an index fund, in 30 seconds?", "An index fund copies a market index. Low cost, broad, simple.", "Follow for part 2.", "rk", "Riya"],
+    ["GI", "TOFU", "Real Investor, Real Question", "Is it safe to keep all my money in India?", "Safe and diversified are different things. Spread risk across markets.", "Check your home-bias score.", "rk,fx", "Satakshi"],
+    ["PT", "BOFU", "Valura in 30", "Valura in 30: set a goal in Compass", "Name a goal and a date to get a monthly plan.", "Set your goal, link in bio.", "rk,il", "Satakshi"],
+    ["GH", "MOFU", "Explain It Like I'm 25", "What is rebalancing and why does it matter?", "Rebalancing resets your mix so risk stays where you chose it.", "Try the one-click rebalancer.", "rk", "Satakshi"]
+  ],
+  "extraBlogs": [
+    ["RT", "MOFU", "NRI Investing From the UAE: FEMA, LRS, GIFT City and Tax Explained", "NRI investing UAE India", "Living in the UAE and investing in India or globally? Here are the rules and routes in plain English.", "Talk to Valura about your NRI route.", "tx,fx,rg,vf"],
+    ["GH", "TOFU", "SIP vs Lump Sum: Which Works Better for Indian Investors?", "SIP vs lump sum", "What research says, what behaviour says, and how to choose.", "Try the SIP calculator.", "rk,il"],
+    ["RT", "MOFU", "GIFT City Funds for Indian Investors: What They Are and How They Work", "GIFT City funds", "A guide to GIFT City routes for resident investors.", "Explore GIFT City options on Valura.", "fx,rg,vf"],
+    ["GH", "TOFU", "FD vs Mutual Fund vs Dollar Assets: A Real-Return Comparison", "FD vs mutual fund returns", "Compare real returns after inflation and tax across three choices.", "Use the FD/RD calculator.", "rk,il,tx"],
+    ["TS", "MOFU", "NPS vs SEBI Lifecycle Funds: Which Retirement Option Fits You?", "NPS vs lifecycle fund", "Compare structure, taxation and flexibility of the two retirement options.", "Plan retirement in Compass.", "rk,tx,vf"],
+    ["TS", "MOFU", "How to Save Tax on LTCG: Six Legal Ways", "save tax on LTCG", "Exemptions, harvesting, holding periods and more, with limits explained.", "Estimate your tax.", "tx,vf"],
+    ["AC", "TOFU", "Index Funds for Beginners: A Simple Long-Term Strategy", "index funds for beginners India", "What index funds are, why they suit beginners, and how to start.", "Start a SIP on Valura.", "rk"],
+    ["AC", "MOFU", "Pre-IPO Investing in India: Risks, Rewards and Who It Suits", "pre IPO investing India", "How pre-IPO works, the risks, and how much to allocate.", "Read the risk page first.", "pv,rk,vf"],
+    ["GH", "BOFU", "How to Start Investing in 2027: A 30-Day Plan", "how to start investing in India", "A week-by-week plan to go from zero to your first investments.", "Begin your 30-day plan on Valura.", "rk"]
+  ],
+  "reddit": [
+    ["GI", "TOFU", "Is it worth investing outside India as a retail investor?", "Short answer: for long horizons, a small global slice reduces concentration risk. Here is how I would size it.", "Concentration in one market is a risk. Start with a share you can hold through volatility.", "No link. Offer the calculator if asked.", "rk,fx"],
+    ["GH", "TOFU", "Is SIP better than lump sum when markets are high?", "Both work. The better one is the one you will actually stick with.", "Lump sum often wins on average, SIPs reduce regret. Match to temperament.", "No link.", "rk"],
+    ["RT", "MOFU", "How does LRS work for buying US ETFs?", "Here is the plain version of the route, step by step.", "Resident individuals remit within the yearly allowance for permitted purposes. Check current TCS and rules.", "No link. Offer a checklist if asked.", "fx,tx,vf"],
+    ["TS", "TOFU", "Can I book losses to cut capital gains tax this year?", "Yes in many cases, with caveats. Here is what to check.", "Losses can offset gains under rules. Costs and wash-sale style concerns apply.", "No link.", "tx,vf"],
+    ["AC", "MOFU", "ETF vs index mutual fund for a 10-year goal?", "Both can work. Differences are cost, access and convenience.", "Compare expense ratio, tracking error, taxes and how you invest.", "No link.", "rk"],
+    ["TS", "MOFU", "NPS vs the new SEBI lifecycle funds, which suits a 30-year-old?", "It depends on tax treatment, flexibility and what you want at retirement.", "Compare structure, taxation, equity cap and withdrawal rules. Verify current details.", "No link.", "tx,rk,vf"],
+    ["GH", "TOFU", "How much emergency fund before I start investing?", "Three to six months is a common starting point.", "Cover essentials and keep it liquid. Then invest the rest by goal.", "No link.", "rk"],
+    ["RT", "MOFU", "Do I pay tax twice on US stock gains?", "Usually no, due to double tax relief, but you must report correctly.", "Tax at source can often be claimed as a credit. Keep documents.", "No link.", "tx,fx,vf"],
+    ["GI", "TOFU", "Why does the rupee keep falling and should I care?", "As an investor, yes a little. Here is why.", "Currency drift changes what rupees buy abroad. Global assets can offset it, with risks.", "No link.", "fx,il"],
+    ["AC", "MOFU", "How do dollar bonds work for an Indian investor?", "They pay interest in dollars. Here is what to weigh.", "Currency exposure, rate risk, credit risk and tax all matter.", "No link.", "fx,rk,tx"],
+    ["GH", "TOFU", "I am 25 with 10k a month. Where do I start?", "Start with the basics: emergency fund, then a simple diversified SIP.", "Pick low-cost broad funds, automate, increase yearly.", "No link.", "rk"],
+    ["AC", "MOFU", "What is pre-IPO investing and what can go wrong?", "The honest answer includes the risks.", "Illiquidity, lock-ins, valuation uncertainty and information gaps are real. Keep it small.", "No link.", "pv,rk"],
+    ["TS", "TOFU", "Old or new tax regime if I invest regularly?", "Run both numbers. It depends on your deductions.", "Compare tax under each regime with your actual investments.", "No link.", "tx,vf"],
+    ["GH", "MOFU", "How do I plan for my child's foreign education?", "Work backwards from the cost and the date.", "Estimate cost in foreign currency, then plan in that currency where possible.", "No link.", "fx,il"],
+    ["AC", "TOFU", "Is gold still worth holding in a portfolio?", "As a small diversifier, often yes.", "Gold diversifies but earns no income and is volatile.", "No link.", "rk"],
+    ["AC", "MOFU", "Core and satellite: how do I split ETFs and individual stocks?", "A common split is 80 to 90 core, 10 to 20 satellite.", "Keep the core broad and cheap. Satellites should be small enough to survive being wrong.", "No link.", "rk,il"],
+    ["TR", "BOFU", "How do I check if an investing platform is regulated and my money is separated?", "Four checks you can do in ten minutes.", "Regulator registry, custody arrangement, audit reports and fee disclosure.", "Mention Valura only if asked, disclose affiliation.", "rg,vf"],
+    ["GH", "TOFU", "How do couples plan investments together?", "Start with shared goals, then respect different risk comfort.", "One joint goal list, individual accounts if needed, quarterly review.", "No link.", "il"],
+    ["TS", "MOFU", "What is an STP and when should I use it?", "Use it to move a lump sum gradually.", "A Systematic Transfer Plan moves money from a safe fund to an equity fund in steps.", "No link.", "rk,tx"],
+    ["GH", "TOFU", "Market is down 10 percent. Should I stop my SIPs?", "Usually the plan says keep going. Here is why.", "Falls give more units for the same amount. Stopping can lock in poor behaviour.", "No link.", "rk"],
+    ["PT", "BOFU", "Any tool that shows all my investments in one place?", "There are a few. Here is what to look for.", "Check data privacy, supported accounts and cost. Disclose if mentioning Valura Command Centre.", "Soft mention with disclosure.", "rg"],
+    ["RT", "MOFU", "NRI in UAE: how do I invest in India and globally from one place?", "The routes depend on residency and account type.", "NRE and NRO accounts, repatriation rules and tax treatment all matter.", "No link.", "tx,rg,vf"],
+    ["GH", "TOFU", "Does compounding really matter or is it hype?", "It matters, but mostly because of time and consistency.", "Early years look slow. The curve bends later. Illustration only.", "No link.", "il"],
+    ["TR", "MOFU", "What fees should I look for in a portfolio platform?", "Look beyond the headline fee.", "Platform fee, fund expense, trading cost, forex spread and exit load all add up.", "No link.", "vf"],
+    ["GH", "BOFU", "How do I rebalance without overtrading?", "Use a rule: yearly or when drift crosses a threshold.", "Rules prevent emotional trades and keep costs low.", "Soft mention of rebalancer with disclosure.", "rk"],
+    ["GH", "BOFU", "Where do I start if I have only had FDs so far?", "Start small, learn by doing, keep the FD for safety.", "Add a small diversified SIP and increase as you gain comfort.", "Soft mention of Valura with disclosure.", "rk"]
+  ],
+  "quora": [
+    ["GI", "TOFU", "What is global investing and why do Indians do it?", "Global investing means owning assets outside India to spread risk.", "India is about 4% of global market cap, so global assets add country and sector diversity.", "Profile link only.", "fx,vf"],
+    ["RT", "MOFU", "What is the LRS limit for investing abroad?", "The Liberalised Remittance Scheme lets resident individuals remit a set amount per financial year.", "Check the current limit and tax collected at source before you remit.", "Profile link only.", "tx,vf"],
+    ["RT", "MOFU", "What is GIFT City and how can an Indian investor use it?", "GIFT City is India's international financial services centre.", "It offers routes to global products under Indian regulators. Check eligibility and tax.", "Profile link only.", "fx,rg,vf"],
+    ["TS", "TOFU", "How can I save tax on long-term capital gains in India?", "Use the annual exemption, harvest gains and losses, and hold for the right period.", "Rules and rates change. Verify the latest.", "Profile link only.", "tx,vf"],
+    ["GH", "TOFU", "How much should I invest every month?", "A useful starting rule is to pay yourself first.", "Pick an amount you can sustain, then step it up with income.", "Profile link only.", "rk"],
+    ["AC", "MOFU", "What is an ETF and how is it different from a mutual fund?", "An ETF trades on an exchange like a stock and tracks an index.", "Mutual funds are bought from the fund house. Costs, access and taxes differ.", "Profile link only.", "rk"],
+    ["GH", "TOFU", "What is the best way to invest 10,000 rupees a month?", "Start with an emergency fund, then a broad SIP.", "Diversify by asset class, automate, review yearly.", "Profile link only.", "rk,il"],
+    ["TS", "MOFU", "What is tax-loss harvesting?", "It means selling a losing investment to offset taxable gains.", "Rules limit how losses can be used. Costs matter.", "Profile link only.", "tx"],
+    ["AC", "MOFU", "Is a structured product safe?", "Safety depends on the payoff and the issuer, not the name.", "Read the term sheet. Returns are never guaranteed.", "Profile link only.", "sp,rk"],
+    ["GH", "TOFU", "How do I build a 1 crore portfolio?", "A mix of time, amount and discipline. Here is the math.", "Use a SIP calculator with realistic assumptions. Not a guarantee.", "Profile link only.", "il,rk"],
+    ["GI", "TOFU", "Should Indians invest in US stocks?", "Some should, in moderation, after understanding currency and tax.", "Match to goals and horizon. Avoid concentration in one country, including the US.", "Profile link only.", "fx,rk"],
+    ["GH", "MOFU", "What is the difference between SIP and lump sum?", "SIP invests regularly. Lump sum invests at once.", "SIPs average your entry. Lump sums are exposed to timing.", "Profile link only.", "rk"],
+    ["AC", "MOFU", "What is a pre-IPO investment?", "Buying shares in a company before it lists.", "High risk, illiquid, with lock-ins. Not for emergency money.", "Profile link only.", "pv,rk"],
+    ["RT", "MOFU", "How is tax calculated on foreign stock gains in India?", "Holding period and asset type decide the rate.", "Report foreign income and claim relief where available.", "Profile link only.", "tx,vf"],
+    ["GH", "TOFU", "How do I start investing with no knowledge?", "Learn three ideas: goal, diversify, stay consistent.", "Start with broad funds and a small SIP.", "Profile link only.", "rk"],
+    ["AC", "MOFU", "Is gold a good investment?", "As a diversifier, it can help. As a sole strategy, it is risky.", "Gold can be volatile and earns no income.", "Profile link only.", "rk"],
+    ["TR", "BOFU", "How do I know if an investment platform is trustworthy?", "Check regulation, custody, fees and transparency.", "Use only platforms that disclose regulator and custody clearly.", "Profile link only.", "rg,vf"],
+    ["GH", "TOFU", "What is the Rule of 72?", "Divide 72 by the annual return to estimate years to double.", "A rough guide, not a promise.", "Profile link only.", "il"],
+    ["GH", "MOFU", "How do I plan retirement in India?", "Estimate expenses, inflation and years to retirement, then back into a monthly amount.", "Mix equity, debt and retirement products.", "Profile link only.", "rk,il"],
+    ["AC", "TOFU", "What is diversification and why does it matter?", "It means not putting all your eggs in one basket.", "Spread across assets, sectors and countries.", "Profile link only.", "rk"],
+    ["GH", "TOFU", "What should I do when the market crashes?", "Pause, check your plan, rebalance, keep investing.", "Avoid panic selling. Falls are part of investing.", "Profile link only.", "rk"],
+    ["TS", "MOFU", "Which is better, old or new tax regime?", "It depends on your deductions and investments.", "Compare both numbers each year.", "Profile link only.", "tx,vf"],
+    ["RT", "BOFU", "How can an NRI invest in India and globally?", "The route depends on account type and residency.", "NRE, NRO, LRS-like limits do not apply the same. Verify rules.", "Profile link only.", "tx,rg,vf"],
+    ["GH", "MOFU", "What is a Discipline Score in investing?", "A measure of how consistently you follow your plan.", "It rewards habits, not luck.", "Soft mention with disclosure.", "rk"],
+    ["GH", "BOFU", "How do I set financial goals and track them?", "Name the goal, price it, set a date, automate.", "Use a goal planner to see the monthly amount.", "Soft mention of Compass with disclosure.", "rk,il"],
+    ["GH", "BOFU", "What is the easiest way to start investing today?", "Open an account, pick a goal, start a small SIP.", "Begin small and learn by doing.", "Soft mention of Valura with disclosure.", "rk"]
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "_readme": "Market Pulse content as fill-in templates. [BRACKETS] are filled on the day. Event dates are expectations to verify, not facts.",
+  "cta": {
+    "TOFU": "Follow for the daily pulse.",
+    "MOFU": "Get Week in Markets every Saturday by email or WhatsApp.",
+    "BOFU": "See your own portfolio on Valura Command Centre."
+  },
+  "snapshotFunnel": {
+    "1": {
+      "Mon": "TOFU",
+      "Tue": "TOFU",
+      "Wed": "TOFU",
+      "Thu": "MOFU",
+      "Fri": "BOFU",
+      "Sat": "TOFU",
+      "Sun": "TOFU"
+    },
+    "2": {
+      "Mon": "TOFU",
+      "Tue": "TOFU",
+      "Wed": "TOFU",
+      "Thu": "MOFU",
+      "Fri": "BOFU",
+      "Sat": "TOFU",
+      "Sun": "BOFU"
+    }
+  },
+  "snapshots": {
+    "Mon": [
+      [
+        "Morning Pulse: Week Ahead",
+        "Nifty opened the week at [NIFTY LEVEL]. Three things to watch: [EVENT 1], [EVENT 2], [EVENT 3].",
+        "Plan for the week, ignore the noise. Only act if one of these changes your goal."
+      ],
+      [
+        "Morning Pulse: Monday Setup",
+        "Last week ended with Nifty [UP/DOWN X%] at [LEVEL]. The one driver that mattered: [DRIVER].",
+        "Weekly moves are not a signal on their own. Look at the driver, not the headline."
+      ]
+    ],
+    "Tue": [
+      [
+        "Morning Pulse: Global Cues",
+        "US closed [UP/DOWN X%] overnight on [DRIVER]. What it could mean for India's open: [ONE LINE].",
+        "Global moves can swing sentiment for a day. Long-term goals do not change overnight."
+      ],
+      [
+        "Morning Pulse: Overnight in 30 Seconds",
+        "Overnight: S&P [LEVEL, CHANGE], Nasdaq [LEVEL, CHANGE], crude [LEVEL]. Three words for India's open: [WORDS].",
+        "Context beats prediction. Know what moved, then get back to your plan."
+      ]
+    ],
+    "Wed": [
+      [
+        "Morning Pulse: Sector Spotlight",
+        "[SECTOR] moved [X%] yesterday because [DRIVER]. The long-term view: [ONE LINE].",
+        "Sector moves are loud. Check how much of your portfolio sits there."
+      ],
+      [
+        "Morning Pulse: Mover of the Day",
+        "Biggest mover in [INDEX]: [SECTOR OR THEME], [UP/DOWN X%]. Why: [DRIVER]. What did not change: [ONE LINE].",
+        "A single day rarely changes a thesis. Review only if the reason is structural."
+      ]
+    ],
+    "Thu": [
+      [
+        "Morning Pulse: Rupee and Rates",
+        "USD/INR at [LEVEL]. 10-year yield at [LEVEL]. What it means for savers and borrowers: [ONE LINE].",
+        "Currency and rates shape real returns. Know your exposure."
+      ],
+      [
+        "Morning Pulse: What Savers Should Know",
+        "Rates today: repo [LEVEL], 10-year [LEVEL], FD benchmark [LEVEL]. The takeaway for your savings: [ONE LINE].",
+        "Compare your savings rate with inflation, not just with last year."
+      ]
+    ],
+    "Fri": [
+      [
+        "Morning Pulse: Gold and Crude",
+        "Gold at [LEVEL], crude at [LEVEL]. Why it matters to your portfolio: [ONE LINE].",
+        "Commodities show up in inflation, currency and sector returns. Keep an eye, do not chase."
+      ],
+      [
+        "Morning Pulse: Friday Check-in",
+        "Week so far: Nifty [WEEK CHANGE], gold [WEEK CHANGE], rupee [WEEK CHANGE]. One thing to do this weekend: [ACTION].",
+        "Use Friday for a calm review, not a reaction."
+      ]
+    ],
+    "Sat": [
+      [
+        "Weekend Read: One Chart",
+        "One chart that explains this week: [CHART]. Why it matters: [ONE LINE].",
+        "A good chart replaces a hundred headlines."
+      ],
+      [
+        "Weekend Read: The Number",
+        "The number of the week: [NUMBER]. What it means: [ONE LINE]. What it does not mean: [ONE LINE].",
+        "Numbers need context. Read both lines."
+      ]
+    ],
+    "Sun": [
+      [
+        "Week Ahead Pulse",
+        "Next week: [EVENT 1], [EVENT 2], [EARNINGS]. What a long-term investor can safely ignore: [NOISE].",
+        "Calendars are for awareness, not action."
+      ],
+      [
+        "Week Ahead: Three Dates",
+        "Mark three dates: [DATE 1: EVENT], [DATE 2: EVENT], [DATE 3: EVENT]. Why each matters: [ONE LINE].",
+        "Know the dates, keep the plan."
+      ]
+    ]
+  },
+  "eventNotes": {
+    "23": "US central bank (FOMC) meeting expected around 26 to 27 Jan 2027. Verify date.",
+    "26": "Economic Survey expected around this date. Verify.",
+    "29": "Union Budget expected on 1 Feb 2027. Verify date and prepare Budget-day template.",
+    "31": "RBI MPC decision expected in the first week of Feb 2027. Verify date.",
+    "33": "RBI MPC decision window. Verify date."
+  },
+  "wraps": [
+    {
+      "theme": "New year, new rules",
+      "carousel": "Week in Markets, [DATE RANGE]: the 5 things that mattered",
+      "short": "Week in Markets in 45 seconds: Nifty [CHANGE], rupee [CHANGE], and the one thing to remember: [ONE LINE].",
+      "email": "Week in Markets: [HEADLINE OF THE WEEK]"
+    },
+    {
+      "theme": "Earnings season begins",
+      "carousel": "Earnings season, week 1: what [SECTOR] results told us",
+      "short": "Earnings season in 45 seconds: [COMPANY/SECTOR] said [ONE LINE]. What it means for you: [ONE LINE].",
+      "email": "Week in Markets: earnings season opens"
+    },
+    {
+      "theme": "Global cues",
+      "carousel": "Week in Markets, [DATE RANGE]: what moved world markets",
+      "short": "Global markets this week: [REGION] [CHANGE], [REGION] [CHANGE]. The one takeaway: [ONE LINE].",
+      "email": "Week in Markets: what the world did this week"
+    },
+    {
+      "theme": "Pre-Budget positioning",
+      "carousel": "Budget is [N] days away: what to ignore and what to watch",
+      "short": "Budget is coming. Three things investors keep getting wrong: [MYTH 1], [MYTH 2], [MYTH 3].",
+      "email": "Week in Markets: the Budget primer"
+    },
+    {
+      "theme": "Budget week",
+      "carousel": "Budget [YEAR] in 7 slides: what changed for investors",
+      "short": "Budget in 60 seconds: [TAX CHANGE], [MARKET REACTION], what not to do: [ACTION].",
+      "email": "Week in Markets: Budget special"
+    },
+    {
+      "theme": "Policy and rates",
+      "carousel": "RBI, rates and your money: what the decision means",
+      "short": "RBI decision in 45 seconds: repo [DECISION]. What it means for EMIs and FDs: [ONE LINE].",
+      "email": "Week in Markets: the RBI decision explained"
+    },
+    {
+      "theme": "Tax season",
+      "carousel": "Week in Markets, [DATE RANGE]: and 3 tax moves before March",
+      "short": "This week in markets, plus one tax move before March: [TAX MOVE].",
+      "email": "Week in Markets: plus your pre-March tax checklist"
+    },
+    {
+      "theme": "Two months in",
+      "carousel": "Week in Markets, [DATE RANGE]: 8 weeks of markets in 8 slides",
+      "short": "Eight weeks of markets in 60 seconds: [THEME 1], [THEME 2], [THEME 3].",
+      "email": "Week in Markets: 8 weeks in, what stuck"
+    }
+  ],
+  "reserved": {
+    "slots": [
+      "Union Budget reaction",
+      "RBI MPC decision",
+      "US Fed decision",
+      "Earnings surprise",
+      "Tariff or geopolitical shock",
+      "Crude or gold spike",
+      "Rupee move",
+      "IPO or pre-IPO news",
+      "Big index move (2 percent or more)"
+    ],
+    "hook": "Breaking Brief: [WHAT HAPPENED] in one line. What it means for a long-term investor: [ONE LINE]. What not to do: [PANIC ACTION].",
+    "message": "Reserved for breaking news. Fill within 2 hours: what happened, what it means, what not to do. If nothing breaks, repurpose a Week in Markets point.",
+    "cta": "Follow for the daily pulse."
+  }
+}
